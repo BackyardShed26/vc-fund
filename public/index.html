@@ -68,6 +68,9 @@
 .vf td.wrap { white-space: normal; min-width: 160px; }
 .vf .tag { display: inline-block; font-size: 11px; padding: 0 6px; border-radius: 999px; border: 1px solid var(--color-border-line); margin: 1px 2px 1px 0; }
 .vf .led { font-size: 11px; padding: 0 6px; border-radius: 999px; background: var(--color-ok); color: #fff; margin-left: 4px; }
+.vf .fca { display: flex; flex-direction: column; gap: var(--cds-gap-xs); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); max-width: 60em; }
+.vf .fca .big { font-family: var(--font-anthropic-serif); font-size: var(--cds-font-size-title); color: var(--color-fg); font-variant-numeric: tabular-nums; line-height: 1.1; }
+.vf .fca .who { font-size: var(--cds-font-size-body); color: var(--color-fg); }
 .vf .linkbtn { font: inherit; font-size: var(--cds-font-size-caption); background: none; border: 0; padding: 0; color: var(--chart-1, #2f6fb3); cursor: pointer; text-decoration: underline; }
 
 </style>
@@ -124,6 +127,11 @@
     <h2>Senior leadership</h2>
     <div class="people" data-draw="leaders" data-source="leaders"></div>
     <p class="sub" data-draw="leaders_src" style="margin-top: var(--cds-gap-md)">—</p>
+  </section>
+
+  <section class="panel dv" id="fca">
+    <h2>FCA registration</h2>
+    <div class="fca" data-draw="fca" data-source="gps"></div>
   </section>
 
   <section class="panel dv" id="by-fund">
@@ -210,6 +218,7 @@
       <li><b>Median cheque</b> is the median total invested per company (first cheque plus any follow-ons), using only holdings whose cost comes from the filings or a published figure. Estimated costs and shares issued at nominal value are left out. Focus sectors are as stated by the manager or in its fund announcements.</li>
       <li><b>Recent investments</b> combine Companies House filings (new holdings and follow-ons on shareholder statements, dated by the matching allotment) with press reports gathered by Oka, Nordic9 and F4 Fund. "Participated" means the manager is reported in the round but no filing confirms it yet. Round sizes are for the whole round, not the fund's share.</li>
       <li><b>Find a fund</b> uses sector tags normalised from each manager's stated focus, and the median cheque above.</li>
+      <li><b>FCA registration</b> is matched by name against two FCA register extracts as at 5 December 2026: authorised investment firms, and small registered UK AIFMs. "No registration found" means no match in those extracts, not that the firm is unregulated: it may be registered in another category or act as an appointed representative of another firm.</li>
       <li><b>Low / Base / High</b> vary the markdowns, the value of untraced holdings and undisclosed exit proceeds.</li>
       <li><b>Tax relief is excluded.</b> SEIS/EIS income-tax relief can make investor returns look materially higher; the figures here are on the money invested.</li>
       <li>Ada Ventures shows selected holdings only; its fund totals cover all holdings.</li>
@@ -610,6 +619,28 @@ dash.draw('f_results', (el) => {
   }));
 });
 </script>
+<script>
+// FCA registration
+dash.draw('fca', (el) => {
+  const g = dash.data('gps');
+  if (g.status === 'error') { const p = document.createElement('p'); p.className = 'err'; p.textContent = 'Manager data failed to load.'; el.replaceChildren(p); return; }
+  if (g.status !== 'ok') { el.replaceChildren(); return; }
+  const r = g.data.find((d) => d.gp === V.sel().gp);
+  if (!r) { el.textContent = '—'; return; }
+  const div = (cls, t) => { const d = document.createElement('div'); if (cls) d.className = cls; d.textContent = t; return d; };
+  const found = r.fca_frn != null && r.fca_frn !== '';
+  const big = div('big', found ? `FRN ${r.fca_frn}` : 'No registration found');
+  big.setAttribute('data-source', 'gps'); big.setAttribute('data-field', 'fca_frn'); big.setAttribute('data-where', 'gp=' + V.enc(r.gp));
+  const parts = [big];
+  if (found) { const w = div('who', `${r.fca_name} · `); const s = document.createElement('span'); s.className = r.fca_status === 'Authorised' ? 'st-ok' : 'st-warn'; s.textContent = r.fca_status; w.appendChild(s); parts.push(w); }
+  parts.push(div('', r.fca_detail || ''));
+  const src = div('', `Source: ${r.fca_source}. `);
+  const a = document.createElement('a'); a.href = 'https://register.fca.org.uk/s/'; a.target = '_blank'; a.rel = 'noopener'; a.textContent = 'Check the FCA register';
+  src.appendChild(a); parts.push(src);
+  el.replaceChildren(...parts);
+});
+</script>
+
 
 
 </main>
