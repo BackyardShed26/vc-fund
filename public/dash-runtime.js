@@ -1,12 +1,14 @@
 /* Minimal stand-in for the artifact dashboard runtime: data loading, URL params, draw/calc registry. */
 (function () {
-  const SOURCES = { funds: 'data/funds.json', holdings: 'data/holdings.json', gps: 'data/gps.json' };
+  const SOURCES = { funds: '/data/funds.json', holdings: '/data/holdings.json', gps: '/data/gps.json', recent: '/data/recent.json', leaders: '/data/leaders.json' };
   const store = {};            // name -> {status, data, error}
   const calcs = {};            // name -> {inputs, fn}
   const draws = {};            // name -> fn
   let params = {};
   const readParams = () => {
-    const p = {}; new URLSearchParams(location.search).forEach((v, k) => { p[k] = v; }); return p;
+    const p = {}; new URLSearchParams(location.search).forEach((v, k) => { p[k] = v; });
+    if (/\/find\/?$/.test(location.pathname)) p.view = 'find'; else delete p.view;
+    return p;
   };
   params = readParams();
   const css = (n) => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
@@ -15,8 +17,10 @@
     params: () => ({ ...params }),
     setParams(obj) {
       for (const [k, v] of Object.entries(obj || {})) { if (v == null || v === '') delete params[k]; else params[k] = String(v); }
-      const q = new URLSearchParams(params).toString();
-      history.replaceState(null, '', q ? `?${q}` : location.pathname);
+      const { view, ...rest } = params;
+      const q = new URLSearchParams(rest).toString();
+      const path = view === 'find' ? '/find' : '/';
+      if (location.protocol.startsWith('http')) history.replaceState(null, '', path + (q ? `?${q}` : ''));
       renderAll();
     },
     data(name) {

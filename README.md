@@ -43,3 +43,9 @@ Sharing links keep the selection, e.g. `/?gp=Parkwalk&fund=All%20funds`.
 ## Notes
 - D3 is loaded from cdnjs (`d3@7.9.0`). To remove the external dependency, download `d3.min.js` into `public/` and change the script tag.
 - Companies House data is Crown copyright, reused under the Open Government Licence v3.0; the footer says so.
+
+
+## Pages
+
+- `/` — fund dashboard (now with Recent investments and Senior leadership panels).
+- `/find` — Find a fund: search by sector and median cheque size. Data: `public/data/recent.json`, `public/data/leaders.json`; sector tags are the `sectors` field in `funds.json`.

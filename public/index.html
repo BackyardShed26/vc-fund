@@ -6,9 +6,9 @@
 <title>VC fund track records from public filings</title>
 <meta name="description" content="Independent estimates of UK venture fund performance, rebuilt from Companies House share filings and public disclosures.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%232f6fb3'/%3E%3Cpath d='M7 23V15M13 23V10M19 23V13M25 23V7' stroke='white' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="theme.css">
+<link rel="stylesheet" href="/theme.css">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
-<script src="dash-runtime.js"></script>
+<script src="/dash-runtime.js"></script>
 </head>
 <body>
 <main>
@@ -51,16 +51,36 @@
 .vf details { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); max-width: 60em; }
 .vf details summary { cursor: pointer; color: var(--color-fg); font-size: var(--cds-font-size-body); }
 .vf details li { margin-bottom: var(--cds-gap-xs); }
+.vf .views { display: flex; gap: var(--cds-gap-xs); margin-top: var(--cds-gap-sm); }
+.vf .views button { font: inherit; font-size: var(--cds-font-size-caption); padding: 4px 12px; border-radius: 999px; border: 1px solid var(--color-border-line); background: transparent; color: var(--color-fg); cursor: pointer; }
+.vf .views button[aria-pressed="true"] { background: var(--color-fg); color: var(--color-panel); border-color: var(--color-fg); }
+.vf[data-view="find"] .dv { display: none !important; }
+.vf:not([data-view="find"]) .fv { display: none !important; }
+.vf .people { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: var(--cds-gap-md); margin-top: var(--cds-gap-sm); }
+.vf .person { display: flex; gap: var(--cds-gap-sm); align-items: center; min-width: 0; }
+.vf .avatar { flex: none; width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; color: #fff; font-weight: var(--cds-font-weight-medium); font-size: 15px; letter-spacing: .02em; }
+.vf .person .nm { font-size: var(--cds-font-size-body); }
+.vf .person .tt { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+.vf .person a, .vf td a, .vf .sub a { font-size: var(--cds-font-size-caption); color: var(--chart-1, #2f6fb3); }
+.vf .chips { display: flex; flex-wrap: wrap; gap: var(--cds-gap-xs); margin: var(--cds-gap-xs) 0 var(--cds-gap-md); }
+.vf .chips button { font: inherit; font-size: var(--cds-font-size-caption); padding: 3px 10px; border-radius: 999px; border: 1px solid var(--color-border-line); background: transparent; color: var(--color-fg); cursor: pointer; }
+.vf .chips button[aria-pressed="true"] { background: var(--chart-1, #2f6fb3); border-color: var(--chart-1, #2f6fb3); color: #fff; }
+.vf td.wrap { white-space: normal; min-width: 160px; }
+.vf .tag { display: inline-block; font-size: 11px; padding: 0 6px; border-radius: 999px; border: 1px solid var(--color-border-line); margin: 1px 2px 1px 0; }
+.vf .led { font-size: 11px; padding: 0 6px; border-radius: 999px; background: var(--color-ok); color: #fff; margin-left: 4px; }
+.vf .linkbtn { font: inherit; font-size: var(--cds-font-size-caption); background: none; border: 0; padding: 0; color: var(--chart-1, #2f6fb3); cursor: pointer; text-decoration: underline; }
+
 </style>
 
 <div class="vf">
   <header id="top">
     <h1>VC fund track records from public filings</h1>
     <p class="sub">Independent estimates rebuilt from Companies House share filings and public disclosures. Not reported by the managers and not investment advice.</p>
-    <p class="take" id="takeaway">For <b data-draw="t_name" class="dash-skeleton">—</b>, holdings are estimated at <b data-draw="t_gross" class="dash-skeleton">—</b> their cost (range <span data-draw="t_range" class="dash-skeleton">—</span>), and <b data-draw="t_dpi" class="dash-skeleton">—</b> of paid-in capital has come back as cash.</p>
+    <nav class="views" data-draw="nav" aria-label="Views"></nav>
+    <p class="take dv" id="takeaway">For <b data-draw="t_name" class="dash-skeleton">—</b>, holdings are estimated at <b data-draw="t_gross" class="dash-skeleton">—</b> their cost (range <span data-draw="t_range" class="dash-skeleton">—</span>), and <b data-draw="t_dpi" class="dash-skeleton">—</b> of paid-in capital has come back as cash.</p>
   </header>
 
-  <section class="controls" id="controls">
+  <section class="controls dv" id="controls">
     <label>Manager
       <select class="dash-select" data-draw="sel_gp" aria-label="Manager" data-source="gps"></select>
     </label>
@@ -68,9 +88,9 @@
       <select class="dash-select" data-draw="sel_fund" aria-label="Fund" data-source="funds"></select>
     </label>
   </section>
-  <p class="about" id="about"><span data-draw="about_struct" class="dash-skeleton">—</span> Estimates as of <span data-draw="about_asof" class="dash-skeleton">—</span>.</p>
+  <p class="about dv" id="about"><span data-draw="about_struct" class="dash-skeleton">—</span> Estimates as of <span data-draw="about_asof" class="dash-skeleton">—</span>.</p>
 
-  <section id="returns">
+  <section class="dv" id="returns">
     <h2>Fund returns</h2>
     <div class="cards">
       <div class="card" id="card-gross"><span class="lab">Gross multiple on cost (Base)</span><span class="big" data-draw="k_gross">—</span><span class="note">Low–High: <span data-draw="k_gross_rng">—</span></span></div>
@@ -81,7 +101,7 @@
     </div>
   </section>
 
-  <section id="overview">
+  <section class="dv" id="overview">
     <h2>Fund overview</h2>
     <div class="cards">
       <div class="card" id="card-cheque"><span class="lab">Median cheque per company</span><span class="big" data-draw="k_cheque">—</span><span class="note" data-draw="k_cheque_n">—</span></div>
@@ -89,13 +109,30 @@
     </div>
   </section>
 
-  <section class="panel" id="by-fund">
+  <section class="panel dv" id="recent">
+    <h2>Recent investments</h2>
+    <p class="sub" data-draw="r_note">—</p>
+    <div class="tablewrap">
+      <table data-source="recent">
+        <thead><tr><th>Date</th><th>Company</th><th>Type</th><th>Round</th><th class="num">Round size</th><th>Fund and amount (filings)</th><th>Source</th></tr></thead>
+        <tbody data-draw="tbl_recent"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="panel dv" id="leaders">
+    <h2>Senior leadership</h2>
+    <div class="people" data-draw="leaders" data-source="leaders"></div>
+    <p class="sub" data-draw="leaders_src" style="margin-top: var(--cds-gap-md)">—</p>
+  </section>
+
+  <section class="panel dv" id="by-fund">
     <h2>Gross multiple by fund</h2>
     <p class="sub">Base estimate, with Low–High range. The dashed line is 1.0x (value equals cost).</p>
     <div class="chart" data-draw="ch_funds" data-source="funds"></div>
   </section>
 
-  <section id="health">
+  <section class="dv" id="health">
     <h2>Portfolio health</h2>
     <div class="grid2">
       <div class="panel" id="status-mix">
@@ -115,14 +152,14 @@
     </div>
   </section>
 
-  <section class="panel" id="holdings-chart">
+  <section class="panel dv" id="holdings-chart">
     <h2>Largest holdings: cost vs estimated value</h2>
     <p class="sub" data-draw="hold_note">—</p>
     <div class="legend"><span><i class="lg-cost"></i>Cost</span><span><i class="lg-val"></i>Estimated value (Base)</span></div>
     <div class="chart" data-draw="ch_hold" data-source="holdings"></div>
   </section>
 
-  <section class="panel" id="holdings-table">
+  <section class="panel dv" id="holdings-table">
     <h2>Holdings</h2>
     <div class="tablewrap">
       <table data-source="holdings" data-row-key="id">
@@ -141,6 +178,27 @@
     </div>
   </section>
 
+  <section class="fv" id="find">
+    <h2>Find a fund</h2>
+    <p class="sub">Search the funds covered by sector and cheque size. Cheque size is each fund's median total invested per company, taken from its filings.</p>
+    <div class="panel" style="margin-top: var(--cds-gap-sm)">
+      <span class="sub">Sectors (a fund matches if it has any of those picked)</span>
+      <div class="chips" data-draw="f_sectors"></div>
+      <div class="controls">
+        <label>Median cheque from <select class="dash-select" data-draw="f_min" aria-label="Minimum median cheque"></select></label>
+        <label>up to <select class="dash-select" data-draw="f_max" aria-label="Maximum median cheque"></select></label>
+        <label>Show <select class="dash-select" data-draw="f_level" aria-label="Rows to show"></select></label>
+      </div>
+    </div>
+    <p class="sub" data-draw="f_count" style="margin-top: var(--cds-gap-md)">—</p>
+    <div class="panel tablewrap">
+      <table data-source="funds">
+        <thead><tr><th>Manager</th><th>Fund</th><th class="num">Median cheque</th><th>Sectors</th><th class="num">Gross multiple (Base)</th><th class="num">Holdings</th><th></th></tr></thead>
+        <tbody data-draw="f_results"></tbody>
+      </table>
+    </div>
+  </section>
+
   <details id="method">
     <summary>Method, definitions and caveats</summary>
     <ul>
@@ -150,6 +208,8 @@
       <li><b>Gross multiple</b> = (cash returned + estimated value) ÷ cost of holdings. <b>Net TVPI</b> = the same after fees and carry, divided by estimated paid-in capital. <b>DPI</b> = cash returned ÷ paid-in.</li>
       <li><b>First invested.</b> A plain month (e.g. "Sep 2024") comes from an allotment that matches the fund's shares exactly. "~" means it is estimated from the round the fund's share class was created in. "by" means the fund first appears on a shareholder statement of that date, so it invested on or before it. A year alone is the accelerator cohort year.</li>
       <li><b>Median cheque</b> is the median total invested per company (first cheque plus any follow-ons), using only holdings whose cost comes from the filings or a published figure. Estimated costs and shares issued at nominal value are left out. Focus sectors are as stated by the manager or in its fund announcements.</li>
+      <li><b>Recent investments</b> combine Companies House filings (new holdings and follow-ons on shareholder statements, dated by the matching allotment) with press reports gathered by Oka, Nordic9 and F4 Fund. "Participated" means the manager is reported in the round but no filing confirms it yet. Round sizes are for the whole round, not the fund's share.</li>
+      <li><b>Find a fund</b> uses sector tags normalised from each manager's stated focus, and the median cheque above.</li>
       <li><b>Low / Base / High</b> vary the markdowns, the value of untraced holdings and undisclosed exit proceeds.</li>
       <li><b>Tax relief is excluded.</b> SEIS/EIS income-tax relief can make investor returns look materially higher; the figures here are on the money invested.</li>
       <li>Ada Ventures shows selected holdings only; its fund totals cover all holdings.</li>
@@ -423,6 +483,134 @@ dash.draw('tbl_hold', (el) => {
   }));
 });
 </script>
+<script>
+// Views: dashboard and Find a fund
+dash.draw('nav', (el) => {
+  const view = dash.params().view === 'find' ? 'find' : 'dash';
+  el.closest('.vf').dataset.view = view;
+  const mk = (v, t) => { const b = document.createElement('button'); b.type = 'button'; b.textContent = t; b.setAttribute('aria-pressed', String(view === v)); b.onclick = () => { dash.setParams({ view: v === 'find' ? 'find' : null }); window.scrollTo(0, 0); }; return b; };
+  el.replaceChildren(mk('dash', 'Fund dashboard'), mk('find', 'Find a fund'));
+});
+
+// Recent investments
+const ago6 = () => { const d = new Date(); d.setMonth(d.getMonth() - 6); return d.toISOString().slice(0, 10); };
+dash.draw('r_note', (el) => {
+  const c = ago6();
+  el.textContent = `Deals dated on or after ${d3.utcFormat('%-d %b %Y')(new Date(c))}, across all of this manager's funds. Press items give the whole round's size; Companies House items give the fund's own amount where the shares could be priced. Filings lag deals by up to a year, so recent rounds are often missing.`;
+});
+dash.draw('tbl_recent', (el) => {
+  const r = dash.data('recent');
+  const msg = (t, cls) => { const tr = document.createElement('tr'); const td = document.createElement('td'); td.colSpan = 7; td.textContent = t; if (cls) td.className = cls; tr.appendChild(td); el.replaceChildren(tr); };
+  if (r.status === 'error') return msg('Recent investments failed to load.', 'err');
+  if (r.status !== 'ok') return el.replaceChildren();
+  const gp = V.sel().gp, c = ago6();
+  const rows = r.data.filter((d) => d.gp === gp && d.date >= c).sort((a, b) => b.date.localeCompare(a.date) || a.company.localeCompare(b.company));
+  if (!rows.length) return msg('No investments found in filings or press for the last six months.');
+  el.replaceChildren(...rows.map((d) => {
+    const tr = document.createElement('tr');
+    const td = (t, cls) => { const x = document.createElement('td'); x.textContent = t; if (cls) x.className = cls; return x; };
+    const co = document.createElement('td'); co.className = 'co'; const cn = document.createElement('div'); cn.textContent = d.company; co.appendChild(cn);
+    if (d.description) { const dd = document.createElement('div'); dd.className = 'desc'; dd.textContent = d.description; co.appendChild(dd); }
+    const rd = td(d.round || 'n/a'); if (d.led === true || d.led === 'true') { const s = document.createElement('span'); s.className = 'led'; s.textContent = 'Led'; rd.appendChild(s); }
+    const fa = td(d.fund ? `${d.fund}${d.amount ? ' · ' + V.gbp(d.amount) : ''}` : '—', 'wrap');
+    const sc = document.createElement('td'); const a = document.createElement('a'); a.href = d.url; a.target = '_blank'; a.rel = 'noopener'; a.textContent = d.source; sc.appendChild(a);
+    tr.append(td(d3.utcFormat('%-d %b %Y')(new Date(d.date))), co, td(d.kind), rd, td(d.round_size || '—', 'num'), fa, sc);
+    return tr;
+  }));
+});
+
+// Senior leadership
+const avColors = () => dash.colors;
+dash.draw('leaders', (el) => {
+  const L = dash.data('leaders');
+  if (L.status === 'error') { const p = document.createElement('p'); p.className = 'err'; p.textContent = 'Leadership failed to load.'; el.replaceChildren(p); return; }
+  if (L.status !== 'ok') { el.replaceChildren(); return; }
+  const gp = V.sel().gp;
+  const rows = L.data.filter((d) => d.gp === gp);
+  el.replaceChildren(...rows.map((d, i) => {
+    const w = document.createElement('div'); w.className = 'person';
+    const av = document.createElement('div'); av.className = 'avatar'; av.textContent = d.initials; av.style.background = avColors()[i % avColors().length]; av.setAttribute('aria-hidden', 'true');
+    const tx = document.createElement('div'); tx.style.minWidth = '0';
+    const n = document.createElement('div'); n.className = 'nm'; n.textContent = d.name;
+    const t = document.createElement('div'); t.className = 'tt'; t.textContent = d.title;
+    const a = document.createElement('a'); a.href = d.linkedin; a.target = '_blank'; a.rel = 'noopener';
+    a.textContent = (d.linkedin_exact === true || d.linkedin_exact === 'true') ? 'LinkedIn profile' : 'Search LinkedIn';
+    tx.append(n, t, a); w.append(av, tx); return w;
+  }));
+});
+dash.draw('leaders_src', (el) => {
+  const L = dash.data('leaders');
+  if (L.status !== 'ok') { el.textContent = ''; return; }
+  const r = L.data.find((d) => d.gp === V.sel().gp);
+  el.replaceChildren(document.createTextNode('Names and titles from the manager’s team page or a fund directory ('));
+  if (r) { const a = document.createElement('a'); a.href = r.source; a.target = '_blank'; a.rel = 'noopener'; a.textContent = 'source'; el.append(a); }
+  el.append(document.createTextNode('). "LinkedIn profile" links come from that page; "Search LinkedIn" opens a people search where no profile was linked. Photos are not copied from other sites, so initials stand in.'));
+});
+
+// Find a fund
+const SECT = ['Climate & energy', 'Health & life sciences', 'Deep tech & science', 'AI & software', 'Fintech', 'Consumer', 'Proptech & built environment', 'Impact', 'Regional', 'Generalist'];
+const CHQ = [[0, 'Any'], [100e3, '£100k'], [250e3, '£250k'], [500e3, '£500k'], [1e6, '£1m'], [2e6, '£2m'], [5e6, '£5m'], [1e7, '£10m']];
+const fp = () => { const p = dash.params(); return { s: p.fs ? p.fs.split('|') : [], min: +p.fmin || 0, max: +p.fmax || 0, lvl: p.flevel === 'manager' ? 'manager' : 'fund' }; };
+dash.draw('f_sectors', (el) => {
+  const { s } = fp();
+  el.replaceChildren(...SECT.map((t) => { const b = document.createElement('button'); b.type = 'button'; b.textContent = t; const on = s.includes(t); b.setAttribute('aria-pressed', String(on));
+    b.onclick = () => { const n = on ? s.filter((x) => x !== t) : s.concat(t); dash.setParams({ fs: n.join('|') || null }); }; return b; }));
+});
+const chqSel = (name, key, anyLabel) => dash.draw(name, (el) => {
+  const v = fp()[key];
+  el.replaceChildren(...CHQ.map(([n, t]) => new Option(n ? t : anyLabel, String(n))));
+  el.value = String(v); el.onchange = () => dash.setParams({ ['f' + key]: +el.value ? el.value : null });
+});
+chqSel('f_min', 'min', 'Any');
+chqSel('f_max', 'max', 'No limit');
+dash.draw('f_level', (el) => {
+  el.replaceChildren(new Option('Individual funds', 'fund'), new Option('One row per manager', 'manager'));
+  el.value = fp().lvl; el.onchange = () => dash.setParams({ flevel: el.value === 'manager' ? 'manager' : null });
+});
+const findRows = () => {
+  const f = dash.data('funds'); if (f.status !== 'ok') return { status: f.status, rows: [] };
+  const { s, min, max, lvl } = fp();
+  const agg = (r) => r.aggregate === true || r.aggregate === 'true';
+  let rows;
+  if (lvl === 'manager') {
+    const by = d3.group(f.data, (r) => r.gp);
+    rows = [...by.values()].map((v) => v.find((r) => r.fund === 'All vehicles') || v.find(agg) || v[0]);
+  } else rows = f.data.filter((r) => !agg(r));
+  rows = rows.filter((r) => {
+    const tags = String(r.sectors || '').split('; ');
+    if (s.length && !s.some((t) => tags.includes(t))) return false;
+    const c = r.median_cheque == null || r.median_cheque === '' ? null : +r.median_cheque;
+    if ((min || max) && c == null) return false;
+    if (min && c < min) return false;
+    if (max && c > max) return false;
+    return true;
+  });
+  rows.sort((a, b) => (+a.median_cheque || 0) - (+b.median_cheque || 0) || a.gp.localeCompare(b.gp));
+  return { status: 'ok', rows };
+};
+dash.draw('f_count', (el) => {
+  const { status, rows } = findRows();
+  if (status !== 'ok') { el.textContent = '—'; return; }
+  const m = new Set(rows.map((r) => r.gp)).size;
+  el.textContent = `${rows.length} ${fp().lvl === 'manager' ? 'managers' : `funds from ${m} managers`} match, sorted by median cheque. Pick a row to open it in the dashboard.`;
+});
+dash.draw('f_results', (el) => {
+  const { status, rows } = findRows();
+  if (status === 'error') { const tr = document.createElement('tr'); const td = document.createElement('td'); td.colSpan = 7; td.className = 'err'; td.textContent = 'Fund data failed to load.'; tr.appendChild(td); el.replaceChildren(tr); return; }
+  if (status !== 'ok') { el.replaceChildren(); return; }
+  if (!rows.length) { const tr = document.createElement('tr'); const td = document.createElement('td'); td.colSpan = 7; td.textContent = 'No fund matches. Try fewer filters.'; tr.appendChild(td); el.replaceChildren(tr); return; }
+  el.replaceChildren(...rows.map((r) => {
+    const tr = document.createElement('tr');
+    const td = (t, cls) => { const x = document.createElement('td'); x.textContent = t; if (cls) x.className = cls; return x; };
+    const sc = td('', 'wrap'); String(r.sectors || '').split('; ').filter(Boolean).forEach((t) => { const s = document.createElement('span'); s.className = 'tag'; s.textContent = t; sc.appendChild(s); });
+    const go = document.createElement('td'); const b = document.createElement('button'); b.type = 'button'; b.className = 'linkbtn'; b.textContent = 'Open';
+    b.onclick = () => { dash.setParams({ view: null, gp: r.gp, fund: r.fund }); window.scrollTo(0, 0); }; go.appendChild(b);
+    tr.append(td(r.gp), td(r.fund, 'wrap'), td(V.gbp(r.median_cheque), 'num'), sc, td(V.fx(r.gross_base), 'num'), td(r.holdings == null ? 'n/a' : String(r.holdings), 'num'), go);
+    return tr;
+  }));
+});
+</script>
+
 
 </main>
 <footer class="site-foot">Estimates as of 1 December 2026, updated 6 December 2026. Built from Companies House data (Crown copyright, Open Government Licence v3.0). Not investment advice.</footer>
