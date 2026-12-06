@@ -1,0 +1,27 @@
+:root {
+  --font-anthropic-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-anthropic-serif: Georgia, "Times New Roman", serif;
+  --color-bg: #fbfaf7; --color-fg: #1f1e1c; --color-fg-muted: #6b6862; --color-panel: #ffffff; --color-border-line: #e4e1da;
+  --color-bad: #b4362c; --color-warn: #a86a12; --color-ok: #2f7d4f;
+  --chart-1: #2f6fb3; --chart-2: #d9822b; --chart-3: #3a9b6b; --chart-4: #8e5bb5;
+  --cds-chart-axis: #c9c5bc; --cds-chart-muted: #c8c4bb; --cds-chart-reference: #8a867e; --cds-chart-status-critical: #b4362c;
+  --cds-text-secondary: #6b6862; --cds-surface-popover: #ffffff; --cds-border: #e4e1da; --cds-shadow-popover: 0 4px 16px rgba(0,0,0,.12);
+  --cds-font-size-caption: 12.5px; --cds-font-size-body: 15px; --cds-font-size-heading: 17px; --cds-font-size-title: 30px; --cds-font-weight-medium: 600;
+  --cds-gap-xs: 4px; --cds-gap-sm: 8px; --cds-gap-md: 12px; --cds-gap-xl: 28px; --cds-pad-sm: 8px; --cds-pad-lg: 16px; --cds-radius: 8px;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-bg: #1b1a18; --color-fg: #ece9e3; --color-fg-muted: #a39f97; --color-panel: #242320; --color-border-line: #3a3833;
+    --color-bad: #e2675c; --color-warn: #d9a24a; --color-ok: #5cba82;
+    --chart-1: #6ea6e0; --chart-2: #e8a25d; --chart-3: #63c193; --chart-4: #b28ad6;
+    --cds-chart-axis: #4a4741; --cds-chart-muted: #55524b; --cds-chart-reference: #8f8b83;
+    --cds-text-secondary: #a39f97; --cds-surface-popover: #2c2b27; --cds-border: #3a3833; --cds-shadow-popover: 0 4px 16px rgba(0,0,0,.5);
+  }
+}
+html { background: var(--color-bg); }
+body { margin: 0; padding: 32px 20px 48px; }
+main { max-width: 1120px; margin: 0 auto; }
+.dash-select { font: inherit; font-size: var(--cds-font-size-body); color: var(--color-fg); background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: 6px; padding: 6px 28px 6px 10px; min-width: 220px; max-width: 100%; }
+.dash-skeleton { color: var(--color-fg-muted); }
+.site-foot { max-width: 1120px; margin: 32px auto 0; font-family: var(--font-anthropic-sans); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+@media (max-width: 600px) { body { padding: 20px 12px 40px; } :root { --cds-font-size-title: 24px; } }

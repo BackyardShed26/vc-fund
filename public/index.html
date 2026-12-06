@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VC fund track records from public filings</title>
+<meta name="description" content="Independent estimates of UK venture fund performance, rebuilt from Companies House share filings and public disclosures.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%232f6fb3'/%3E%3Cpath d='M7 23V15M13 23V10M19 23V13M25 23V7' stroke='white' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="theme.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script src="dash-runtime.js"></script>
+</head>
+<body>
+<main>
+<style>
+.vf { font-family: var(--font-anthropic-sans); color: var(--color-fg); display: flex; flex-direction: column; gap: var(--cds-gap-xl); }
+.vf h1 { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0; }
+.vf h2 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0 0 var(--cds-gap-xs); }
+.vf .sub { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); margin: 0; }
+.vf .take { font-size: var(--cds-font-size-body); margin: var(--cds-gap-sm) 0 0; max-width: 60em; }
+.vf .take b { font-variant-numeric: tabular-nums; }
+.vf .controls { display: flex; flex-wrap: wrap; gap: var(--cds-gap-md); align-items: end; }
+.vf .controls label { display: flex; flex-direction: column; gap: var(--cds-gap-xs); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+.vf .about { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: 0; max-width: 60em; }
+.vf .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: var(--cds-gap-md); }
+.vf .card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); display: flex; flex-direction: column; gap: var(--cds-gap-xs); min-width: 0; }
+.vf .card .lab { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+.vf .card .big { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); font-variant-numeric: tabular-nums; line-height: 1.1; }
+.vf .card .note { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); font-variant-numeric: tabular-nums; }
+.vf .panel { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); min-width: 0; }
+.vf .grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: var(--cds-gap-md); }
+.vf .chart { position: relative; min-height: 180px; width: 100%; }
+.vf .chart svg { display: block; width: 100%; overflow: visible; }
+.vf .chart text { font-size: var(--cds-font-size-caption); fill: var(--cds-text-secondary); }
+.vf .tip { position: absolute; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover); border-radius: var(--cds-radius); padding: var(--cds-pad-sm); font-size: var(--cds-font-size-caption); white-space: nowrap; z-index: 2; }
+.vf .tip b { display: block; color: var(--color-fg); }
+.vf .legend { display: flex; flex-wrap: wrap; gap: var(--cds-gap-md); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: var(--cds-gap-xs) 0 var(--cds-gap-sm); }
+.vf .legend i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 4px; vertical-align: -1px; }
+.vf .tablewrap { overflow-x: auto; }
+.vf table { border-collapse: collapse; width: 100%; font-size: var(--cds-font-size-caption); font-variant-numeric: tabular-nums; }
+.vf th, .vf td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--color-border-line); white-space: nowrap; }
+.vf th { color: var(--color-fg-muted); font-weight: var(--cds-font-weight-medium); }
+.vf th.num, .vf td.num { text-align: right; }
+.vf .card.wide { grid-column: 1 / -1; }
+.vf .card .focus { font-size: var(--cds-font-size-body); line-height: 1.4; }
+.vf td.co { white-space: normal; min-width: 220px; max-width: 360px; }
+.vf td.co .desc { color: var(--color-fg-muted); margin-top: 2px; }
+.vf .pill { display: inline-block; padding: 1px 6px; border-radius: 999px; border: 1px solid var(--color-border-line); }
+.vf .st-bad { color: var(--color-bad); } .vf .st-warn { color: var(--color-warn); } .vf .st-ok { color: var(--color-ok); }
+.vf .err { color: var(--color-bad); font-size: var(--cds-font-size-caption); }
+.vf details { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); max-width: 60em; }
+.vf details summary { cursor: pointer; color: var(--color-fg); font-size: var(--cds-font-size-body); }
+.vf details li { margin-bottom: var(--cds-gap-xs); }
+</style>
+
+<div class="vf">
+  <header id="top">
+    <h1>VC fund track records from public filings</h1>
+    <p class="sub">Independent estimates rebuilt from Companies House share filings and public disclosures. Not reported by the managers and not investment advice.</p>
+    <p class="take" id="takeaway">For <b data-draw="t_name" class="dash-skeleton">—</b>, holdings are estimated at <b data-draw="t_gross" class="dash-skeleton">—</b> their cost (range <span data-draw="t_range" class="dash-skeleton">—</span>), and <b data-draw="t_dpi" class="dash-skeleton">—</b> of paid-in capital has come back as cash.</p>
+  </header>
+
+  <section class="controls" id="controls">
+    <label>Manager
+      <select class="dash-select" data-draw="sel_gp" aria-label="Manager" data-source="gps"></select>
+    </label>
+    <label>Fund
+      <select class="dash-select" data-draw="sel_fund" aria-label="Fund" data-source="funds"></select>
+    </label>
+  </section>
+  <p class="about" id="about"><span data-draw="about_struct" class="dash-skeleton">—</span> Estimates as of <span data-draw="about_asof" class="dash-skeleton">—</span>.</p>
+
+  <section id="returns">
+    <h2>Fund returns</h2>
+    <div class="cards">
+      <div class="card" id="card-gross"><span class="lab">Gross multiple on cost (Base)</span><span class="big" data-draw="k_gross">—</span><span class="note">Low–High: <span data-draw="k_gross_rng">—</span></span></div>
+      <div class="card" id="card-net"><span class="lab">Net TVPI after fees and carry (Base)</span><span class="big" data-draw="k_net">—</span><span class="note">Low–High: <span data-draw="k_net_rng">—</span></span></div>
+      <div class="card" id="card-dpi"><span class="lab">DPI: cash returned ÷ paid-in</span><span class="big" data-draw="k_dpi">—</span><span class="note">Distributions to date</span></div>
+      <div class="card" id="card-loss"><span class="lab">Loss ratio by cost (Base)</span><span class="big" data-draw="k_loss">—</span><span class="note">Written off, plus untraced at Base mark</span></div>
+      <div class="card" id="card-cov"><span class="lab">Cost traced to filings</span><span class="big" data-draw="k_cov">—</span><span class="note">Confidence grade <span data-draw="k_grade">—</span></span></div>
+    </div>
+  </section>
+
+  <section id="overview">
+    <h2>Fund overview</h2>
+    <div class="cards">
+      <div class="card" id="card-cheque"><span class="lab">Median cheque per company</span><span class="big" data-draw="k_cheque">—</span><span class="note" data-draw="k_cheque_n">—</span></div>
+      <div class="card wide" id="card-focus"><span class="lab">Focus sectors</span><span class="focus" data-draw="k_focus">—</span><span class="note">As stated by the manager or in its fund announcements</span></div>
+    </div>
+  </section>
+
+  <section class="panel" id="by-fund">
+    <h2>Gross multiple by fund</h2>
+    <p class="sub">Base estimate, with Low–High range. The dashed line is 1.0x (value equals cost).</p>
+    <div class="chart" data-draw="ch_funds" data-source="funds"></div>
+  </section>
+
+  <section id="health">
+    <h2>Portfolio health</h2>
+    <div class="grid2">
+      <div class="panel" id="status-mix">
+        <h2>Cost by status</h2>
+        <p class="sub">How much of the cost sits in each outcome. "Stale" means no priced round for over 36 months.</p>
+        <div class="chart" data-draw="ch_status" data-source="status_mix"></div>
+      </div>
+      <div class="panel" id="concentration">
+        <h2>Concentration</h2>
+        <div class="cards">
+          <div class="card"><span class="lab">Holdings</span><span class="big" data-draw="k_hold">—</span></div>
+          <div class="card"><span class="lab">Top holding's share of value</span><span class="big" data-draw="k_top1">—</span></div>
+          <div class="card"><span class="lab">Top 3 share of value</span><span class="big" data-draw="k_top3">—</span></div>
+        </div>
+        <p class="sub" data-draw="conc_note">—</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel" id="holdings-chart">
+    <h2>Largest holdings: cost vs estimated value</h2>
+    <p class="sub" data-draw="hold_note">—</p>
+    <div class="legend"><span><i class="lg-cost"></i>Cost</span><span><i class="lg-val"></i>Estimated value (Base)</span></div>
+    <div class="chart" data-draw="ch_hold" data-source="holdings"></div>
+  </section>
+
+  <section class="panel" id="holdings-table">
+    <h2>Holdings</h2>
+    <div class="tablewrap">
+      <table data-source="holdings" data-row-key="id">
+        <thead><tr>
+          <th data-field="company">Company</th>
+          <th data-field="fund">Fund</th>
+          <th data-field="first_invested">First invested</th>
+          <th data-field="status">Status</th>
+          <th class="num" data-field="cost">Cost</th>
+          <th class="num" data-field="value_base">Value (Base)</th>
+          <th class="num" data-field="multiple">Multiple</th>
+          <th data-field="cost_basis">Cost basis</th>
+        </tr></thead>
+        <tbody data-draw="tbl_hold"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <details id="method">
+    <summary>Method, definitions and caveats</summary>
+    <ul>
+      <li><b>Where the numbers come from.</b> Holdings and share prices were read from Companies House filings: allotment returns (SH01) for the price paid, and confirmation statements (CS01) for who holds the shares. Fund sizes come from the managers' own announcements and crowdfunding pages. No manager-reported NAVs were available.</li>
+      <li><b>Cost.</b> "Derived (matched allotment)" means each increase in the fund's holding was matched to the allotment of exactly that many shares, and that allotment's own price is used. "Nominal" means the shares were issued at nominal value, so they have no cost and no multiple (used for Carbon13's venture-builder stakes). Where a filer typed the total nominal value instead of a price, the entry is ignored rather than read as a price. "Derived" means shares held × the price paid in the filing. "Estimated" means the fund's remaining capital spread evenly over holdings whose price could not be read. "Disclosed" means a published figure.</li>
+      <li><b>Value.</b> Active holdings are marked at their latest priced round. Holdings with no priced round for over 36 months are marked down (Base 50%). Written-off companies are zero. Brands that could not be matched to a company are carried at a fraction of cost (Base 0.25x).</li>
+      <li><b>Gross multiple</b> = (cash returned + estimated value) ÷ cost of holdings. <b>Net TVPI</b> = the same after fees and carry, divided by estimated paid-in capital. <b>DPI</b> = cash returned ÷ paid-in.</li>
+      <li><b>First invested.</b> A plain month (e.g. "Sep 2024") comes from an allotment that matches the fund's shares exactly. "~" means it is estimated from the round the fund's share class was created in. "by" means the fund first appears on a shareholder statement of that date, so it invested on or before it. A year alone is the accelerator cohort year.</li>
+      <li><b>Median cheque</b> is the median total invested per company (first cheque plus any follow-ons), using only holdings whose cost comes from the filings or a published figure. Estimated costs and shares issued at nominal value are left out. Focus sectors are as stated by the manager or in its fund announcements.</li>
+      <li><b>Low / Base / High</b> vary the markdowns, the value of untraced holdings and undisclosed exit proceeds.</li>
+      <li><b>Tax relief is excluded.</b> SEIS/EIS income-tax relief can make investor returns look materially higher; the figures here are on the money invested.</li>
+      <li>Ada Ventures shows selected holdings only; its fund totals cover all holdings.</li>
+      <li>Estimates can be wrong. Share prices were read by OCR from scanned forms, and private-company values change without public notice. Corrections are welcome.</li>
+    </ul>
+  </details>
+</div>
+
+<script>
+window.VF = (() => {
+  const fx = (v) => (v == null || v === '' || isNaN(+v)) ? 'n/a' : d3.format('.2f')(+v) + 'x';
+  const pc = (v) => (v == null || v === '' || isNaN(+v)) ? 'n/a' : d3.format('.0%')(+v);
+  const gbp = (v) => {
+    if (v == null || v === '' || isNaN(+v)) return 'n/a';
+    v = +v; const a = Math.abs(v);
+    if (a >= 1e6) return '£' + d3.format('.2f')(v / 1e6) + 'm';
+    if (a >= 1e3) return '£' + d3.format('.0f')(v / 1e3) + 'k';
+    return '£' + d3.format(',.0f')(v);
+  };
+  const enc = (s) => String(s).replace(/%/g, '%25').replace(/&/g, '%26').replace(/=/g, '%3D');
+  const sel = () => {
+    const p = dash.params();
+    const f = dash.data('funds');
+    const rows = f.status === 'ok' ? f.data : [];
+    const gp = p.gp || 'Sustainable Ventures';
+    const ofGp = rows.filter((r) => r.gp === gp);
+    let row = ofGp.find((r) => r.fund === p.fund) || ofGp.find((r) => r.fund === 'All vehicles') || ofGp[0] || null;
+    return { gp, row, ofGp, status: f.status };
+  };
+  const holdingsFor = () => {
+    const h = dash.data('holdings');
+    const { gp, row } = sel();
+    if (h.status !== 'ok' || !row) return { status: h.status, rows: [] };
+    const agg = row.aggregate === true || row.aggregate === 'true';
+    let rows = h.data.filter((r) => r.gp === gp);
+    if (agg && row.fund === 'All Accelerator funds') rows = rows.filter((r) => !String(r.fund).startsWith('Impact'));
+    else if (!agg) rows = rows.filter((r) => r.fund === row.fund);
+    return { status: 'ok', rows };
+  };
+  const mark = (el, text, field, row, src) => {
+    const s = document.createElement('span');
+    s.textContent = text;
+    if (row) { s.setAttribute('data-source', src || 'funds'); s.setAttribute('data-field', field); s.setAttribute('data-where', 'id=' + enc(row.id)); }
+    el.replaceChildren(s);
+    el.classList.remove('dash-skeleton');
+  };
+  const statusClass = (s) => s === 'Written off' ? 'st-bad' : s === 'Active – stale' ? 'st-warn' : s === 'Active' ? 'st-ok' : '';
+  const statusColor = (s) => s === 'Written off' ? 'var(--cds-chart-status-critical)' : s === 'Active – stale' ? 'var(--color-warn)' : s === 'Active' ? dash.colors[0] : 'var(--cds-chart-muted)';
+  return { fx, pc, gbp, enc, sel, holdingsFor, mark, statusClass, statusColor };
+})();
+</script>
+
+<script>
+dash.calc('status_mix', {
+  title: 'Cost and value by status',
+  description: 'Holdings of the selected manager and fund, grouped by status.',
+  inputs: ['holdings', 'funds'],
+  fn: (holdings, funds) => {
+    const p = dash.params();
+    const gp = p.gp || 'Sustainable Ventures';
+    const ofGp = funds.filter((r) => r.gp === gp);
+    const row = ofGp.find((r) => r.fund === p.fund) || ofGp.find((r) => r.fund === 'All vehicles') || ofGp[0];
+    if (!row) return [];
+    const agg = row.aggregate === true || row.aggregate === 'true';
+    let rows = holdings.filter((r) => r.gp === gp);
+    if (agg && row.fund === 'All Accelerator funds') rows = rows.filter((r) => !String(r.fund).startsWith('Impact'));
+    else if (!agg) rows = rows.filter((r) => r.fund === row.fund);
+    const order = ['Active', 'Active – stale', 'Exited', 'Unverified', 'Untraced', 'Written off'];
+    const g = d3.rollup(rows, (v) => ({ companies: v.length, cost: d3.sum(v, (d) => +d.cost || 0), value: d3.sum(v, (d) => +d.value_base || 0) }), (d) => d.status);
+    return order.filter((s) => g.has(s)).map((s) => ({ status: s, companies: g.get(s).companies, cost: Math.round(g.get(s).cost), value: Math.round(g.get(s).value) }));
+  },
+});
+</script>
+
+<script>
+const V = window.VF;
+document.querySelectorAll('.lg-cost').forEach((i) => { i.style.background = 'var(--cds-chart-muted)'; });
+document.querySelectorAll('.lg-val').forEach((i) => { i.style.background = dash.colors[0]; });
+
+dash.draw('sel_gp', (el) => {
+  const g = dash.data('gps');
+  const rows = g.status === 'ok' ? g.data : [];
+  el.replaceChildren(...rows.map((r) => new Option(r.gp, r.gp)));
+  el.value = V.sel().gp;
+  el.onchange = () => dash.setParams({ gp: el.value, fund: null });
+});
+dash.draw('sel_fund', (el) => {
+  const { ofGp, row } = V.sel();
+  el.replaceChildren(...ofGp.map((r) => new Option(r.fund, r.fund)));
+  if (row) el.value = row.fund;
+  el.onchange = () => dash.setParams({ fund: el.value });
+});
+
+const gpRow = () => { const g = dash.data('gps'); const gp = V.sel().gp; return g.status === 'ok' ? g.data.find((r) => r.gp === gp) : null; };
+dash.draw('about_struct', (el) => { const r = gpRow(); if (!r) { el.textContent = '—'; return; } const s = document.createElement('span'); s.textContent = r.entity + '. ' + r.structure + '.'; s.setAttribute('data-source', 'gps'); s.setAttribute('data-field', 'structure'); s.setAttribute('data-where', 'gp=' + V.enc(r.gp)); el.replaceChildren(s); el.classList.remove('dash-skeleton'); });
+dash.draw('about_asof', (el) => { const r = gpRow(); if (!r) { el.textContent = '—'; return; } const s = document.createElement('span'); s.textContent = d3.utcFormat('%-d %b %Y')(new Date(r.as_of)); s.setAttribute('data-source', 'gps'); s.setAttribute('data-field', 'as_of'); s.setAttribute('data-where', 'gp=' + V.enc(r.gp)); el.replaceChildren(s); el.classList.remove('dash-skeleton'); });
+
+const kpi = (name, field, fmt) => dash.draw(name, (el) => {
+  const { row, status } = V.sel();
+  if (status !== 'ok' || !row) { el.textContent = '—'; return; }
+  V.mark(el, fmt(row[field]), field, row);
+});
+kpi('t_name', 'fund', (v) => V.sel().gp + ' · ' + v);
+kpi('t_gross', 'gross_base', V.fx);
+kpi('t_dpi', 'dpi', V.fx);
+kpi('k_gross', 'gross_base', V.fx);
+kpi('k_net', 'net_base', V.fx);
+kpi('k_dpi', 'dpi', V.fx);
+kpi('k_loss', 'loss_ratio', V.pc);
+kpi('k_cov', 'coverage', V.pc);
+kpi('k_grade', 'grade', (v) => v || 'n/a');
+kpi('k_hold', 'holdings', (v) => v == null ? 'n/a' : String(v));
+kpi('k_top1', 'top1', V.pc);
+kpi('k_top3', 'top3', V.pc);
+kpi('k_cheque', 'median_cheque', V.gbp);
+kpi('k_focus', 'focus', (v) => v || 'Not stated');
+dash.draw('k_cheque_n', (el) => {
+  const { row } = V.sel();
+  if (!row) { el.textContent = '—'; return; }
+  el.textContent = row.cheque_n ? `Total invested per company, from ${row.cheque_n} of ${row.cheque_of} holdings with a cost taken from the filings` : 'No holding has a cost taken from the filings';
+});
+
+const range = (name, lo, hi) => dash.draw(name, (el) => {
+  const { row, status } = V.sel();
+  if (status !== 'ok' || !row) { el.textContent = '—'; return; }
+  const a = document.createElement('span'); a.textContent = V.fx(row[lo]);
+  a.setAttribute('data-source', 'funds'); a.setAttribute('data-field', lo); a.setAttribute('data-where', 'id=' + V.enc(row.id));
+  const b = document.createElement('span'); b.textContent = V.fx(row[hi]);
+  b.setAttribute('data-source', 'funds'); b.setAttribute('data-field', hi); b.setAttribute('data-where', 'id=' + V.enc(row.id));
+  el.replaceChildren(a, document.createTextNode('–'), b);
+  el.classList.remove('dash-skeleton');
+});
+range('t_range', 'gross_low', 'gross_high');
+range('k_gross_rng', 'gross_low', 'gross_high');
+range('k_net_rng', 'net_low', 'net_high');
+
+dash.draw('conc_note', (el) => {
+  const { row } = V.sel();
+  if (!row) { el.textContent = '—'; return; }
+  const agg = row.aggregate === true || row.aggregate === 'true';
+  el.textContent = agg ? 'Concentration is shown for individual funds; pick one above.' : 'Share of the fund’s Base-case value held by its largest positions.';
+});
+dash.draw('hold_note', (el) => {
+  const r = gpRow();
+  el.textContent = 'Top 15 by size. ' + (r ? r.holdings_note : '');
+});
+
+// Fund comparison chart
+dash.draw('ch_funds', (el) => {
+  const f = dash.data('funds');
+  if (f.status === 'error') { el.innerHTML = ''; const p = document.createElement('p'); p.className = 'err'; p.textContent = 'Fund data failed to load.'; el.replaceChildren(p); return; }
+  if (f.status !== 'ok') { el.textContent = '—'; return; }
+  const { gp, row: cur } = V.sel();
+  const rows = f.data.filter((r) => r.gp === gp && !(r.aggregate === true || r.aggregate === 'true'));
+  const W = el.clientWidth || 600, bh = 26, m = { t: 8, r: 56, b: 24, l: 10 };
+  const svg = d3.create('svg').attr('role', 'img').attr('aria-label', 'Gross multiple on cost by fund, Base with Low to High range');
+  el.replaceChildren(svg.node());
+  const labels = svg.append('g');
+  labels.selectAll('text').data(rows).join('text').text((d) => d.fund);
+  let lw = 0; labels.selectAll('text').each(function () { lw = Math.max(lw, this.getComputedTextLength()); });
+  labels.remove();
+  m.l = Math.min(lw + 12, W * 0.45);
+  const H = m.t + m.b + rows.length * bh;
+  svg.attr('viewBox', `0 0 ${W} ${H}`).attr('height', H);
+  const xmax = Math.max(1.5, d3.max(rows, (d) => +d.gross_high || +d.gross_base || 0) * 1.05);
+  const x = d3.scaleLinear().domain([0, xmax]).range([m.l, W - m.r]);
+  const y = d3.scaleBand().domain(rows.map((d) => d.fund)).range([m.t, H - m.b]).padding(0.3);
+  svg.append('g').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(Math.max(2, Math.floor((W - m.l - m.r) / 70))).tickFormat((v) => v + 'x')).call((g) => g.select('.domain').attr('stroke', 'var(--cds-chart-axis)')).call((g) => g.selectAll('line').attr('stroke', 'var(--cds-chart-axis)'));
+  svg.append('line').attr('x1', x(1)).attr('x2', x(1)).attr('y1', m.t).attr('y2', H - m.b).attr('stroke', 'var(--cds-chart-reference)').attr('stroke-dasharray', '4 3');
+  svg.append('g').selectAll('text').data(rows).join('text').attr('x', m.l - 8).attr('y', (d) => y(d.fund) + y.bandwidth() / 2).attr('dy', '0.35em').attr('text-anchor', 'end').text((d) => d.fund);
+  const g = svg.append('g').selectAll('g').data(rows).join('g');
+  g.append('rect').attr('x', x(0)).attr('y', (d) => y(d.fund)).attr('height', y.bandwidth()).attr('width', (d) => Math.max(0, x(+d.gross_base || 0) - x(0))).attr('rx', 2)
+    .style('fill', (d) => (cur && d.fund === cur.fund) ? dash.colors[0] : 'var(--cds-chart-muted)');
+  g.filter((d) => d.gross_low != null && d.gross_high != null).append('line').attr('x1', (d) => x(+d.gross_low)).attr('x2', (d) => x(+d.gross_high)).attr('y1', (d) => y(d.fund) + y.bandwidth() / 2).attr('y2', (d) => y(d.fund) + y.bandwidth() / 2).style('stroke', 'var(--color-fg)').attr('stroke-width', 1.5);
+  g.append('text').attr('x', (d) => x(Math.max(+d.gross_base || 0, +d.gross_high || 0)) + 6).attr('y', (d) => y(d.fund) + y.bandwidth() / 2).attr('dy', '0.35em').text((d) => V.fx(d.gross_base));
+  const tip = document.createElement('div'); tip.className = 'tip'; tip.hidden = true; el.appendChild(tip);
+  g.on('pointermove', (e, d) => {
+    const b = document.createElement('b'); b.textContent = d.fund;
+    const l1 = document.createElement('div'); l1.textContent = `Gross ${V.fx(d.gross_base)} (${V.fx(d.gross_low)}–${V.fx(d.gross_high)})`;
+    const l2 = document.createElement('div'); l2.textContent = `Net TVPI ${V.fx(d.net_base)} · DPI ${V.fx(d.dpi)}`;
+    const l3 = document.createElement('div'); l3.textContent = `Cost ${V.gbp(d.cost)} · ${d.holdings} holdings`;
+    tip.replaceChildren(b, l1, l2, l3); tip.hidden = false;
+    const [px, py] = d3.pointer(e, el);
+    tip.style.left = Math.min(px + 12, el.clientWidth - tip.offsetWidth - 4) + 'px'; tip.style.top = (py + 12) + 'px';
+  }).on('pointerleave', () => { tip.hidden = true; })
+    .on('click', (e, d) => dash.setParams({ fund: d.fund })).style('cursor', 'pointer');
+});
+
+// Status mix chart
+dash.draw('ch_status', (el) => {
+  const s = dash.data('status_mix');
+  if (s.status === 'error') { const p = document.createElement('p'); p.className = 'err'; p.textContent = 'Could not group holdings by status.'; el.replaceChildren(p); return; }
+  if (s.status !== 'ok' || !s.data) { el.textContent = '—'; return; }
+  const rows = s.data;
+  const W = el.clientWidth || 400, bh = 28, m = { t: 6, r: 80, b: 6, l: 10 };
+  const svg = d3.create('svg').attr('role', 'img').attr('aria-label', 'Cost of holdings by status');
+  el.replaceChildren(svg.node());
+  const tmp = svg.append('g'); tmp.selectAll('text').data(rows).join('text').text((d) => d.status);
+  let lw = 0; tmp.selectAll('text').each(function () { lw = Math.max(lw, this.getComputedTextLength()); }); tmp.remove();
+  m.l = lw + 12;
+  const H = m.t + m.b + Math.max(1, rows.length) * bh;
+  svg.attr('viewBox', `0 0 ${W} ${H}`).attr('height', H);
+  const x = d3.scaleLinear().domain([0, d3.max(rows, (d) => d.cost) || 1]).range([m.l, W - m.r]);
+  const y = d3.scaleBand().domain(rows.map((d) => d.status)).range([m.t, H - m.b]).padding(0.3);
+  svg.append('g').selectAll('text').data(rows).join('text').attr('x', m.l - 8).attr('y', (d) => y(d.status) + y.bandwidth() / 2).attr('dy', '0.35em').attr('text-anchor', 'end').text((d) => d.status);
+  const g = svg.append('g').selectAll('g').data(rows).join('g');
+  g.append('rect').attr('x', x(0)).attr('y', (d) => y(d.status)).attr('height', y.bandwidth()).attr('width', (d) => x(d.cost) - x(0)).attr('rx', 2).style('fill', (d) => V.statusColor(d.status));
+  g.append('text').attr('x', (d) => x(d.cost) + 6).attr('y', (d) => y(d.status) + y.bandwidth() / 2).attr('dy', '0.35em').text((d) => `${V.gbp(d.cost)} · ${d.companies}`);
+  const tip = document.createElement('div'); tip.className = 'tip'; tip.hidden = true; el.appendChild(tip);
+  g.on('pointermove', (e, d) => {
+    const b = document.createElement('b'); b.textContent = d.status;
+    const l1 = document.createElement('div'); l1.textContent = `${d.companies} holdings · cost ${V.gbp(d.cost)}`;
+    const l2 = document.createElement('div'); l2.textContent = `Estimated value (Base) ${V.gbp(d.value)}`;
+    tip.replaceChildren(b, l1, l2); tip.hidden = false;
+    const [px, py] = d3.pointer(e, el);
+    tip.style.left = Math.min(px + 12, el.clientWidth - tip.offsetWidth - 4) + 'px'; tip.style.top = (py + 12) + 'px';
+  }).on('pointerleave', () => { tip.hidden = true; });
+});
+
+// Holdings chart: cost vs value
+dash.draw('ch_hold', (el) => {
+  const h = V.holdingsFor();
+  if (h.status === 'error') { const p = document.createElement('p'); p.className = 'err'; p.textContent = 'Holdings failed to load.'; el.replaceChildren(p); return; }
+  if (h.status !== 'ok') { el.textContent = '—'; return; }
+  const rows = h.rows.slice().sort((a, b) => Math.max(+b.cost, +b.value_base || 0) - Math.max(+a.cost, +a.value_base || 0)).slice(0, 15);
+  const W = el.clientWidth || 600, bh = 30, m = { t: 6, r: 64, b: 24, l: 10 };
+  const svg = d3.create('svg').attr('role', 'img').attr('aria-label', 'Cost and estimated value of the largest holdings');
+  el.replaceChildren(svg.node());
+  const tmp = svg.append('g'); tmp.selectAll('text').data(rows).join('text').text((d) => d.company);
+  let lw = 0; tmp.selectAll('text').each(function () { lw = Math.max(lw, this.getComputedTextLength()); }); tmp.remove();
+  m.l = Math.min(lw + 12, W * 0.42);
+  const H = m.t + m.b + Math.max(1, rows.length) * bh;
+  svg.attr('viewBox', `0 0 ${W} ${H}`).attr('height', H);
+  const x = d3.scaleLinear().domain([0, d3.max(rows, (d) => Math.max(+d.cost, +d.value_base || 0)) || 1]).nice().range([m.l, W - m.r]);
+  const y = d3.scaleBand().domain(rows.map((d) => d.id)).range([m.t, H - m.b]).padding(0.2);
+  const half = y.bandwidth() / 2;
+  svg.append('g').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(Math.max(2, Math.floor((W - m.l - m.r) / 80))).tickFormat(V.gbp)).call((g) => g.select('.domain').attr('stroke', 'var(--cds-chart-axis)')).call((g) => g.selectAll('line').attr('stroke', 'var(--cds-chart-axis)'));
+  const clip = (t, w) => (t.length * 6.5 > w ? t.slice(0, Math.max(3, Math.floor(w / 6.5) - 1)) + '…' : t);
+  svg.append('g').selectAll('text').data(rows).join('text').attr('x', m.l - 8).attr('y', (d) => y(d.id) + half).attr('dy', '0.35em').attr('text-anchor', 'end').text((d) => clip(d.company, m.l - 10));
+  const g = svg.append('g').selectAll('g').data(rows).join('g');
+  g.append('rect').attr('x', x(0)).attr('y', (d) => y(d.id)).attr('height', half - 1).attr('width', (d) => x(+d.cost) - x(0)).attr('rx', 2).style('fill', 'var(--cds-chart-muted)');
+  g.append('rect').attr('x', x(0)).attr('y', (d) => y(d.id) + half).attr('height', half - 1).attr('width', (d) => Math.max(0, x(+d.value_base || 0) - x(0))).attr('rx', 2).style('fill', dash.colors[0]);
+  g.append('text').attr('x', (d) => x(Math.max(+d.cost, +d.value_base || 0)) + 6).attr('y', (d) => y(d.id) + half).attr('dy', '0.35em').text((d) => V.fx(d.multiple));
+  const tip = document.createElement('div'); tip.className = 'tip'; tip.hidden = true; el.appendChild(tip);
+  g.on('pointermove', (e, d) => {
+    const b = document.createElement('b'); b.textContent = d.company;
+    const l0 = document.createElement('div'); l0.textContent = `${d.fund} · ${d.status}`;
+    const l1 = document.createElement('div'); l1.textContent = `Cost ${V.gbp(d.cost)} (${d.cost_basis})`;
+    const l2 = document.createElement('div'); l2.textContent = `Value (Base) ${V.gbp(d.value_base)} · ${V.fx(d.multiple)}`;
+    const ld = document.createElement('div'); ld.textContent = d.description || '';
+    tip.replaceChildren(b, ...(d.description ? [ld] : []), l0, l1, l2); tip.hidden = false;
+    const [px, py] = d3.pointer(e, el);
+    tip.style.left = Math.max(0, Math.min(px + 12, el.clientWidth - tip.offsetWidth - 4)) + 'px'; tip.style.top = (py + 12) + 'px';
+  }).on('pointerleave', () => { tip.hidden = true; });
+});
+
+// Holdings table
+dash.draw('tbl_hold', (el) => {
+  const h = V.holdingsFor();
+  if (h.status === 'error') { const tr = document.createElement('tr'); const td = document.createElement('td'); td.colSpan = 8; td.className = 'err'; td.textContent = 'Holdings failed to load.'; tr.appendChild(td); el.replaceChildren(tr); return; }
+  if (h.status !== 'ok') { el.replaceChildren(); return; }
+  const rows = h.rows.slice().sort((a, b) => String(a.company).localeCompare(String(b.company), 'en', { sensitivity: 'base' }) || String(a.fund).localeCompare(String(b.fund)));
+  el.replaceChildren(...rows.map((r) => {
+    const tr = document.createElement('tr'); tr.setAttribute('data-key', V.enc(r.id));
+    const td = (t, cls) => { const c = document.createElement('td'); c.textContent = t; if (cls) c.className = cls; return c; };
+    const st = td(''); const pill = document.createElement('span'); pill.className = 'pill ' + V.statusClass(r.status); pill.textContent = r.status; st.appendChild(pill);
+    const co = document.createElement('td'); co.className = 'co'; const cn = document.createElement('div'); cn.textContent = r.company; co.appendChild(cn);
+    if (r.description) { const cd = document.createElement('div'); cd.className = 'desc'; cd.textContent = r.description; co.appendChild(cd); }
+    tr.append(co, td(r.fund), td(r.first_invested || 'n/a'), st, td(V.gbp(r.cost), 'num'), td(V.gbp(r.value_base), 'num'), td(V.fx(r.multiple), 'num'), td(r.cost_basis));
+    return tr;
+  }));
+});
+</script>
+
+</main>
+<footer class="site-foot">Estimates as of 1 December 2026, updated 6 December 2026. Built from Companies House data (Crown copyright, Open Government Licence v3.0). Not investment advice.</footer>
+</body>
+</html>
