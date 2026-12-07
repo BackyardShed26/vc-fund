@@ -245,7 +245,7 @@ window.VF = (() => {
     const rows = f.status === 'ok' ? f.data : [];
     const gp = p.gp || 'Sustainable Ventures';
     const ofGp = rows.filter((r) => r.gp === gp);
-    let row = ofGp.find((r) => r.fund === p.fund) || ofGp.find((r) => r.fund === 'All vehicles') || ofGp[0] || null;
+    let row = ofGp.find((r) => r.fund === p.fund) || ofGp.find((r) => r.fund === 'All vehicles' || r.aggregate === true || r.aggregate === 'true') || ofGp[0] || null;
     return { gp, row, ofGp, status: f.status };
   };
   const holdingsFor = () => {
@@ -280,7 +280,7 @@ dash.calc('status_mix', {
     const p = dash.params();
     const gp = p.gp || 'Sustainable Ventures';
     const ofGp = funds.filter((r) => r.gp === gp);
-    const row = ofGp.find((r) => r.fund === p.fund) || ofGp.find((r) => r.fund === 'All vehicles') || ofGp[0];
+    const row = ofGp.find((r) => r.fund === p.fund) || ofGp.find((r) => r.fund === 'All vehicles' || r.aggregate === true || r.aggregate === 'true') || ofGp[0];
     if (!row) return [];
     const agg = row.aggregate === true || row.aggregate === 'true';
     let rows = holdings.filter((r) => r.gp === gp);

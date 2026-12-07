@@ -1,5 +1,986 @@
 [
  {
+  "gp": "Octopus Ventures",
+  "name": "Erin Platts",
+  "title": "CEO of Octopus Ventures and Octopus Investments",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Erin%20Platts%20Octopus%20Ventures",
+  "linkedin_exact": false,
+  "initials": "EP",
+  "source": "https://octopusinvestments.com/about-us/leadership-team/"
+ },
+ {
+  "gp": "Octopus Ventures",
+  "name": "Alliott Cole",
+  "title": "Partner",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Alliott%20Cole%20Octopus%20Ventures",
+  "linkedin_exact": false,
+  "initials": "AC",
+  "source": "https://octopusinvestments.com/about-us/leadership-team/"
+ },
+ {
+  "gp": "Atomico",
+  "name": "Niklas Zennstr\u00f6m",
+  "title": "Co-Founder & CEO",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Niklas%20Zennstr%C3%B6m%20Atomico",
+  "linkedin_exact": false,
+  "initials": "NZ",
+  "source": "https://f4.fund/firms/atomico"
+ },
+ {
+  "gp": "Atomico",
+  "name": "Ben Blume",
+  "title": "Partner",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Ben%20Blume%20Atomico",
+  "linkedin_exact": false,
+  "initials": "BB",
+  "source": "https://f4.fund/firms/atomico"
+ },
+ {
+  "gp": "Atomico",
+  "name": "Tom Wehmeier",
+  "title": "Partner & Head of Insights",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Tom%20Wehmeier%20Atomico",
+  "linkedin_exact": false,
+  "initials": "TW",
+  "source": "https://f4.fund/firms/atomico"
+ },
+ {
+  "gp": "Atomico",
+  "name": "Laura Connell",
+  "title": "Partner, Growth",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Laura%20Connell%20Atomico",
+  "linkedin_exact": false,
+  "initials": "LC",
+  "source": "https://f4.fund/firms/atomico"
+ },
+ {
+  "gp": "Balderton Capital",
+  "name": "Bernard Liautaud",
+  "title": "Managing Partner",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Bernard%20Liautaud%20Balderton%20Capital",
+  "linkedin_exact": false,
+  "initials": "BL",
+  "source": "https://f4.fund/firms/balderton-capital"
+ },
+ {
+  "gp": "Balderton Capital",
+  "name": "Rob Moffat",
+  "title": "Partner",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Rob%20Moffat%20Balderton%20Capital",
+  "linkedin_exact": false,
+  "initials": "RM",
+  "source": "https://f4.fund/firms/balderton-capital"
+ },
+ {
+  "gp": "Balderton Capital",
+  "name": "Daniel Waterhouse",
+  "title": "Partner",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Daniel%20Waterhouse%20Balderton%20Capital",
+  "linkedin_exact": false,
+  "initials": "DW",
+  "source": "https://f4.fund/firms/balderton-capital"
+ },
+ {
+  "gp": "Balderton Capital",
+  "name": "James Wise",
+  "title": "Partner",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=James%20Wise%20Balderton%20Capital",
+  "linkedin_exact": false,
+  "initials": "JW",
+  "source": "https://f4.fund/firms/balderton-capital"
+ },
+ {
+  "gp": "Dawn Capital",
+  "name": "Haakon Overli",
+  "title": "General Partner (Co-founder)",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Haakon%20Overli%20Dawn%20Capital",
+  "linkedin_exact": false,
+  "initials": "HO",
+  "source": "https://f4.fund/firms/dawn-capital"
+ },
+ {
+  "gp": "Dawn Capital",
+  "name": "Norman Fiore",
+  "title": "General Partner (Co-founder)",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Norman%20Fiore%20Dawn%20Capital",
+  "linkedin_exact": false,
+  "initials": "NF",
+  "source": "https://f4.fund/firms/dawn-capital"
+ },
+ {
+  "gp": "Dawn Capital",
+  "name": "Josh Bell",
+  "title": "General Partner",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Josh%20Bell%20Dawn%20Capital",
+  "linkedin_exact": false,
+  "initials": "JB",
+  "source": "https://f4.fund/firms/dawn-capital"
+ },
+ {
+  "gp": "Dawn Capital",
+  "name": "Evgenia Plotnikova",
+  "title": "General Partner",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Evgenia%20Plotnikova%20Dawn%20Capital",
+  "linkedin_exact": false,
+  "initials": "EP",
+  "source": "https://f4.fund/firms/dawn-capital"
+ },
+ {
+  "gp": "Felix Capital",
+  "name": "Frederic Court",
+  "title": "Founder and Investor",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Frederic%20Court%20Felix%20Capital",
+  "linkedin_exact": false,
+  "initials": "FC",
+  "source": "https://f4.fund/firms/felix-capital"
+ },
+ {
+  "gp": "Felix Capital",
+  "name": "Antoine Nussenbaum",
+  "title": "Co-Founder and Partner",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Antoine%20Nussenbaum%20Felix%20Capital",
+  "linkedin_exact": false,
+  "initials": "AN",
+  "source": "https://f4.fund/firms/felix-capital"
+ },
+ {
+  "gp": "Felix Capital",
+  "name": "Laurent Droin",
+  "title": "Partner",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Laurent%20Droin%20Felix%20Capital",
+  "linkedin_exact": false,
+  "initials": "LD",
+  "source": "https://f4.fund/firms/felix-capital"
+ },
+ {
+  "gp": "Felix Capital",
+  "name": "Willian Shiang",
+  "title": "Chief Operating Officer",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Willian%20Shiang%20Felix%20Capital",
+  "linkedin_exact": false,
+  "initials": "WS",
+  "source": "https://f4.fund/firms/felix-capital"
+ },
+ {
+  "gp": "Blossom Capital",
+  "name": "Ophelia Brown",
+  "title": "Managing Partner",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Ophelia%20Brown%20Blossom%20Capital",
+  "linkedin_exact": false,
+  "initials": "OB",
+  "source": "https://f4.fund/firms/blossom-capital"
+ },
+ {
+  "gp": "Blossom Capital",
+  "name": "Imran Ghory",
+  "title": "General Partner",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Imran%20Ghory%20Blossom%20Capital",
+  "linkedin_exact": false,
+  "initials": "IG",
+  "source": "https://f4.fund/firms/blossom-capital"
+ },
+ {
+  "gp": "Blossom Capital",
+  "name": "Maxim Frenkel",
+  "title": "Investment Partner",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Maxim%20Frenkel%20Blossom%20Capital",
+  "linkedin_exact": false,
+  "initials": "MF",
+  "source": "https://f4.fund/firms/blossom-capital"
+ },
+ {
+  "gp": "Blossom Capital",
+  "name": "Ksenia Kokareva",
+  "title": "Operating Partner",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Ksenia%20Kokareva%20Blossom%20Capital",
+  "linkedin_exact": false,
+  "initials": "KK",
+  "source": "https://f4.fund/firms/blossom-capital"
+ },
+ {
+  "gp": "Plural",
+  "name": "Taavet Hinrikus",
+  "title": "Partner",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Taavet%20Hinrikus%20Plural",
+  "linkedin_exact": false,
+  "initials": "TH",
+  "source": "https://techcrunch.com/?p=3188830"
+ },
+ {
+  "gp": "Plural",
+  "name": "Ian Hogarth",
+  "title": "Partner",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Ian%20Hogarth%20Plural",
+  "linkedin_exact": false,
+  "initials": "IH",
+  "source": "https://techcrunch.com/?p=3188830"
+ },
+ {
+  "gp": "Plural",
+  "name": "Sten Tamkivi",
+  "title": "Partner",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Sten%20Tamkivi%20Plural",
+  "linkedin_exact": false,
+  "initials": "ST",
+  "source": "https://techcrunch.com/?p=3188830"
+ },
+ {
+  "gp": "Plural",
+  "name": "Khaled Helioui",
+  "title": "Partner",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Khaled%20Helioui%20Plural",
+  "linkedin_exact": false,
+  "initials": "KH",
+  "source": "https://techcrunch.com/?p=3188830"
+ },
+ {
+  "gp": "Albion Capital",
+  "name": "Andrew Elder",
+  "title": "Managing Partner",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Andrew%20Elder%20Albion%20Capital",
+  "linkedin_exact": false,
+  "initials": "AE",
+  "source": "https://albion.vc/team/"
+ },
+ {
+  "gp": "Albion Capital",
+  "name": "Will Fraser-Allen",
+  "title": "Managing Partner",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Will%20Fraser-Allen%20Albion%20Capital",
+  "linkedin_exact": false,
+  "initials": "WF",
+  "source": "https://albion.vc/team/"
+ },
+ {
+  "gp": "Albion Capital",
+  "name": "Robert Whitby-Smith",
+  "title": "Partner",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Robert%20Whitby-Smith%20Albion%20Capital",
+  "linkedin_exact": false,
+  "initials": "RW",
+  "source": "https://albion.vc/team/"
+ },
+ {
+  "gp": "IQ Capital",
+  "name": "Ed Stacey",
+  "title": "Managing Partner, co-founder",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Ed%20Stacey%20IQ%20Capital",
+  "linkedin_exact": false,
+  "initials": "ES",
+  "source": "https://f4.fund/firms/iq-capital"
+ },
+ {
+  "gp": "IQ Capital",
+  "name": "Kerry Baldwin",
+  "title": "Managing Partner, co-founder",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Kerry%20Baldwin%20IQ%20Capital",
+  "linkedin_exact": false,
+  "initials": "KB",
+  "source": "https://f4.fund/firms/iq-capital"
+ },
+ {
+  "gp": "IQ Capital",
+  "name": "Max Bautin",
+  "title": "Managing Partner, co-founder",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Max%20Bautin%20IQ%20Capital",
+  "linkedin_exact": false,
+  "initials": "MB",
+  "source": "https://f4.fund/firms/iq-capital"
+ },
+ {
+  "gp": "IQ Capital",
+  "name": "Simon Hirtzel",
+  "title": "General Partner, COO",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Simon%20Hirtzel%20IQ%20Capital",
+  "linkedin_exact": false,
+  "initials": "SH",
+  "source": "https://f4.fund/firms/iq-capital"
+ },
+ {
+  "gp": "Cambridge Innovation Capital",
+  "name": "Andrew Williamson",
+  "title": "Managing Partner",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Andrew%20Williamson%20Cambridge%20Innovation%20Capital",
+  "linkedin_exact": false,
+  "initials": "AW",
+  "source": "https://f4.fund/firms/cambridge-innovation-capital"
+ },
+ {
+  "gp": "Cambridge Innovation Capital",
+  "name": "Rob Sprawson",
+  "title": "Partner and CFO",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Rob%20Sprawson%20Cambridge%20Innovation%20Capital",
+  "linkedin_exact": false,
+  "initials": "RS",
+  "source": "https://f4.fund/firms/cambridge-innovation-capital"
+ },
+ {
+  "gp": "Cambridge Innovation Capital",
+  "name": "Sir Nigel Wilson",
+  "title": "Chair",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Sir%20Nigel%20Wilson%20Cambridge%20Innovation%20Capital",
+  "linkedin_exact": false,
+  "initials": "SW",
+  "source": "https://f4.fund/firms/cambridge-innovation-capital"
+ },
+ {
+  "gp": "Cambridge Innovation Capital",
+  "name": "Andy Neely",
+  "title": "Vice Chair",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Andy%20Neely%20Cambridge%20Innovation%20Capital",
+  "linkedin_exact": false,
+  "initials": "AN",
+  "source": "https://f4.fund/firms/cambridge-innovation-capital"
+ },
+ {
+  "gp": "Amadeus Capital",
+  "name": "Anne Glover",
+  "title": "Chief Executive & Co-founder",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Anne%20Glover%20Amadeus%20Capital",
+  "linkedin_exact": false,
+  "initials": "AG",
+  "source": "https://f4.fund/firms/amadeus-capital-partners"
+ },
+ {
+  "gp": "Amadeus Capital",
+  "name": "Hermann Hauser",
+  "title": "Co-founder & Venture Partner",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Hermann%20Hauser%20Amadeus%20Capital",
+  "linkedin_exact": false,
+  "initials": "HH",
+  "source": "https://f4.fund/firms/amadeus-capital-partners"
+ },
+ {
+  "gp": "Amadeus Capital",
+  "name": "Nick Kingsbury",
+  "title": "Partner",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Nick%20Kingsbury%20Amadeus%20Capital",
+  "linkedin_exact": false,
+  "initials": "NK",
+  "source": "https://f4.fund/firms/amadeus-capital-partners"
+ },
+ {
+  "gp": "Amadeus Capital",
+  "name": "Pierre Socha",
+  "title": "Partner",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Pierre%20Socha%20Amadeus%20Capital",
+  "linkedin_exact": false,
+  "initials": "PS",
+  "source": "https://f4.fund/firms/amadeus-capital-partners"
+ },
+ {
+  "gp": "Advent Life Sciences",
+  "name": "Shahzad Malik",
+  "title": "General Partner",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Shahzad%20Malik%20Advent%20Life%20Sciences",
+  "linkedin_exact": false,
+  "initials": "SM",
+  "source": "https://f4.fund/firms/advent-life-sciences"
+ },
+ {
+  "gp": "Advent Life Sciences",
+  "name": "Raj Parekh",
+  "title": "General Partner",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Raj%20Parekh%20Advent%20Life%20Sciences",
+  "linkedin_exact": false,
+  "initials": "RP",
+  "source": "https://f4.fund/firms/advent-life-sciences"
+ },
+ {
+  "gp": "Advent Life Sciences",
+  "name": "Kaasim Mahmood",
+  "title": "General Partner",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Kaasim%20Mahmood%20Advent%20Life%20Sciences",
+  "linkedin_exact": false,
+  "initials": "KM",
+  "source": "https://f4.fund/firms/advent-life-sciences"
+ },
+ {
+  "gp": "Advent Life Sciences",
+  "name": "Dominic Schmidt",
+  "title": "General Partner",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Dominic%20Schmidt%20Advent%20Life%20Sciences",
+  "linkedin_exact": false,
+  "initials": "DS",
+  "source": "https://f4.fund/firms/advent-life-sciences"
+ },
+ {
+  "gp": "Notion Capital",
+  "name": "Stephen Chandler",
+  "title": "Managing Partner",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Stephen%20Chandler%20Notion%20Capital",
+  "linkedin_exact": false,
+  "initials": "SC",
+  "source": "https://f4.fund/firms/notion-capital"
+ },
+ {
+  "gp": "Notion Capital",
+  "name": "Jos White",
+  "title": "General Partner",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Jos%20White%20Notion%20Capital",
+  "linkedin_exact": false,
+  "initials": "JW",
+  "source": "https://f4.fund/firms/notion-capital"
+ },
+ {
+  "gp": "Notion Capital",
+  "name": "Chris Tottman",
+  "title": "General Partner",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Chris%20Tottman%20Notion%20Capital",
+  "linkedin_exact": false,
+  "initials": "CT",
+  "source": "https://f4.fund/firms/notion-capital"
+ },
+ {
+  "gp": "Notion Capital",
+  "name": "Patrick Norris",
+  "title": "General Partner",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Patrick%20Norris%20Notion%20Capital",
+  "linkedin_exact": false,
+  "initials": "PN",
+  "source": "https://f4.fund/firms/notion-capital"
+ },
+ {
+  "gp": "Talis Capital",
+  "name": "Vasile Foca",
+  "title": "Co-founder & Managing Partner",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Vasile%20Foca%20Talis%20Capital",
+  "linkedin_exact": false,
+  "initials": "VF",
+  "source": "https://noah-conference.relayto.com/e/noah18-london-investor-book-qptvf1opre2r6/kjk2V3Bm103"
+ },
+ {
+  "gp": "Talis Capital",
+  "name": "Rohini Finch",
+  "title": "Co-founder",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Rohini%20Finch%20Talis%20Capital",
+  "linkedin_exact": false,
+  "initials": "RF",
+  "source": "https://noah-conference.relayto.com/e/noah18-london-investor-book-qptvf1opre2r6/kjk2V3Bm103"
+ },
+ {
+  "gp": "DN Capital",
+  "name": "Nenad Marovac",
+  "title": "Founder, Managing Partner & CEO",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Nenad%20Marovac%20DN%20Capital",
+  "linkedin_exact": false,
+  "initials": "NM",
+  "source": "https://f4.fund/firms/dn-capital"
+ },
+ {
+  "gp": "DN Capital",
+  "name": "Steve Schlenker",
+  "title": "Co-founder & Managing Partner",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Steve%20Schlenker%20DN%20Capital",
+  "linkedin_exact": false,
+  "initials": "SS",
+  "source": "https://f4.fund/firms/dn-capital"
+ },
+ {
+  "gp": "DN Capital",
+  "name": "Thomas Rubens",
+  "title": "Partner",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Thomas%20Rubens%20DN%20Capital",
+  "linkedin_exact": false,
+  "initials": "TR",
+  "source": "https://f4.fund/firms/dn-capital"
+ },
+ {
+  "gp": "DN Capital",
+  "name": "Costanza Carini",
+  "title": "Partner",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Costanza%20Carini%20DN%20Capital",
+  "linkedin_exact": false,
+  "initials": "CC",
+  "source": "https://f4.fund/firms/dn-capital"
+ },
+ {
+  "gp": "SFC Capital",
+  "name": "Stephen Page",
+  "title": "Chief Executive Officer",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Stephen%20Page%20SFC%20Capital",
+  "linkedin_exact": false,
+  "initials": "SP",
+  "source": "https://f4.fund/firms/sfc-capital"
+ },
+ {
+  "gp": "SFC Capital",
+  "name": "Joseph Zipfel",
+  "title": "Chief Investment Officer",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Joseph%20Zipfel%20SFC%20Capital",
+  "linkedin_exact": false,
+  "initials": "JZ",
+  "source": "https://f4.fund/firms/sfc-capital"
+ },
+ {
+  "gp": "SFC Capital",
+  "name": "Edward Stevenson",
+  "title": "Principal",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Edward%20Stevenson%20SFC%20Capital",
+  "linkedin_exact": false,
+  "initials": "ES",
+  "source": "https://f4.fund/firms/sfc-capital"
+ },
+ {
+  "gp": "Development Bank of Wales",
+  "name": "Giles Thorley",
+  "title": "Chief Executive Officer",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Giles%20Thorley%20Development%20Bank%20of%20Wales",
+  "linkedin_exact": false,
+  "initials": "GT",
+  "source": "https://developmentbank.wales/"
+ },
+ {
+  "gp": "Development Bank of Wales",
+  "name": "Duncan Gray",
+  "title": "Technology Venture Investments Director",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Duncan%20Gray%20Development%20Bank%20of%20Wales",
+  "linkedin_exact": false,
+  "initials": "DG",
+  "source": "https://developmentbank.wales/"
+ },
+ {
+  "gp": "Anthemis",
+  "name": "Harry Harrison",
+  "title": "CEO, Anthemis Asset Management",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Harry%20Harrison%20Anthemis",
+  "linkedin_exact": false,
+  "initials": "HH",
+  "source": "https://www.anthemis.com/insights/the-evolution-of-anthemis-group-and-new-leadership-for-anthemis-asset-management/"
+ },
+ {
+  "gp": "Anthemis",
+  "name": "Amy Nauiokas",
+  "title": "Founder",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Amy%20Nauiokas%20Anthemis",
+  "linkedin_exact": false,
+  "initials": "AN",
+  "source": "https://www.anthemis.com/insights/the-evolution-of-anthemis-group-and-new-leadership-for-anthemis-asset-management/"
+ },
+ {
+  "gp": "Anthemis",
+  "name": "Sean Park",
+  "title": "Co-founder",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Sean%20Park%20Anthemis",
+  "linkedin_exact": false,
+  "initials": "SP",
+  "source": "https://www.anthemis.com/insights/the-evolution-of-anthemis-group-and-new-leadership-for-anthemis-asset-management/"
+ },
+ {
+  "gp": "Backed VC",
+  "name": "Andre de Haes",
+  "title": "Co-Founder and General Partner",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Andre%20de%20Haes%20Backed%20VC",
+  "linkedin_exact": false,
+  "initials": "AH",
+  "source": "https://f4.fund/firms/backed"
+ },
+ {
+  "gp": "Backed VC",
+  "name": "Alex Brunicki",
+  "title": "Co-Founder and General Partner",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Alex%20Brunicki%20Backed%20VC",
+  "linkedin_exact": false,
+  "initials": "AB",
+  "source": "https://f4.fund/firms/backed"
+ },
+ {
+  "gp": "Backed VC",
+  "name": "Alexey Morgunov",
+  "title": "Bio Venture Partner",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Alexey%20Morgunov%20Backed%20VC",
+  "linkedin_exact": false,
+  "initials": "AM",
+  "source": "https://f4.fund/firms/backed"
+ },
+ {
+  "gp": "Stride.VC",
+  "name": "Fred Destin",
+  "title": "Founder",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Fred%20Destin%20Stride.VC",
+  "linkedin_exact": false,
+  "initials": "FD",
+  "source": "https://www.caplight.com/investor/stride-vc"
+ },
+ {
+  "gp": "Stride.VC",
+  "name": "Harry Stebbings",
+  "title": "Co-founder",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Harry%20Stebbings%20Stride.VC",
+  "linkedin_exact": false,
+  "initials": "HS",
+  "source": "https://www.caplight.com/investor/stride-vc"
+ },
+ {
+  "gp": "Stride.VC",
+  "name": "Gabbi Cahane",
+  "title": "Partner",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Gabbi%20Cahane%20Stride.VC",
+  "linkedin_exact": false,
+  "initials": "GC",
+  "source": "https://www.caplight.com/investor/stride-vc"
+ },
+ {
+  "gp": "Stride.VC",
+  "name": "Cleo Sham",
+  "title": "Partner",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Cleo%20Sham%20Stride.VC",
+  "linkedin_exact": false,
+  "initials": "CS",
+  "source": "https://www.caplight.com/investor/stride-vc"
+ },
+ {
+  "gp": "Mercia",
+  "name": "Mark Payton",
+  "title": "Chief Executive Officer, Mercia Asset Management",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Mark%20Payton%20Mercia",
+  "linkedin_exact": false,
+  "initials": "MP",
+  "source": "https://www.lse.co.uk/rns/MERC/preliminary-results-dogwoblxfg5784g.html"
+ },
+ {
+  "gp": "Mercia",
+  "name": "Ian Metcalfe",
+  "title": "Non-executive Chair",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Ian%20Metcalfe%20Mercia",
+  "linkedin_exact": false,
+  "initials": "IM",
+  "source": "https://www.lse.co.uk/rns/MERC/preliminary-results-dogwoblxfg5784g.html"
+ },
+ {
+  "gp": "Northern Gritstone",
+  "name": "Duncan Johnson",
+  "title": "Chief Executive Officer",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Duncan%20Johnson%20Northern%20Gritstone",
+  "linkedin_exact": false,
+  "initials": "DJ",
+  "source": "https://f4.fund/firms/northern-gritstone"
+ },
+ {
+  "gp": "Northern Gritstone",
+  "name": "Simon Braham",
+  "title": "Chief Investment Officer",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Simon%20Braham%20Northern%20Gritstone",
+  "linkedin_exact": false,
+  "initials": "SB",
+  "source": "https://f4.fund/firms/northern-gritstone"
+ },
+ {
+  "gp": "Northern Gritstone",
+  "name": "James Hadley",
+  "title": "Chief Financial Officer",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=James%20Hadley%20Northern%20Gritstone",
+  "linkedin_exact": false,
+  "initials": "JH",
+  "source": "https://f4.fund/firms/northern-gritstone"
+ },
+ {
+  "gp": "Northern Gritstone",
+  "name": "Lord Jim O'Neill",
+  "title": "Chair",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Lord%20Jim%20O%27Neill%20Northern%20Gritstone",
+  "linkedin_exact": false,
+  "initials": "LO",
+  "source": "https://f4.fund/firms/northern-gritstone"
+ },
+ {
+  "gp": "PXN Group",
+  "name": "Dave Foreman",
+  "title": "Chief Executive Officer",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Dave%20Foreman%20PXN%20Group",
+  "linkedin_exact": false,
+  "initials": "DF",
+  "source": "https://scottishbusinessnews.net/par-equity-and-praetura-ventures-merge-to-form-670-million-investment-giant/"
+ },
+ {
+  "gp": "PXN Group",
+  "name": "Paul Munn",
+  "title": "Executive Chair",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Paul%20Munn%20PXN%20Group",
+  "linkedin_exact": false,
+  "initials": "PM",
+  "source": "https://scottishbusinessnews.net/par-equity-and-praetura-ventures-merge-to-form-670-million-investment-giant/"
+ },
+ {
+  "gp": "PXN Group",
+  "name": "Andrew Noble",
+  "title": "Chief Operating Officer and General Partner",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Andrew%20Noble%20PXN%20Group",
+  "linkedin_exact": false,
+  "initials": "AN",
+  "source": "https://scottishbusinessnews.net/par-equity-and-praetura-ventures-merge-to-form-670-million-investment-giant/"
+ },
+ {
+  "gp": "Ascension",
+  "name": "Jean de Fougerolles",
+  "title": "Managing Partner",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Jean%20de%20Fougerolles%20Ascension",
+  "linkedin_exact": false,
+  "initials": "JF",
+  "source": "https://www.ascension.vc/team"
+ },
+ {
+  "gp": "Ascension",
+  "name": "Emma Steele",
+  "title": "Partner",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Emma%20Steele%20Ascension",
+  "linkedin_exact": false,
+  "initials": "ES",
+  "source": "https://www.ascension.vc/team"
+ },
+ {
+  "gp": "Ascension",
+  "name": "Remy Minute",
+  "title": "Partner",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Remy%20Minute%20Ascension",
+  "linkedin_exact": false,
+  "initials": "RM",
+  "source": "https://www.ascension.vc/team"
+ },
+ {
+  "gp": "Ascension",
+  "name": "Kip Meek",
+  "title": "Chairman",
+  "linkedin": "https://www.linkedin.com/in/kip-meek-3b654267/",
+  "linkedin_exact": true,
+  "initials": "KM",
+  "source": "https://www.ascension.vc/team"
+ },
+ {
+  "gp": "Concept Ventures",
+  "name": "Reece Chowdhry",
+  "title": "Managing Partner",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Reece%20Chowdhry%20Concept%20Ventures",
+  "linkedin_exact": false,
+  "initials": "RC",
+  "source": "https://f4.fund/firms/concept-ventures"
+ },
+ {
+  "gp": "Concept Ventures",
+  "name": "Oliver Kicks",
+  "title": "Partner",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Oliver%20Kicks%20Concept%20Ventures",
+  "linkedin_exact": false,
+  "initials": "OK",
+  "source": "https://f4.fund/firms/concept-ventures"
+ },
+ {
+  "gp": "Concept Ventures",
+  "name": "Jeff Chowdhry",
+  "title": "Partner",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Jeff%20Chowdhry%20Concept%20Ventures",
+  "linkedin_exact": false,
+  "initials": "JC",
+  "source": "https://f4.fund/firms/concept-ventures"
+ },
+ {
+  "gp": "Concept Ventures",
+  "name": "Seyon Indran",
+  "title": "Partner",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Seyon%20Indran%20Concept%20Ventures",
+  "linkedin_exact": false,
+  "initials": "SI",
+  "source": "https://f4.fund/firms/concept-ventures"
+ },
+ {
+  "gp": "Fuel Ventures",
+  "name": "Mark Pearson",
+  "title": "Founder & Managing Partner",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Mark%20Pearson%20Fuel%20Ventures",
+  "linkedin_exact": false,
+  "initials": "MP",
+  "source": "https://f4.fund/firms/fuel-ventures"
+ },
+ {
+  "gp": "Fuel Ventures",
+  "name": "Oliver Hammond",
+  "title": "Partner",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Oliver%20Hammond%20Fuel%20Ventures",
+  "linkedin_exact": false,
+  "initials": "OH",
+  "source": "https://f4.fund/firms/fuel-ventures"
+ },
+ {
+  "gp": "Fuel Ventures",
+  "name": "Shiv Patel",
+  "title": "Partner",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Shiv%20Patel%20Fuel%20Ventures",
+  "linkedin_exact": false,
+  "initials": "SP",
+  "source": "https://f4.fund/firms/fuel-ventures"
+ },
+ {
+  "gp": "Connect Ventures",
+  "name": "Pietro Bezza",
+  "title": "Managing Partner",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Pietro%20Bezza%20Connect%20Ventures",
+  "linkedin_exact": false,
+  "initials": "PB",
+  "source": "https://connectventures.co/"
+ },
+ {
+  "gp": "Connect Ventures",
+  "name": "Bill Earner",
+  "title": "Managing Partner",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Bill%20Earner%20Connect%20Ventures",
+  "linkedin_exact": false,
+  "initials": "BE",
+  "source": "https://connectventures.co/"
+ },
+ {
+  "gp": "Crane Venture Partners",
+  "name": "Krishna Visvanathan",
+  "title": "Co-founder & Partner",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Krishna%20Visvanathan%20Crane%20Venture%20Partners",
+  "linkedin_exact": false,
+  "initials": "KV",
+  "source": "https://f4.fund/firms/crane-venture-partners"
+ },
+ {
+  "gp": "Crane Venture Partners",
+  "name": "Scott Sage",
+  "title": "Co-founder & Partner",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Scott%20Sage%20Crane%20Venture%20Partners",
+  "linkedin_exact": false,
+  "initials": "SS",
+  "source": "https://f4.fund/firms/crane-venture-partners"
+ },
+ {
+  "gp": "Crane Venture Partners",
+  "name": "Bonnie Kraus",
+  "title": "COO & Partner",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Bonnie%20Kraus%20Crane%20Venture%20Partners",
+  "linkedin_exact": false,
+  "initials": "BK",
+  "source": "https://f4.fund/firms/crane-venture-partners"
+ },
+ {
+  "gp": "Crane Venture Partners",
+  "name": "Carlos Jo-Loo",
+  "title": "Partner, Head of APAC",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Carlos%20Jo-Loo%20Crane%20Venture%20Partners",
+  "linkedin_exact": false,
+  "initials": "CJ",
+  "source": "https://f4.fund/firms/crane-venture-partners"
+ },
+ {
+  "gp": "Hoxton Ventures",
+  "name": "Hussein Kanji",
+  "title": "Partner (co-founder)",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Hussein%20Kanji%20Hoxton%20Ventures",
+  "linkedin_exact": false,
+  "initials": "HK",
+  "source": "https://hoxtonventures.com/team-type/entire-team/"
+ },
+ {
+  "gp": "Hoxton Ventures",
+  "name": "Bryan Gartner",
+  "title": "Partner",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Bryan%20Gartner%20Hoxton%20Ventures",
+  "linkedin_exact": false,
+  "initials": "BG",
+  "source": "https://hoxtonventures.com/team-type/entire-team/"
+ },
+ {
+  "gp": "Hoxton Ventures",
+  "name": "Payton Dobbs",
+  "title": "Operating Partner",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Payton%20Dobbs%20Hoxton%20Ventures",
+  "linkedin_exact": false,
+  "initials": "PD",
+  "source": "https://hoxtonventures.com/team-type/entire-team/"
+ },
+ {
+  "gp": "Hoxton Ventures",
+  "name": "Rob Kniaz",
+  "title": "Partner Emeritus (co-founder)",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Rob%20Kniaz%20Hoxton%20Ventures",
+  "linkedin_exact": false,
+  "initials": "RK",
+  "source": "https://hoxtonventures.com/team-type/entire-team/"
+ },
+ {
+  "gp": "LocalGlobe",
+  "name": "Saul Klein",
+  "title": "Co-founder & Managing Partner, Phoenix Court",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Saul%20Klein%20LocalGlobe",
+  "linkedin_exact": false,
+  "initials": "SK",
+  "source": "https://f4.fund/firms/phoenix-court"
+ },
+ {
+  "gp": "LocalGlobe",
+  "name": "Robin Klein",
+  "title": "Co-founder & General Partner",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Robin%20Klein%20LocalGlobe",
+  "linkedin_exact": false,
+  "initials": "RK",
+  "source": "https://f4.fund/firms/phoenix-court"
+ },
+ {
+  "gp": "LocalGlobe",
+  "name": "Remus Brett",
+  "title": "General Partner",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Remus%20Brett%20LocalGlobe",
+  "linkedin_exact": false,
+  "initials": "RB",
+  "source": "https://f4.fund/firms/phoenix-court"
+ },
+ {
+  "gp": "LocalGlobe",
+  "name": "Julia Hawkins",
+  "title": "General Partner",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Julia%20Hawkins%20LocalGlobe",
+  "linkedin_exact": false,
+  "initials": "JH",
+  "source": "https://f4.fund/firms/phoenix-court"
+ },
+ {
+  "gp": "LocalGlobe",
+  "name": "George Henry",
+  "title": "General Partner",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=George%20Henry%20LocalGlobe",
+  "linkedin_exact": false,
+  "initials": "GH",
+  "source": "https://f4.fund/firms/phoenix-court"
+ },
+ {
+  "gp": "firstminute capital",
+  "name": "Brent Hoberman",
+  "title": "Co-Founder & Managing Partner",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Brent%20Hoberman%20firstminute%20capital",
+  "linkedin_exact": false,
+  "initials": "BH",
+  "source": "https://f4.fund/firms/firstminute-capital"
+ },
+ {
+  "gp": "firstminute capital",
+  "name": "Spencer Crawley",
+  "title": "Co-Founder & Managing Partner",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Spencer%20Crawley%20firstminute%20capital",
+  "linkedin_exact": false,
+  "initials": "SC",
+  "source": "https://f4.fund/firms/firstminute-capital"
+ },
+ {
+  "gp": "firstminute capital",
+  "name": "Lina Wenner",
+  "title": "Partner",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Lina%20Wenner%20firstminute%20capital",
+  "linkedin_exact": false,
+  "initials": "LW",
+  "source": "https://f4.fund/firms/firstminute-capital"
+ },
+ {
+  "gp": "firstminute capital",
+  "name": "Adriana Vitagliano",
+  "title": "Partner",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Adriana%20Vitagliano%20firstminute%20capital",
+  "linkedin_exact": false,
+  "initials": "AV",
+  "source": "https://f4.fund/firms/firstminute-capital"
+ },
+ {
   "gp": "Sustainable Ventures",
   "name": "Andrew Wordsworth",
   "title": "Managing Partner",
