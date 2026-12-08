@@ -25,7 +25,13 @@
   "cheque_n": 3,
   "cheque_of": 7,
   "focus": "Climate tech: pre-seed companies from its accelerator and hubs",
-  "sectors": "Climate & energy"
+  "sectors": "Climate & energy",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": "No fund entity: a crowdfunding campaign in which investors bought shares in the startups directly, through the Seedrs (SA7: Republic) nominee",
+  "lp_capital": 1000000,
+  "lp_capital_note": "Disclosed: total raised in the crowdfunding campaign"
  },
  {
   "id": "SV|SA2",
@@ -53,7 +59,13 @@
   "cheque_n": 0,
   "cheque_of": 8,
   "focus": "Climate tech: pre-seed companies from its accelerator and hubs",
-  "sectors": "Climate & energy"
+  "sectors": "Climate & energy",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": "No fund entity: a crowdfunding campaign in which investors bought shares in the startups directly, through the Seedrs (SA7: Republic) nominee",
+  "lp_capital": 847700,
+  "lp_capital_note": "Disclosed: total raised in the crowdfunding campaign"
  },
  {
   "id": "SV|SA3",
@@ -81,7 +93,13 @@
   "cheque_n": 4,
   "cheque_of": 8,
   "focus": "Climate tech: pre-seed companies from its accelerator and hubs",
-  "sectors": "Climate & energy"
+  "sectors": "Climate & energy",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": "No fund entity: a crowdfunding campaign in which investors bought shares in the startups directly, through the Seedrs (SA7: Republic) nominee",
+  "lp_capital": 1021720,
+  "lp_capital_note": "Disclosed: total raised in the crowdfunding campaign"
  },
  {
   "id": "SV|SA4",
@@ -109,7 +127,13 @@
   "cheque_n": 3,
   "cheque_of": 7,
   "focus": "Climate tech: pre-seed companies from its accelerator and hubs",
-  "sectors": "Climate & energy"
+  "sectors": "Climate & energy",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": "No fund entity: a crowdfunding campaign in which investors bought shares in the startups directly, through the Seedrs (SA7: Republic) nominee",
+  "lp_capital": 1149600,
+  "lp_capital_note": "Disclosed: total raised in the crowdfunding campaign"
  },
  {
   "id": "SV|SA5",
@@ -137,7 +161,13 @@
   "cheque_n": 3,
   "cheque_of": 8,
   "focus": "Climate tech: pre-seed companies from its accelerator and hubs",
-  "sectors": "Climate & energy"
+  "sectors": "Climate & energy",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": "No fund entity: a crowdfunding campaign in which investors bought shares in the startups directly, through the Seedrs (SA7: Republic) nominee",
+  "lp_capital": 1384900,
+  "lp_capital_note": "Disclosed: total raised in the crowdfunding campaign"
  },
  {
   "id": "SV|SA6",
@@ -165,7 +195,13 @@
   "cheque_n": 5,
   "cheque_of": 7,
   "focus": "Climate tech: pre-seed companies from its accelerator and hubs",
-  "sectors": "Climate & energy"
+  "sectors": "Climate & energy",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": "No fund entity: a crowdfunding campaign in which investors bought shares in the startups directly, through the Seedrs (SA7: Republic) nominee",
+  "lp_capital": 1609900,
+  "lp_capital_note": "Disclosed: total raised in the crowdfunding campaign"
  },
  {
   "id": "SV|SA7",
@@ -193,7 +229,13 @@
   "cheque_n": 7,
   "cheque_of": 9,
   "focus": "Climate tech: pre-seed companies from its accelerator and hubs",
-  "sectors": "Climate & energy"
+  "sectors": "Climate & energy",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": "No fund entity: a crowdfunding campaign in which investors bought shares in the startups directly, through the Seedrs (SA7: Republic) nominee",
+  "lp_capital": 1588150,
+  "lp_capital_note": "Disclosed: total raised in the crowdfunding campaign"
  },
  {
   "id": "SV|Impact funds",
@@ -221,7 +263,13 @@
   "cheque_n": 10,
   "cheque_of": 10,
   "focus": "Climate tech: pre-seed companies from its accelerator and hubs",
-  "sectors": "Climate & energy"
+  "sectors": "Climate & energy",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": "No single fund entity: SEIS/EIS funds managed by Sapphire Capital Partners, shares held by WCS Nominees",
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "SV|All Accelerator (SA1\u2013SA7)",
@@ -249,7 +297,13 @@
   "cheque_n": 25,
   "cheque_of": 54,
   "focus": "Climate tech: pre-seed companies from its accelerator and hubs",
-  "sectors": "Climate & energy"
+  "sectors": "Climate & energy",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "SV|All vehicles",
@@ -277,7 +331,13 @@
   "cheque_n": 34,
   "cheque_of": 63,
   "focus": "Climate tech: pre-seed companies from its accelerator and hubs",
-  "sectors": "Climate & energy"
+  "sectors": "Climate & energy",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "Ada|Fund I",
@@ -305,7 +365,13 @@
   "cheque_n": 6,
   "cheque_of": 6,
   "focus": "No single sector; backs overlooked founders and markets, with an impact lens",
-  "sectors": "Impact; Generalist"
+  "sectors": "Impact; Generalist",
+  "legal_names": "ADA VENTURES I LP; ADA VENTURES SOC I LP",
+  "ch_numbers": "LP020291;LP020639",
+  "entity_type": "Private fund LP",
+  "entity_note": "Main fund plus its SOC I parallel",
+  "lp_capital": 38000000.0,
+  "lp_capital_note": "Announced: $50m (c.\u00a338m), final close Dec 2020"
  },
  {
   "id": "Ada|Fund II",
@@ -333,7 +399,13 @@
   "cheque_n": 2,
   "cheque_of": 2,
   "focus": "No single sector; backs overlooked founders and markets, with an impact lens",
-  "sectors": "Impact; Generalist"
+  "sectors": "Impact; Generalist",
+  "legal_names": "ADA VENTURES II LP; ADA VENTURES SOC II LP",
+  "ch_numbers": "LP022533;LP022873",
+  "entity_type": "Private fund LP",
+  "entity_note": "Main fund plus its SOC II parallel",
+  "lp_capital": 63000000.0,
+  "lp_capital_note": "Announced: \u00a363m, final close Mar 2024"
  },
  {
   "id": "Eka Ventures|Fund I",
@@ -361,7 +433,13 @@
   "cheque_n": 13,
   "cheque_of": 14,
   "focus": "Consumer tech: sustainable consumption, consumer healthcare, inclusive economy",
-  "sectors": "Health & life sciences; Consumer; Impact"
+  "sectors": "Health & life sciences; Consumer; Impact",
+  "legal_names": "EKA VENTURES I LP; EKA VENTURES II LP",
+  "ch_numbers": "LP020564;LP020679",
+  "entity_type": "Private fund LP",
+  "entity_note": null,
+  "lp_capital": 68000000,
+  "lp_capital_note": "Announced: BBB press release"
  },
  {
   "id": "Eka Ventures|Fund II",
@@ -389,7 +467,13 @@
   "cheque_n": 2,
   "cheque_of": 2,
   "focus": "Consumer tech: sustainable consumption, consumer healthcare, inclusive economy",
-  "sectors": "Health & life sciences; Consumer; Impact"
+  "sectors": "Health & life sciences; Consumer; Impact",
+  "legal_names": "EKA II (2025) LP",
+  "ch_numbers": "LP023983",
+  "entity_type": "Private fund LP",
+  "entity_note": null,
+  "lp_capital": 80000000,
+  "lp_capital_note": "Announced: BBB press release"
  },
  {
   "id": "Eka Ventures|All funds",
@@ -417,7 +501,13 @@
   "cheque_n": 15,
   "cheque_of": 16,
   "focus": "Consumer tech for a healthier, more sustainable and inclusive economy",
-  "sectors": "Health & life sciences; Consumer; Impact"
+  "sectors": "Health & life sciences; Consumer; Impact",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "Elbow Beach|Fund I",
@@ -445,7 +535,13 @@
   "cheque_n": 7,
   "cheque_of": 7,
   "focus": "Decarbonisation, sustainable energy and social impact",
-  "sectors": "Climate & energy; Impact"
+  "sectors": "Climate & energy; Impact",
+  "legal_names": "ELBOW BEACH INVESTMENTS LIMITED; ELBOW BEACH CLIMATE IMPACT FUND I LP",
+  "ch_numbers": "13672623;LP023947",
+  "entity_type": "Private company, Private fund LP",
+  "entity_note": "Early investments held by Elbow Beach Investments Limited",
+  "lp_capital": 20000000,
+  "lp_capital_note": "Announced: UKTN: \u00a320m first vehicle (held via Elbow Beach Investments / Capital Ltd and Climate Impact Fund I)"
  },
  {
   "id": "Elbow Beach|Fund II",
@@ -473,7 +569,13 @@
   "cheque_n": 3,
   "cheque_of": 3,
   "focus": "Decarbonisation, sustainable energy and social impact",
-  "sectors": "Climate & energy; Impact"
+  "sectors": "Climate & energy; Impact",
+  "legal_names": "ELBOW BEACH CLIMATE IMPACT FUND II LP",
+  "ch_numbers": "LP023968",
+  "entity_type": "Private fund LP",
+  "entity_note": null,
+  "lp_capital": 63000000,
+  "lp_capital_note": "Announced: BBB: \u00a363m first close of \u00a380m target"
  },
  {
   "id": "Elbow Beach|All funds",
@@ -501,7 +603,13 @@
   "cheque_n": 8,
   "cheque_of": 8,
   "focus": "Climate tech: decarbonisation, sustainable energy and industrial efficiency",
-  "sectors": "Climate & energy; Impact"
+  "sectors": "Climate & energy; Impact",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "Empirical Ventures|BBI Regional Angels co-invest",
@@ -529,7 +637,13 @@
   "cheque_n": 21,
   "cheque_of": 21,
   "focus": "Deep science: life sciences, advanced materials, energy, robotics, photonics and quantum hardware",
-  "sectors": "Climate & energy; Health & life sciences; Deep tech & science"
+  "sectors": "Climate & energy; Health & life sciences; Deep tech & science",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": "No single fund entity: shares held by a nominee for many investors",
+  "lp_capital": 15000000,
+  "lp_capital_note": "Announced: BBB: \u00a35m (2024) + \u00a310m (2026) Regional Angels commitments"
  },
  {
   "id": "Empirical Ventures|S/EIS Fund I",
@@ -557,7 +671,13 @@
   "cheque_n": 20,
   "cheque_of": 20,
   "focus": "Deep science: life sciences, advanced materials, energy, robotics, photonics and quantum hardware",
-  "sectors": "Climate & energy; Health & life sciences; Deep tech & science"
+  "sectors": "Climate & energy; Health & life sciences; Deep tech & science",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": "No single fund entity: shares held by a nominee for many investors",
+  "lp_capital": 8250000,
+  "lp_capital_note": "Announced: Tech.eu: \u00a38.25m raised (\u00a310m target). Shares held via SFC Nominees, which SFC Capital also uses for its own funds: attribution is approximate"
  },
  {
   "id": "Empirical Ventures|All funds",
@@ -585,7 +705,13 @@
   "cheque_n": 24,
   "cheque_of": 24,
   "focus": "Deep science: life sciences, advanced materials, energy, robotics, photonics and quantum hardware",
-  "sectors": "Climate & energy; Health & life sciences; Deep tech & science"
+  "sectors": "Climate & energy; Health & life sciences; Deep tech & science",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "Giant Ventures|Fund I",
@@ -613,7 +739,13 @@
   "cheque_n": 1,
   "cheque_of": 1,
   "focus": "Frontier tech: energy, materials, AI, healthcare, biology, finance and space",
-  "sectors": "Climate & energy; Health & life sciences; Deep tech & science; AI & software; Fintech"
+  "sectors": "Climate & energy; Health & life sciences; Deep tech & science; AI & software; Fintech",
+  "legal_names": "GIANT VENTURES A LP; GIANT VENTURES B LP; GIANT VENTURES C LP; GIANT VENTURES D LP; GIANT VENTURES E LP",
+  "ch_numbers": "LP021107;LP021106;LP021108;LP021739;LP021993",
+  "entity_type": "Private fund LP",
+  "entity_note": null,
+  "lp_capital": 78000000,
+  "lp_capital_note": "Announced: $100m debut fund (2020)"
  },
  {
   "id": "Giant Ventures|Fund II (Seed II / Early Growth II)",
@@ -641,7 +773,13 @@
   "cheque_n": 4,
   "cheque_of": 4,
   "focus": "Frontier tech: energy, materials, AI, healthcare, biology, finance and space",
-  "sectors": "Climate & energy; Health & life sciences; Deep tech & science; AI & software; Fintech"
+  "sectors": "Climate & energy; Health & life sciences; Deep tech & science; AI & software; Fintech",
+  "legal_names": "GIANT VENTURES SEED II LP; GIANT VENTURES EARLY GROWTH II LP",
+  "ch_numbers": "LP022554;LP022555",
+  "entity_type": "Private fund LP",
+  "entity_note": null,
+  "lp_capital": 197000000,
+  "lp_capital_note": "Announced: $250m across seed + growth funds (UKTN: \u00a3197m)"
  },
  {
   "id": "Giant Ventures|All funds",
@@ -669,7 +807,13 @@
   "cheque_n": 5,
   "cheque_of": 5,
   "focus": "Frontier tech: energy, materials, AI, healthcare, biology, finance and space",
-  "sectors": "Climate & energy; Health & life sciences; Deep tech & science; AI & software; Fintech"
+  "sectors": "Climate & energy; Health & life sciences; Deep tech & science; AI & software; Fintech",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "First Imagine!|First Imagine! Ventures",
@@ -697,7 +841,13 @@
   "cheque_n": 2,
   "cheque_of": 3,
   "focus": "Energy transition technologies, Europe and Israel",
-  "sectors": "Climate & energy"
+  "sectors": "Climate & energy",
+  "legal_names": "FIRST IMAGINE! VENTURES LLP",
+  "ch_numbers": "OC411614",
+  "entity_type": "LLP",
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": "Not disclosed in announcements found"
  },
  {
   "id": "ETF Partners|ETF 2",
@@ -725,7 +875,13 @@
   "cheque_n": 1,
   "cheque_of": 2,
   "focus": "Environmental and sustainability tech: energy, resources, mobility, food and industry",
-  "sectors": "Climate & energy"
+  "sectors": "Climate & energy",
+  "legal_names": "ENVIRONMENTAL TECHNOLOGIES FUND 2 L.P.",
+  "ch_numbers": "LP015705",
+  "entity_type": "Limited partnership",
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": "Not disclosed in announcements found"
  },
  {
   "id": "ETF Partners|ETF 3",
@@ -753,7 +909,13 @@
   "cheque_n": 4,
   "cheque_of": 4,
   "focus": "Environmental and sustainability tech: energy, resources, mobility, food and industry",
-  "sectors": "Climate & energy"
+  "sectors": "Climate & energy",
+  "legal_names": "ENVIRONMENTAL TECHNOLOGIES FUND 3 L.P.",
+  "ch_numbers": "LP019504",
+  "entity_type": "Private fund LP",
+  "entity_note": null,
+  "lp_capital": 167000000,
+  "lp_capital_note": "Announced: Unquote: \u00a3167m"
  },
  {
   "id": "ETF Partners|ETF 4",
@@ -781,7 +943,13 @@
   "cheque_n": 5,
   "cheque_of": 5,
   "focus": "Environmental and sustainability tech: energy, resources, mobility, food and industry",
-  "sectors": "Climate & energy"
+  "sectors": "Climate & energy",
+  "legal_names": "ENVIRONMENTAL TECHNOLOGIES FUND 4 L.P.",
+  "ch_numbers": "LP022326",
+  "entity_type": "Private fund LP",
+  "entity_note": null,
+  "lp_capital": 245000000,
+  "lp_capital_note": "Announced: \u20ac285m (Tech.eu) at ~0.86 GBP/EUR"
  },
  {
   "id": "ETF Partners|All funds",
@@ -809,7 +977,13 @@
   "cheque_n": 10,
   "cheque_of": 11,
   "focus": "Environmental and sustainability tech: energy, resources, mobility, food and industry",
-  "sectors": "Climate & energy"
+  "sectors": "Climate & energy",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "Pi Labs|Fund II",
@@ -837,7 +1011,13 @@
   "cheque_n": 1,
   "cheque_of": 2,
   "focus": "Proptech and the built environment",
-  "sectors": "Proptech & built environment"
+  "sectors": "Proptech & built environment",
+  "legal_names": "PI LABS II LIMITED PARTNERSHIP",
+  "ch_numbers": "LP017411",
+  "entity_type": "Limited partnership",
+  "entity_note": null,
+  "lp_capital": 7400000,
+  "lp_capital_note": "Announced: $10m (\u00a37.4m) close Sep 2017"
  },
  {
   "id": "Pi Labs|Fund III",
@@ -865,7 +1045,13 @@
   "cheque_n": 4,
   "cheque_of": 5,
   "focus": "Proptech and the built environment",
-  "sectors": "Proptech & built environment"
+  "sectors": "Proptech & built environment",
+  "legal_names": "PI LABS III LP",
+  "ch_numbers": "LP020025",
+  "entity_type": "Private fund LP",
+  "entity_note": null,
+  "lp_capital": 68700000,
+  "lp_capital_note": "Announced: $90m (\u00a368.7m) final close Mar 2022"
  },
  {
   "id": "Pi Labs|All funds",
@@ -893,7 +1079,13 @@
   "cheque_n": 5,
   "cheque_of": 7,
   "focus": "Proptech and the built environment",
-  "sectors": "Proptech & built environment"
+  "sectors": "Proptech & built environment",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "Zinc|Zinc 1",
@@ -921,7 +1113,13 @@
   "cheque_n": 4,
   "cheque_of": 4,
   "focus": "Science-for-impact companies for people and planet (health and climate)",
-  "sectors": "Climate & energy; Health & life sciences; Impact"
+  "sectors": "Climate & energy; Health & life sciences; Impact",
+  "legal_names": "ZINC VENTURES LIMITED",
+  "ch_numbers": "10796984",
+  "entity_type": "Private company",
+  "entity_note": "Early programmes run through Zinc Ventures Limited",
+  "lp_capital": null,
+  "lp_capital_note": "Not disclosed in announcements found"
  },
  {
   "id": "Zinc|Zinc 2",
@@ -949,7 +1147,13 @@
   "cheque_n": 16,
   "cheque_of": 16,
   "focus": "Science-for-impact companies for people and planet (health and climate)",
-  "sectors": "Climate & energy; Health & life sciences; Impact"
+  "sectors": "Climate & energy; Health & life sciences; Impact",
+  "legal_names": "ZINC 2 LP; ZINC 2 VB LP",
+  "ch_numbers": "LP021947;LP022367",
+  "entity_type": "Private fund LP",
+  "entity_note": null,
+  "lp_capital": 28000000,
+  "lp_capital_note": "Announced: First close \u00a328m (BBB ECF, 2022); final size not found"
  },
  {
   "id": "Zinc|All funds",
@@ -977,7 +1181,13 @@
   "cheque_n": 20,
   "cheque_of": 20,
   "focus": "Science-for-impact companies for people and planet (health and climate)",
-  "sectors": "Climate & energy; Health & life sciences; Impact"
+  "sectors": "Climate & energy; Health & life sciences; Impact",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "7percent Ventures|Fund 1",
@@ -1005,7 +1215,13 @@
   "cheque_n": 0,
   "cheque_of": 2,
   "focus": "Frontier tech: quantum, space, AI and hardware",
-  "sectors": "Deep tech & science; AI & software"
+  "sectors": "Deep tech & science; AI & software",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": "Founder capital and SPVs, no fund entity",
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "7percent Ventures|Fund 2",
@@ -1033,7 +1249,13 @@
   "cheque_n": 9,
   "cheque_of": 12,
   "focus": "Frontier tech: quantum, space, AI and hardware",
-  "sectors": "Deep tech & science; AI & software"
+  "sectors": "Deep tech & science; AI & software",
+  "legal_names": "7PERCENT VENTURES II LP",
+  "ch_numbers": "LP019985",
+  "entity_type": "Limited partnership",
+  "entity_note": null,
+  "lp_capital": 30000000,
+  "lp_capital_note": "Announced: $39.25m (~\u00a330m) per CB Insights; ECF backed by BBB"
  },
  {
   "id": "7percent Ventures|All funds",
@@ -1061,7 +1283,13 @@
   "cheque_n": 9,
   "cheque_of": 14,
   "focus": "Frontier tech: quantum, space, AI and hardware",
-  "sectors": "Deep tech & science; AI & software"
+  "sectors": "Deep tech & science; AI & software",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "Midven|Early Advantage",
@@ -1089,7 +1317,13 @@
   "cheque_n": 9,
   "cheque_of": 10,
   "focus": "Generalist, regional: Midlands SMEs",
-  "sectors": "Regional; Generalist"
+  "sectors": "Regional; Generalist",
+  "legal_names": "EARLY ADVANTAGE LP",
+  "ch_numbers": "LP013679",
+  "entity_type": "Limited partnership",
+  "entity_note": null,
+  "lp_capital": 10000000,
+  "lp_capital_note": "Announced: Early Advantage Fund, \u00a310m after 2015 ERDF top-up"
  },
  {
   "id": "Midven|Exceed Co-Investment",
@@ -1117,7 +1351,13 @@
   "cheque_n": 5,
   "cheque_of": 6,
   "focus": "Generalist, regional: Midlands SMEs",
-  "sectors": "Regional; Generalist"
+  "sectors": "Regional; Generalist",
+  "legal_names": "THE EXCEED CO-INVESTMENT PARTNERSHIP L.P.",
+  "ch_numbers": "LP013849",
+  "entity_type": "Limited partnership",
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": "Not disclosed in announcements found"
  },
  {
   "id": "Midven|Exceed Partnership",
@@ -1145,7 +1385,13 @@
   "cheque_n": 5,
   "cheque_of": 6,
   "focus": "Generalist, regional: Midlands SMEs",
-  "sectors": "Regional; Generalist"
+  "sectors": "Regional; Generalist",
+  "legal_names": "THE EXCEED PARTNERSHIP L.P.",
+  "ch_numbers": "LP013680",
+  "entity_type": "Limited partnership",
+  "entity_note": null,
+  "lp_capital": 18400000,
+  "lp_capital_note": "Announced: \u00a318.4m Exceed \u2013 Midlands Advantage Fund (2010)"
  },
  {
   "id": "Midven|MEIF WM Equity",
@@ -1173,7 +1419,13 @@
   "cheque_n": 23,
   "cheque_of": 27,
   "focus": "Generalist, regional: West Midlands SMEs (Midlands Engine Investment Fund)",
-  "sectors": "Regional; Generalist"
+  "sectors": "Regional; Generalist",
+  "legal_names": "MEIF WM EQUITY LP",
+  "ch_numbers": "LP019160",
+  "entity_type": "Limited partnership",
+  "entity_note": null,
+  "lp_capital": 35000000,
+  "lp_capital_note": "Announced: \u00a335m MEIF West Midlands Equity Fund (2018\u20132023)"
  },
  {
   "id": "Midven|All funds",
@@ -1201,7 +1453,13 @@
   "cheque_n": 34,
   "cheque_of": 40,
   "focus": "Generalist, regional: Midlands SMEs",
-  "sectors": "Regional; Generalist"
+  "sectors": "Regional; Generalist",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "MMC Ventures|EIS Fund",
@@ -1229,7 +1487,13 @@
   "cheque_n": 5,
   "cheque_of": 6,
   "focus": "B2B software and AI, fintech and digital health",
-  "sectors": "Health & life sciences; AI & software; Fintech"
+  "sectors": "Health & life sciences; AI & software; Fintech",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": "No single fund entity: shares held by a nominee for many investors",
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "MMC Ventures|SPVs",
@@ -1257,7 +1521,13 @@
   "cheque_n": 6,
   "cheque_of": 6,
   "focus": "B2B software and AI, fintech and digital health",
-  "sectors": "Health & life sciences; AI & software; Fintech"
+  "sectors": "Health & life sciences; AI & software; Fintech",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": "Deal-by-deal SPVs (MMC SPV 1\u20136 LP)",
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "MMC Ventures|Greater London Fund",
@@ -1285,7 +1555,13 @@
   "cheque_n": 11,
   "cheque_of": 15,
   "focus": "B2B software and AI, fintech and digital health",
-  "sectors": "Health & life sciences; AI & software; Fintech"
+  "sectors": "Health & life sciences; AI & software; Fintech",
+  "legal_names": "MMC GREATER LONDON FUND LP",
+  "ch_numbers": "LP020046",
+  "entity_type": "Private fund LP",
+  "entity_note": null,
+  "lp_capital": 52000000,
+  "lp_capital_note": "Announced: \u00a352m MMC Greater London Fund (GLIF, 2019)"
  },
  {
   "id": "MMC Ventures|MMC Ventures LP",
@@ -1313,7 +1589,13 @@
   "cheque_n": 1,
   "cheque_of": 1,
   "focus": "B2B software and AI, fintech and digital health",
-  "sectors": "Health & life sciences; AI & software; Fintech"
+  "sectors": "Health & life sciences; AI & software; Fintech",
+  "legal_names": "MMC VENTURES LP; MMC VENTURES PARALLEL LP",
+  "ch_numbers": "LP022556;LP022819",
+  "entity_type": "Private fund LP",
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": "Not disclosed at Companies House or in announcements found"
  },
  {
   "id": "MMC Ventures|All funds",
@@ -1341,7 +1623,13 @@
   "cheque_n": 19,
   "cheque_of": 24,
   "focus": "B2B software and AI, fintech and digital health",
-  "sectors": "Health & life sciences; AI & software; Fintech"
+  "sectors": "Health & life sciences; AI & software; Fintech",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "Molten Ventures|Molten VCT",
@@ -1369,7 +1657,13 @@
   "cheque_n": 12,
   "cheque_of": 12,
   "focus": "Technology generalist: enterprise software, consumer, hardware and deep tech, digital health",
-  "sectors": "Health & life sciences; Deep tech & science; AI & software; Consumer; Generalist"
+  "sectors": "Health & life sciences; Deep tech & science; AI & software; Consumer; Generalist",
+  "legal_names": "MOLTEN VENTURES VCT PLC",
+  "ch_numbers": "03424984",
+  "entity_type": "Public company (plc)",
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": "From accounts: net assets \u00a3114.4m at 31 Mar 2026. A VCT raises money most years, buys back shares and pays dividends, so this is its current size, not the money investors put in."
  },
  {
   "id": "Molten Ventures|EIS funds",
@@ -1397,7 +1691,13 @@
   "cheque_n": 13,
   "cheque_of": 13,
   "focus": "Technology generalist: enterprise software, consumer, hardware and deep tech, digital health",
-  "sectors": "Health & life sciences; Deep tech & science; AI & software; Consumer; Generalist"
+  "sectors": "Health & life sciences; Deep tech & science; AI & software; Consumer; Generalist",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": "No single fund entity: shares held by a nominee for many investors",
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "Molten Ventures|Molten plc",
@@ -1425,7 +1725,13 @@
   "cheque_n": 15,
   "cheque_of": 16,
   "focus": "Technology generalist: enterprise software, consumer, hardware and deep tech, digital health",
-  "sectors": "Health & life sciences; Deep tech & science; AI & software; Consumer; Generalist"
+  "sectors": "Health & life sciences; Deep tech & science; AI & software; Consumer; Generalist",
+  "legal_names": "MOLTEN VENTURES PLC; ESPRIT INVESTMENTS (2) LP",
+  "ch_numbers": "09799594;LP019384",
+  "entity_type": "Public company (plc), Limited partnership",
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": "From accounts: listed company; net assets \u00a31,324m at 31 Mar 2026. Capital comes from share issues on the stock market, not LPs."
  },
  {
   "id": "Molten Ventures|All funds",
@@ -1453,7 +1759,13 @@
   "cheque_n": 15,
   "cheque_of": 16,
   "focus": "Technology generalist: enterprise software, consumer, hardware and deep tech, digital health",
-  "sectors": "Health & life sciences; Deep tech & science; AI & software; Consumer; Generalist"
+  "sectors": "Health & life sciences; Deep tech & science; AI & software; Consumer; Generalist",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "Oxford Science Enterprises|OSE balance sheet",
@@ -1481,7 +1793,13 @@
   "cheque_n": 55,
   "cheque_of": 62,
   "focus": "University of Oxford spinouts: life sciences, deep tech, AI and climate",
-  "sectors": "Climate & energy; Health & life sciences; Deep tech & science; AI & software"
+  "sectors": "Climate & energy; Health & life sciences; Deep tech & science; AI & software",
+  "legal_names": "OXFORD SCIENCE ENTERPRISES PLC",
+  "ch_numbers": "09093331",
+  "entity_type": "Public company (plc)",
+  "entity_note": null,
+  "lp_capital": 850000000.0,
+  "lp_capital_note": "From accounts: \u00a3850m+ raised since 2015 (announced); net assets \u00a31.26bn at 31 Dec 2025 (group accounts)"
  },
  {
   "id": "Parkwalk|Parkwalk EIS funds",
@@ -1509,7 +1827,13 @@
   "cheque_n": 69,
   "cheque_of": 70,
   "focus": "University spinouts (Cambridge, Oxford, Bristol and others): deep tech, life sciences, cleantech",
-  "sectors": "Climate & energy; Health & life sciences; Deep tech & science"
+  "sectors": "Climate & energy; Health & life sciences; Deep tech & science",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": "No single fund entity: shares held by a nominee for many investors",
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "Parkwalk|University funds",
@@ -1537,7 +1861,13 @@
   "cheque_n": 19,
   "cheque_of": 20,
   "focus": "University spinouts (Cambridge, Oxford, Bristol and others): deep tech, life sciences, cleantech",
-  "sectors": "Climate & energy; Health & life sciences; Deep tech & science"
+  "sectors": "Climate & energy; Health & life sciences; Deep tech & science",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": "No single fund entity: shares held by a nominee for many investors",
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "Parkwalk|All funds",
@@ -1565,7 +1895,13 @@
   "cheque_n": 77,
   "cheque_of": 79,
   "focus": "University spinouts (Cambridge, Oxford, Bristol and others): deep tech, life sciences, cleantech",
-  "sectors": "Climate & energy; Health & life sciences; Deep tech & science"
+  "sectors": "Climate & energy; Health & life sciences; Deep tech & science",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "Playfair Capital|Fund I",
@@ -1593,7 +1929,13 @@
   "cheque_n": 4,
   "cheque_of": 5,
   "focus": "Pre-seed generalist: software, AI, fintech and health",
-  "sectors": "Health & life sciences; AI & software; Fintech; Generalist"
+  "sectors": "Health & life sciences; AI & software; Fintech; Generalist",
+  "legal_names": "PLAYFAIR CAPITAL INVESTMENTS LIMITED",
+  "ch_numbers": "08410647",
+  "entity_type": "Private company",
+  "entity_note": "Founder's own capital through Playfair Capital Investments Limited",
+  "lp_capital": null,
+  "lp_capital_note": "Not disclosed in announcements found"
  },
  {
   "id": "Playfair Capital|Fund II",
@@ -1621,7 +1963,13 @@
   "cheque_n": 7,
   "cheque_of": 9,
   "focus": "Pre-seed generalist: software, AI, fintech and health",
-  "sectors": "Health & life sciences; AI & software; Fintech; Generalist"
+  "sectors": "Health & life sciences; AI & software; Fintech; Generalist",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": "Fund entity not found on Companies House",
+  "lp_capital": 24500000,
+  "lp_capital_note": "Announced: $32m (~\u00a324.5m) fund, Mar 2019"
  },
  {
   "id": "Playfair Capital|Fund III",
@@ -1649,7 +1997,13 @@
   "cheque_n": 3,
   "cheque_of": 3,
   "focus": "Pre-seed generalist: software, AI, fintech and health",
-  "sectors": "Health & life sciences; AI & software; Fintech; Generalist"
+  "sectors": "Health & life sciences; AI & software; Fintech; Generalist",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": "Fund entity not found on Companies House",
+  "lp_capital": 56800000,
+  "lp_capital_note": "Announced: $70m (\u00a356.8m) close, Mar 2023"
  },
  {
   "id": "Playfair Capital|All funds",
@@ -1677,7 +2031,13 @@
   "cheque_n": 14,
   "cheque_of": 17,
   "focus": "Pre-seed generalist: software, AI, fintech and health",
-  "sectors": "Health & life sciences; AI & software; Fintech; Generalist"
+  "sectors": "Health & life sciences; AI & software; Fintech; Generalist",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "Zero Carbon Capital|ZCC syndicate / SEIS",
@@ -1705,7 +2065,13 @@
   "cheque_n": 3,
   "cheque_of": 3,
   "focus": "Climate deep tech: science-based decarbonisation",
-  "sectors": "Climate & energy; Deep tech & science"
+  "sectors": "Climate & energy; Deep tech & science",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": "No single fund entity: shares held by a nominee for many investors",
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "Zero Carbon Capital|ZCC 2022 Fund",
@@ -1733,7 +2099,13 @@
   "cheque_n": 7,
   "cheque_of": 10,
   "focus": "Climate deep tech: science-based decarbonisation",
-  "sectors": "Climate & energy; Deep tech & science"
+  "sectors": "Climate & energy; Deep tech & science",
+  "legal_names": "ZERO CARBON CAPITAL 2022 LP",
+  "ch_numbers": "LP022164",
+  "entity_type": "Private fund LP",
+  "entity_note": null,
+  "lp_capital": 20000000,
+  "lp_capital_note": "Announced: \u00a320m Zero Carbon Capital 2022 LP"
  },
  {
   "id": "Zero Carbon Capital|All funds",
@@ -1761,7 +2133,13 @@
   "cheque_n": 10,
   "cheque_of": 12,
   "focus": "Climate deep tech: science-based decarbonisation",
-  "sectors": "Climate & energy; Deep tech & science"
+  "sectors": "Climate & energy; Deep tech & science",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "Clean Growth Fund|Fund I",
@@ -1789,7 +2167,13 @@
   "cheque_n": 11,
   "cheque_of": 12,
   "focus": "Cleantech: energy, transport, buildings, industry and waste",
-  "sectors": "Climate & energy"
+  "sectors": "Climate & energy",
+  "legal_names": "CLEAN GROWTH FUND LP",
+  "ch_numbers": "LP020832",
+  "entity_type": "Private fund LP",
+  "entity_note": null,
+  "lp_capital": 101000000,
+  "lp_capital_note": "Announced: \u00a3101m final close, 2022"
  },
  {
   "id": "Clean Growth Fund|Fund II",
@@ -1817,7 +2201,13 @@
   "cheque_n": 2,
   "cheque_of": 2,
   "focus": "Cleantech: energy, transport, buildings, industry and waste",
-  "sectors": "Climate & energy"
+  "sectors": "Climate & energy",
+  "legal_names": "CLEAN GROWTH FUND II LP",
+  "ch_numbers": "LP024038",
+  "entity_type": "Private fund LP",
+  "entity_note": null,
+  "lp_capital": 81500000,
+  "lp_capital_note": "Announced: \u00a381.5m at second close (target \u00a3150m)"
  },
  {
   "id": "Clean Growth Fund|All funds",
@@ -1845,7 +2235,13 @@
   "cheque_n": 13,
   "cheque_of": 14,
   "focus": "Cleantech: energy, transport, buildings, industry and waste",
-  "sectors": "Climate & energy"
+  "sectors": "Climate & energy",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "SCVC|Fund I",
@@ -1873,7 +2269,13 @@
   "cheque_n": 1,
   "cheque_of": 2,
   "focus": "Deep tech science spinouts, mainly South West England: biotech, quantum, semiconductors",
-  "sectors": "Health & life sciences; Deep tech & science; Regional"
+  "sectors": "Health & life sciences; Deep tech & science; Regional",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": "Fund entity not found on Companies House",
+  "lp_capital": 14000000,
+  "lp_capital_note": "Announced: \u00a314m first fund (2020), 12 companies"
  },
  {
   "id": "SCVC|Fund II",
@@ -1901,7 +2303,13 @@
   "cheque_n": 6,
   "cheque_of": 6,
   "focus": "Deep tech science spinouts, mainly South West England: biotech, quantum, semiconductors",
-  "sectors": "Health & life sciences; Deep tech & science; Regional"
+  "sectors": "Health & life sciences; Deep tech & science; Regional",
+  "legal_names": "SCIENCE CREATES VENTURES 2A LP; SCIENCE CREATES VENTURES 2B LP",
+  "ch_numbers": "LP022772;LP022773",
+  "entity_type": "Private fund LP",
+  "entity_note": null,
+  "lp_capital": 80000000,
+  "lp_capital_note": "Announced: $100m (~\u00a380m) second fund, 2023"
  },
  {
   "id": "SCVC|All funds",
@@ -1929,7 +2337,13 @@
   "cheque_n": 6,
   "cheque_of": 7,
   "focus": "Deep tech science spinouts, mainly South West England: biotech, quantum, semiconductors",
-  "sectors": "Health & life sciences; Deep tech & science; Regional"
+  "sectors": "Health & life sciences; Deep tech & science; Regional",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "Carbon13|SEIS funds & Carbon13 I",
@@ -1957,7 +2371,13 @@
   "cheque_n": 1,
   "cheque_of": 1,
   "focus": "Climate: venture builder creating startups that cut emissions",
-  "sectors": "Climate & energy"
+  "sectors": "Climate & energy",
+  "legal_names": "CARBON13 I LP; Carbon13 I SCSp",
+  "ch_numbers": "LP023203",
+  "entity_type": "Private fund LP, plus an overseas vehicle",
+  "entity_note": "SEIS funds are nominee-held; Carbon13 I has UK and Luxembourg vehicles",
+  "lp_capital": null,
+  "lp_capital_note": "Not disclosed at Companies House or in announcements found"
  },
  {
   "id": "Carbon13|All funds",
@@ -1985,7 +2405,13 @@
   "cheque_n": 1,
   "cheque_of": 1,
   "focus": "Climate: venture builder creating startups that cut emissions",
-  "sectors": "Climate & energy"
+  "sectors": "Climate & energy",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "Episode 1|Fund I",
@@ -2013,7 +2439,13 @@
   "cheque_n": 8,
   "cheque_of": 11,
   "focus": "Consumer and B2B software",
-  "sectors": "AI & software; Consumer"
+  "sectors": "AI & software; Consumer",
+  "legal_names": "EPISODE 1 INVESTMENTS LP",
+  "ch_numbers": "LP015401",
+  "entity_type": "Limited partnership",
+  "entity_note": null,
+  "lp_capital": 37500000,
+  "lp_capital_note": "Announced: \u00a337.5m ECF, 2013/14"
  },
  {
   "id": "Episode 1|Fund II",
@@ -2041,7 +2473,13 @@
   "cheque_n": 1,
   "cheque_of": 1,
   "focus": "Consumer and B2B software",
-  "sectors": "AI & software; Consumer"
+  "sectors": "AI & software; Consumer",
+  "legal_names": "EPISODE 1 INVESTMENTS 2 LP",
+  "ch_numbers": "LP018238",
+  "entity_type": "Limited partnership",
+  "entity_note": null,
+  "lp_capital": 60000000,
+  "lp_capital_note": "Announced: \u00a360m ECF, Nov 2017"
  },
  {
   "id": "Episode 1|SPVs",
@@ -2069,7 +2507,13 @@
   "cheque_n": 1,
   "cheque_of": 1,
   "focus": "B2B software, AI and infrastructure",
-  "sectors": "AI & software; Consumer"
+  "sectors": "AI & software; Consumer",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": "Single-company SPVs",
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "Episode 1|Fund III",
@@ -2097,7 +2541,13 @@
   "cheque_n": 3,
   "cheque_of": 3,
   "focus": "Consumer and B2B software",
-  "sectors": "AI & software; Consumer"
+  "sectors": "AI & software; Consumer",
+  "legal_names": "EPISODE 1 INVESTMENTS 3 LP",
+  "ch_numbers": "LP021884",
+  "entity_type": "Private fund LP",
+  "entity_note": null,
+  "lp_capital": 76000000,
+  "lp_capital_note": "Announced: \u00a376m final close, Feb 2024"
  },
  {
   "id": "Episode 1|All funds",
@@ -2125,7 +2575,13 @@
   "cheque_n": 13,
   "cheque_of": 15,
   "focus": "B2B software, AI and infrastructure",
-  "sectors": "AI & software; Consumer"
+  "sectors": "AI & software; Consumer",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "Kindred Capital|Fund I",
@@ -2153,7 +2609,13 @@
   "cheque_n": 11,
   "cheque_of": 11,
   "focus": "Generalist: AI, robotics, health and bio, financial infrastructure",
-  "sectors": "Health & life sciences; AI & software; Fintech; Generalist"
+  "sectors": "Health & life sciences; AI & software; Fintech; Generalist",
+  "legal_names": "Kindred Capital Base I SCSp",
+  "ch_numbers": null,
+  "entity_type": "Not on Companies House",
+  "entity_note": "Luxembourg partnership: not on Companies House",
+  "lp_capital": 80000000.0,
+  "lp_capital_note": "Announced: \u00a380m, 2018"
  },
  {
   "id": "Kindred Capital|Fund II",
@@ -2181,7 +2643,13 @@
   "cheque_n": 6,
   "cheque_of": 7,
   "focus": "Generalist: AI, robotics, health and bio, financial infrastructure",
-  "sectors": "Health & life sciences; AI & software; Fintech; Generalist"
+  "sectors": "Health & life sciences; AI & software; Fintech; Generalist",
+  "legal_names": "Kindred Capital II SCSp",
+  "ch_numbers": null,
+  "entity_type": "Not on Companies House",
+  "entity_note": "Luxembourg partnership: not on Companies House",
+  "lp_capital": 81000000.0,
+  "lp_capital_note": "Announced: \u00a381m, Sep 2020"
  },
  {
   "id": "Kindred Capital|Opportunity I",
@@ -2209,7 +2677,13 @@
   "cheque_n": 3,
   "cheque_of": 3,
   "focus": "Generalist: AI, robotics, health and bio, financial infrastructure",
-  "sectors": "Health & life sciences; AI & software; Fintech; Generalist"
+  "sectors": "Health & life sciences; AI & software; Fintech; Generalist",
+  "legal_names": "Kindred Capital Opportunity I SCSp",
+  "ch_numbers": null,
+  "entity_type": "Not on Companies House",
+  "entity_note": "Luxembourg partnership: not on Companies House",
+  "lp_capital": null,
+  "lp_capital_note": "Not disclosed in announcements found"
  },
  {
   "id": "Kindred Capital|Fund III",
@@ -2237,7 +2711,13 @@
   "cheque_n": 5,
   "cheque_of": 5,
   "focus": "Generalist: AI, robotics, health and bio, financial infrastructure",
-  "sectors": "Health & life sciences; AI & software; Fintech; Generalist"
+  "sectors": "Health & life sciences; AI & software; Fintech; Generalist",
+  "legal_names": "KINDRED CAPITAL III LP; Kindred Capital III SCSp",
+  "ch_numbers": "LP022683",
+  "entity_type": "Private fund LP, plus an overseas vehicle",
+  "entity_note": null,
+  "lp_capital": 104600000,
+  "lp_capital_note": "Announced: $130m (\u00a3104.6m) close, Apr 2023"
  },
  {
   "id": "Kindred Capital|All funds",
@@ -2265,7 +2745,13 @@
   "cheque_n": 21,
   "cheque_of": 22,
   "focus": "Generalist: AI, robotics, health and bio, financial infrastructure",
-  "sectors": "Health & life sciences; AI & software; Fintech; Generalist"
+  "sectors": "Health & life sciences; AI & software; Fintech; Generalist",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "Passion Capital|Passion funds",
@@ -2293,7 +2779,13 @@
   "cheque_n": 5,
   "cheque_of": 10,
   "focus": "Fintech and software",
-  "sectors": "AI & software; Fintech"
+  "sectors": "AI & software; Fintech",
+  "legal_names": "PASSION CAPITAL LP; PASSION CAPITAL II LP",
+  "ch_numbers": "LP014323;LP016427",
+  "entity_type": "Limited partnership",
+  "entity_note": "Funds share one nominee, so holdings are not split by fund",
+  "lp_capital": null,
+  "lp_capital_note": "Not disclosed in announcements found"
  },
  {
   "id": "Haatch|SEIS/EIS funds",
@@ -2321,7 +2813,13 @@
   "cheque_n": 7,
   "cheque_of": 7,
   "focus": "B2B software: fintech, future of enterprise, vertical SaaS",
-  "sectors": "AI & software; Fintech"
+  "sectors": "AI & software; Fintech",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": "No single fund entity: shares held by a nominee for many investors",
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "Haatch|BBI syndicate fund",
@@ -2349,7 +2847,13 @@
   "cheque_n": 35,
   "cheque_of": 35,
   "focus": "B2B software: fintech, future of enterprise, vertical SaaS",
-  "sectors": "AI & software; Fintech"
+  "sectors": "AI & software; Fintech",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": "No single fund entity: shares held by a nominee for many investors",
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "Haatch|D2N2 ESAIF",
@@ -2377,7 +2881,13 @@
   "cheque_n": 3,
   "cheque_of": 3,
   "focus": "B2B software: fintech, future of enterprise, vertical SaaS",
-  "sectors": "AI & software; Fintech"
+  "sectors": "AI & software; Fintech",
+  "legal_names": "HAATCH D2N2 ESAIF LP",
+  "ch_numbers": "LP023624",
+  "entity_type": "Private fund LP",
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": "Not disclosed at Companies House or in announcements found"
  },
  {
   "id": "Haatch|All funds",
@@ -2405,7 +2915,13 @@
   "cheque_n": 37,
   "cheque_of": 37,
   "focus": "B2B software: fintech, future of enterprise, vertical SaaS",
-  "sectors": "AI & software; Fintech"
+  "sectors": "AI & software; Fintech",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "Ascension|S/EIS funds",
@@ -2433,7 +2949,13 @@
   "cheque_n": 50,
   "cheque_of": 52,
   "focus": "Pre-seed tech for good: fintech, health, future of work and social inequality (Fair By Design, Ascension Fund III), plus S/EIS funds",
-  "sectors": "Health & life sciences; Fintech; Impact; Generalist"
+  "sectors": "Health & life sciences; Fintech; Impact; Generalist",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": "No single fund entity: shares held by a nominee for many investors",
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "Ascension|Fair By Design",
@@ -2461,7 +2983,13 @@
   "cheque_n": 6,
   "cheque_of": 7,
   "focus": "Pre-seed tech for good: fintech, health, future of work and social inequality (Fair By Design, Ascension Fund III), plus S/EIS funds",
-  "sectors": "Health & life sciences; Fintech; Impact; Generalist"
+  "sectors": "Health & life sciences; Fintech; Impact; Generalist",
+  "legal_names": "FAIR BY DESIGN VENTURE LIMITED PARTNERSHIP",
+  "ch_numbers": "LP018086",
+  "entity_type": "Limited partnership",
+  "entity_note": null,
+  "lp_capital": 10000000.0,
+  "lp_capital_note": "Announced, not final: \u00a310m raised (fund page; sought a further \u00a35\u201310m)"
  },
  {
   "id": "Ascension|Ascension Fund III",
@@ -2489,7 +3017,13 @@
   "cheque_n": 5,
   "cheque_of": 5,
   "focus": "Pre-seed tech for good: fintech, health, future of work and social inequality (Fair By Design, Ascension Fund III), plus S/EIS funds",
-  "sectors": "Health & life sciences; Fintech; Impact; Generalist"
+  "sectors": "Health & life sciences; Fintech; Impact; Generalist",
+  "legal_names": "ASCENSION III LP",
+  "ch_numbers": "LP023043",
+  "entity_type": "Private fund LP",
+  "entity_note": null,
+  "lp_capital": 50000000,
+  "lp_capital_note": "Announced: \u00a350m target, \u00a317m first close (2024)"
  },
  {
   "id": "Ascension|BBI co-invest",
@@ -2517,7 +3051,13 @@
   "cheque_n": 3,
   "cheque_of": 3,
   "focus": "Pre-seed tech for good: fintech, health, future of work and social inequality (Fair By Design, Ascension Fund III), plus S/EIS funds",
-  "sectors": "Health & life sciences; Fintech; Impact; Generalist"
+  "sectors": "Health & life sciences; Fintech; Impact; Generalist",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": "No single fund entity: shares held by a nominee for many investors",
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "Ascension|All funds",
@@ -2545,7 +3085,13 @@
   "cheque_n": 56,
   "cheque_of": 59,
   "focus": "Pre-seed tech for good: fintech, health, future of work and social inequality (Fair By Design, Ascension Fund III), plus S/EIS funds",
-  "sectors": "Health & life sciences; Fintech; Impact; Generalist"
+  "sectors": "Health & life sciences; Fintech; Impact; Generalist",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "Concept Ventures|Fund I",
@@ -2573,7 +3119,13 @@
   "cheque_n": 8,
   "cheque_of": 9,
   "focus": "Pre-seed: AI, deep tech and infrastructure software, UK and Europe",
-  "sectors": "Deep tech & science; AI & software"
+  "sectors": "Deep tech & science; AI & software",
+  "legal_names": "CONCEPT VC I LP",
+  "ch_numbers": "LP022518",
+  "entity_type": "Private fund LP",
+  "entity_note": null,
+  "lp_capital": 50000000,
+  "lp_capital_note": "Announced: \u00a350m pre-seed fund backed by British Business Bank"
  },
  {
   "id": "Concept Ventures|All funds",
@@ -2601,7 +3153,13 @@
   "cheque_n": 8,
   "cheque_of": 9,
   "focus": "Pre-seed: AI, deep tech and infrastructure software, UK and Europe",
-  "sectors": "Deep tech & science; AI & software"
+  "sectors": "Deep tech & science; AI & software",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "Fuel Ventures|SEIS/EIS funds",
@@ -2629,7 +3187,13 @@
   "cheque_n": 42,
   "cheque_of": 44,
   "focus": "Pre-seed and seed, B2B and B2C software and marketplaces (SEIS/EIS funds)",
-  "sectors": "AI & software; Consumer; Generalist"
+  "sectors": "AI & software; Consumer; Generalist",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": "No single fund entity: shares held by a nominee for many investors",
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "Fuel Ventures|Fuel Ventures VCT",
@@ -2657,7 +3221,13 @@
   "cheque_n": 7,
   "cheque_of": 7,
   "focus": "Pre-seed and seed, B2B and B2C software and marketplaces (SEIS/EIS funds)",
-  "sectors": "AI & software; Consumer; Generalist"
+  "sectors": "AI & software; Consumer; Generalist",
+  "legal_names": "FUEL VENTURES VCT PLC",
+  "ch_numbers": "15236513",
+  "entity_type": "Public company (plc)",
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": "From accounts: net assets about \u00a312.3m at 31 Mar 2026. A VCT raises money most years, buys back shares and pays dividends, so this is its current size, not the money investors put in."
  },
  {
   "id": "Fuel Ventures|All funds",
@@ -2685,7 +3255,13 @@
   "cheque_n": 43,
   "cheque_of": 45,
   "focus": "Pre-seed and seed, B2B and B2C software and marketplaces (SEIS/EIS funds)",
-  "sectors": "AI & software; Consumer; Generalist"
+  "sectors": "AI & software; Consumer; Generalist",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "Connect Ventures|Fund I",
@@ -2713,7 +3289,13 @@
   "cheque_n": 3,
   "cheque_of": 3,
   "focus": "Pre-seed and seed: product-led software across Europe",
-  "sectors": "AI & software; Fintech"
+  "sectors": "AI & software; Fintech",
+  "legal_names": "CONNECT VENTURES ONE LP",
+  "ch_numbers": "LP014642",
+  "entity_type": "Private fund LP",
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": "Announced, not final: \u20ac16m first close (May 2012) toward a \u20ac43m target; final size not found"
  },
  {
   "id": "Connect Ventures|Fund II",
@@ -2741,7 +3323,13 @@
   "cheque_n": 1,
   "cheque_of": 3,
   "focus": "Pre-seed and seed: product-led software across Europe",
-  "sectors": "AI & software; Fintech"
+  "sectors": "AI & software; Fintech",
+  "legal_names": "CONNECT VENTURES TWO LP",
+  "ch_numbers": "LP016816",
+  "entity_type": "Limited partnership",
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": "Not disclosed in announcements found"
  },
  {
   "id": "Connect Ventures|Fund III",
@@ -2769,7 +3357,13 @@
   "cheque_n": 0,
   "cheque_of": 1,
   "focus": "Pre-seed and seed: product-led software across Europe",
-  "sectors": "AI & software; Fintech"
+  "sectors": "AI & software; Fintech",
+  "legal_names": "CONNECT VENTURES THREE LP",
+  "ch_numbers": "LP019957",
+  "entity_type": "Private fund LP",
+  "entity_note": null,
+  "lp_capital": 62000000,
+  "lp_capital_note": "Announced: $80m (2020)"
  },
  {
   "id": "Connect Ventures|All funds",
@@ -2797,7 +3391,13 @@
   "cheque_n": 4,
   "cheque_of": 7,
   "focus": "Pre-seed and seed: product-led software across Europe",
-  "sectors": "AI & software; Fintech"
+  "sectors": "AI & software; Fintech",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "Crane Venture Partners|Crane I",
@@ -2825,7 +3425,13 @@
   "cheque_n": 4,
   "cheque_of": 5,
   "focus": "Seed: enterprise software, AI, developer tools and data, Europe, US and Asia",
-  "sectors": "AI & software"
+  "sectors": "AI & software",
+  "legal_names": "CRANE I LP",
+  "ch_numbers": "LP019608",
+  "entity_type": "Private fund LP",
+  "entity_note": null,
+  "lp_capital": 70000000,
+  "lp_capital_note": "Announced: $90m (2019)"
  },
  {
   "id": "Crane Venture Partners|Crane II",
@@ -2853,7 +3459,13 @@
   "cheque_n": 5,
   "cheque_of": 5,
   "focus": "Seed: enterprise software, AI, developer tools and data, Europe, US and Asia",
-  "sectors": "AI & software"
+  "sectors": "AI & software",
+  "legal_names": "CRANE II LP",
+  "ch_numbers": "LP021294",
+  "entity_type": "Private fund LP",
+  "entity_note": null,
+  "lp_capital": 110000000,
+  "lp_capital_note": "Announced: \u00a3110m ($140m, 2022)"
  },
  {
   "id": "Crane Venture Partners|Crane Opp I",
@@ -2881,7 +3493,13 @@
   "cheque_n": 1,
   "cheque_of": 1,
   "focus": "Seed: enterprise software, AI, developer tools and data, Europe, US and Asia",
-  "sectors": "AI & software"
+  "sectors": "AI & software",
+  "legal_names": "CRANE OPP I LP",
+  "ch_numbers": "LP021413",
+  "entity_type": "Private fund LP",
+  "entity_note": null,
+  "lp_capital": 49000000.0,
+  "lp_capital_note": "Announced: Crane Opportunity Fund I $65m (announced Sep 2026)"
  },
  {
   "id": "Crane Venture Partners|Crane Founder Partner",
@@ -2909,7 +3527,13 @@
   "cheque_n": 8,
   "cheque_of": 10,
   "focus": "Seed: enterprise software, AI, developer tools and data, Europe, US and Asia",
-  "sectors": "AI & software"
+  "sectors": "AI & software",
+  "legal_names": "CRANE FOUNDER PARTNER LP",
+  "ch_numbers": "SL033148",
+  "entity_type": "Private fund LP, Scotland",
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": "Not disclosed at Companies House or in announcements found"
  },
  {
   "id": "Crane Venture Partners|All funds",
@@ -2937,7 +3561,13 @@
   "cheque_n": 9,
   "cheque_of": 11,
   "focus": "Seed: enterprise software, AI, developer tools and data, Europe, US and Asia",
-  "sectors": "AI & software"
+  "sectors": "AI & software",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "Hoxton Ventures|Fund I",
@@ -2965,7 +3595,13 @@
   "cheque_n": 1,
   "cheque_of": 3,
   "focus": "Seed: category-creating European tech companies, including AI, deep tech, SaaS and techbio",
-  "sectors": "Health & life sciences; Deep tech & science; AI & software; Generalist"
+  "sectors": "Health & life sciences; Deep tech & science; AI & software; Generalist",
+  "legal_names": "Hoxton Ventures Fund I, L.P.",
+  "ch_numbers": null,
+  "entity_type": "Not on Companies House",
+  "entity_note": "Not on Companies House (registered outside the UK)",
+  "lp_capital": 31000000,
+  "lp_capital_note": "Announced: $40m (2013)"
  },
  {
   "id": "Hoxton Ventures|Fund II",
@@ -2993,7 +3629,13 @@
   "cheque_n": 7,
   "cheque_of": 8,
   "focus": "Seed: category-creating European tech companies, including AI, deep tech, SaaS and techbio",
-  "sectors": "Health & life sciences; Deep tech & science; AI & software; Generalist"
+  "sectors": "Health & life sciences; Deep tech & science; AI & software; Generalist",
+  "legal_names": "HOXTON VENTURES II, L.P.",
+  "ch_numbers": "LP019119",
+  "entity_type": "Private fund LP",
+  "entity_note": null,
+  "lp_capital": 78000000,
+  "lp_capital_note": "Announced: about $100m (2020)"
  },
  {
   "id": "Hoxton Ventures|Hoxton III",
@@ -3021,7 +3663,13 @@
   "cheque_n": 5,
   "cheque_of": 5,
   "focus": "Seed: category-creating European tech companies, including AI, deep tech, SaaS and techbio",
-  "sectors": "Health & life sciences; Deep tech & science; AI & software; Generalist"
+  "sectors": "Health & life sciences; Deep tech & science; AI & software; Generalist",
+  "legal_names": "HOXTON VENTURES III, L.P.",
+  "ch_numbers": "LP021784",
+  "entity_type": "Private fund LP",
+  "entity_note": null,
+  "lp_capital": 168000000,
+  "lp_capital_note": "Announced: $215m (2022)"
  },
  {
   "id": "Hoxton Ventures|Fund IV",
@@ -3049,7 +3697,13 @@
   "cheque_n": 5,
   "cheque_of": 5,
   "focus": "Seed: category-creating European tech companies, including AI, deep tech, SaaS and techbio",
-  "sectors": "Health & life sciences; Deep tech & science; AI & software; Generalist"
+  "sectors": "Health & life sciences; Deep tech & science; AI & software; Generalist",
+  "legal_names": "HOXTON VENTURES IV, L.P.",
+  "ch_numbers": "LP023870",
+  "entity_type": "Private fund LP",
+  "entity_note": null,
+  "lp_capital": 45000000.0,
+  "lp_capital_note": "Announced, not final: $60m raised toward $125m target (SEC Form D, Jun 2026)"
  },
  {
   "id": "Hoxton Ventures|Fund not named",
@@ -3077,7 +3731,13 @@
   "cheque_n": 2,
   "cheque_of": 2,
   "focus": "Seed: category-creating European tech companies, including AI, deep tech, SaaS and techbio",
-  "sectors": "Health & life sciences; Deep tech & science; AI & software; Generalist"
+  "sectors": "Health & life sciences; Deep tech & science; AI & software; Generalist",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": "Holdings registered to the manager or a nominee, not a named fund",
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "Hoxton Ventures|All funds",
@@ -3105,7 +3765,13 @@
   "cheque_n": 17,
   "cheque_of": 20,
   "focus": "Seed: category-creating European tech companies, including AI, deep tech, SaaS and techbio",
-  "sectors": "Health & life sciences; Deep tech & science; AI & software; Generalist"
+  "sectors": "Health & life sciences; Deep tech & science; AI & software; Generalist",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "LocalGlobe|LocalGlobe VIII",
@@ -3133,7 +3799,13 @@
   "cheque_n": 4,
   "cheque_of": 4,
   "focus": "Pre-seed and seed generalist: fintech, health, climate, AI and developer tools, mainly UK and Northern Europe",
-  "sectors": "Climate & energy; Health & life sciences; AI & software; Fintech; Generalist"
+  "sectors": "Climate & energy; Health & life sciences; AI & software; Fintech; Generalist",
+  "legal_names": "LocalGlobe VIII, L.P.",
+  "ch_numbers": null,
+  "entity_type": "Not on Companies House",
+  "entity_note": "Not on Companies House (registered outside the UK)",
+  "lp_capital": 70000000.0,
+  "lp_capital_note": "Announced: \u00a370m (2017)"
  },
  {
   "id": "LocalGlobe|LocalGlobe X",
@@ -3161,7 +3833,13 @@
   "cheque_n": 4,
   "cheque_of": 4,
   "focus": "Pre-seed and seed generalist: fintech, health, climate, AI and developer tools, mainly UK and Northern Europe",
-  "sectors": "Climate & energy; Health & life sciences; AI & software; Fintech; Generalist"
+  "sectors": "Climate & energy; Health & life sciences; AI & software; Fintech; Generalist",
+  "legal_names": "LocalGlobe X, L.P.",
+  "ch_numbers": null,
+  "entity_type": "Not on Companies House",
+  "entity_note": "Not on Companies House (registered outside the UK)",
+  "lp_capital": 90000000.0,
+  "lp_capital_note": "Announced: $115m seed fund, Jun 2019 (matched to Fund X by date)"
  },
  {
   "id": "LocalGlobe|LocalGlobe Opportunity",
@@ -3189,7 +3867,13 @@
   "cheque_n": 2,
   "cheque_of": 2,
   "focus": "Pre-seed and seed generalist: fintech, health, climate, AI and developer tools, mainly UK and Northern Europe",
-  "sectors": "Climate & energy; Health & life sciences; AI & software; Fintech; Generalist"
+  "sectors": "Climate & energy; Health & life sciences; AI & software; Fintech; Generalist",
+  "legal_names": "LocalGlobe Opportunity, L.P.",
+  "ch_numbers": null,
+  "entity_type": "Not on Companies House",
+  "entity_note": "Not on Companies House (registered outside the UK)",
+  "lp_capital": null,
+  "lp_capital_note": "Not disclosed in announcements found"
  },
  {
   "id": "LocalGlobe|LocalGlobe XI",
@@ -3217,7 +3901,13 @@
   "cheque_n": 1,
   "cheque_of": 1,
   "focus": "Pre-seed and seed generalist: fintech, health, climate, AI and developer tools, mainly UK and Northern Europe",
-  "sectors": "Climate & energy; Health & life sciences; AI & software; Fintech; Generalist"
+  "sectors": "Climate & energy; Health & life sciences; AI & software; Fintech; Generalist",
+  "legal_names": "LocalGlobe XI, L.P.",
+  "ch_numbers": null,
+  "entity_type": "Not on Companies House",
+  "entity_note": "Not on Companies House (registered outside the UK)",
+  "lp_capital": 109000000.0,
+  "lp_capital_note": "Announced: $150m seed fund, Apr 2021 (matched to Fund XI by date)"
  },
  {
   "id": "LocalGlobe|Latitude III",
@@ -3245,7 +3935,13 @@
   "cheque_n": 2,
   "cheque_of": 2,
   "focus": "Pre-seed and seed generalist: fintech, health, climate, AI and developer tools, mainly UK and Northern Europe",
-  "sectors": "Climate & energy; Health & life sciences; AI & software; Fintech; Generalist"
+  "sectors": "Climate & energy; Health & life sciences; AI & software; Fintech; Generalist",
+  "legal_names": "Latitude III, L.P.",
+  "ch_numbers": null,
+  "entity_type": "Not on Companies House",
+  "entity_note": "Not on Companies House (registered outside the UK)",
+  "lp_capital": null,
+  "lp_capital_note": "Announced, not final: More than $110m at first close (Jun 2022); a $220m Latitude fund closed Apr 2021"
  },
  {
   "id": "LocalGlobe|LocalGlobe XII",
@@ -3273,7 +3969,13 @@
   "cheque_n": 2,
   "cheque_of": 2,
   "focus": "Pre-seed and seed generalist: fintech, health, climate, AI and developer tools, mainly UK and Northern Europe",
-  "sectors": "Climate & energy; Health & life sciences; AI & software; Fintech; Generalist"
+  "sectors": "Climate & energy; Health & life sciences; AI & software; Fintech; Generalist",
+  "legal_names": "LocalGlobe XII, L.P.",
+  "ch_numbers": null,
+  "entity_type": "Not on Companies House",
+  "entity_note": "Not on Companies House (registered outside the UK)",
+  "lp_capital": null,
+  "lp_capital_note": "Announced, not final: More than $150m at first close (Jun 2022), $200m hard cap"
  },
  {
   "id": "LocalGlobe|Latitude IV",
@@ -3301,7 +4003,13 @@
   "cheque_n": 1,
   "cheque_of": 1,
   "focus": "Pre-seed and seed generalist: fintech, health, climate, AI and developer tools, mainly UK and Northern Europe",
-  "sectors": "Climate & energy; Health & life sciences; AI & software; Fintech; Generalist"
+  "sectors": "Climate & energy; Health & life sciences; AI & software; Fintech; Generalist",
+  "legal_names": "Latitude IV, L.P.",
+  "ch_numbers": null,
+  "entity_type": "Not on Companies House",
+  "entity_note": "Not on Companies House (registered outside the UK)",
+  "lp_capital": null,
+  "lp_capital_note": "Not disclosed in announcements found"
  },
  {
   "id": "LocalGlobe|Other LocalGlobe vehicles",
@@ -3329,7 +4037,13 @@
   "cheque_n": 0,
   "cheque_of": 0,
   "focus": "Pre-seed and seed generalist: fintech, health, climate, AI and developer tools, mainly UK and Northern Europe",
-  "sectors": "Climate & energy; Health & life sciences; AI & software; Fintech; Generalist"
+  "sectors": "Climate & energy; Health & life sciences; AI & software; Fintech; Generalist",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": "Holdings registered to the manager or a nominee, not a named fund",
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "LocalGlobe|All funds",
@@ -3357,7 +4071,13 @@
   "cheque_n": 11,
   "cheque_of": 11,
   "focus": "Pre-seed and seed generalist: fintech, health, climate, AI and developer tools, mainly UK and Northern Europe",
-  "sectors": "Climate & energy; Health & life sciences; AI & software; Fintech; Generalist"
+  "sectors": "Climate & energy; Health & life sciences; AI & software; Fintech; Generalist",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "firstminute capital|Fund I",
@@ -3385,7 +4105,13 @@
   "cheque_n": 1,
   "cheque_of": 1,
   "focus": "Seed generalist: AI, consumer and enterprise, UK, Europe and US",
-  "sectors": "AI & software; Consumer; Generalist"
+  "sectors": "AI & software; Consumer; Generalist",
+  "legal_names": "FIRSTMINUTE CAPITAL I LP",
+  "ch_numbers": "LP018006",
+  "entity_type": "Private fund LP",
+  "entity_note": null,
+  "lp_capital": 73000000,
+  "lp_capital_note": "Announced: \u00a373m ($100m, 2018)"
  },
  {
   "id": "firstminute capital|Fund II",
@@ -3413,7 +4139,13 @@
   "cheque_n": 1,
   "cheque_of": 1,
   "focus": "Seed generalist: AI, consumer and enterprise, UK, Europe and US",
-  "sectors": "AI & software; Consumer; Generalist"
+  "sectors": "AI & software; Consumer; Generalist",
+  "legal_names": "FIRSTMINUTE CAPITAL II LP",
+  "ch_numbers": "LP020953",
+  "entity_type": "Private fund LP",
+  "entity_note": null,
+  "lp_capital": 105000000,
+  "lp_capital_note": "Announced: $160m (2020)"
  },
  {
   "id": "firstminute capital|Fund III",
@@ -3441,7 +4173,13 @@
   "cheque_n": 1,
   "cheque_of": 1,
   "focus": "Seed generalist: AI, consumer and enterprise, UK, Europe and US",
-  "sectors": "AI & software; Consumer; Generalist"
+  "sectors": "AI & software; Consumer; Generalist",
+  "legal_names": "FIRSTMINUTE CAPITAL III LP",
+  "ch_numbers": "LP022722",
+  "entity_type": "Private fund LP",
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": "Announced, not final: $100m initial close (2023)"
  },
  {
   "id": "firstminute capital|SPVs",
@@ -3469,7 +4207,13 @@
   "cheque_n": 1,
   "cheque_of": 1,
   "focus": "Seed generalist: AI, consumer and enterprise, UK, Europe and US",
-  "sectors": "AI & software; Consumer; Generalist"
+  "sectors": "AI & software; Consumer; Generalist",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": "Single-company SPVs",
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "firstminute capital|All funds",
@@ -3497,7 +4241,13 @@
   "cheque_n": 4,
   "cheque_of": 4,
   "focus": "Seed generalist: AI, consumer and enterprise, UK, Europe and US",
-  "sectors": "AI & software; Consumer; Generalist"
+  "sectors": "AI & software; Consumer; Generalist",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "SFC Capital|SFC SEIS fund",
@@ -3525,7 +4275,13 @@
   "cheque_n": 6,
   "cheque_of": 6,
   "focus": "Pre-seed and seed, sector-agnostic, through SEIS and EIS funds and a British Business Bank-backed fund; very high deal volume",
-  "sectors": "Generalist"
+  "sectors": "Generalist",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": "No single fund entity: shares held by a nominee for many investors",
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "SFC Capital|SFC EIS and angel funds",
@@ -3553,7 +4309,13 @@
   "cheque_n": 40,
   "cheque_of": 42,
   "focus": "Pre-seed and seed, sector-agnostic, through SEIS and EIS funds and a British Business Bank-backed fund; very high deal volume",
-  "sectors": "Generalist"
+  "sectors": "Generalist",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": "No single fund entity: shares held by a nominee for many investors",
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "SFC Capital|SFC BBI fund",
@@ -3581,7 +4343,13 @@
   "cheque_n": 25,
   "cheque_of": 26,
   "focus": "Pre-seed and seed, sector-agnostic, through SEIS and EIS funds and a British Business Bank-backed fund; very high deal volume",
-  "sectors": "Generalist"
+  "sectors": "Generalist",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": "No single fund entity: shares held by a nominee for many investors",
+  "lp_capital": 35000000,
+  "lp_capital_note": "Announced: British Business Investments-backed fund, extended to \u00a335m (2026)"
  },
  {
   "id": "SFC Capital|All funds",
@@ -3609,7 +4377,13 @@
   "cheque_n": 40,
   "cheque_of": 42,
   "focus": "Pre-seed and seed, sector-agnostic, through SEIS and EIS funds and a British Business Bank-backed fund; very high deal volume",
-  "sectors": "Generalist"
+  "sectors": "Generalist",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "Development Bank of Wales|Technology Ventures and other funds",
@@ -3637,7 +4411,13 @@
   "cheque_n": 40,
   "cheque_of": 43,
   "focus": "Seed and venture capital for technology companies based in, or moving to, Wales",
-  "sectors": "Regional; Generalist"
+  "sectors": "Regional; Generalist",
+  "legal_names": "DBW INVESTMENTS (3) LIMITED",
+  "ch_numbers": "05210122",
+  "entity_type": "Private company",
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": "Not disclosed in announcements found"
  },
  {
   "id": "Development Bank of Wales|Angel Co-investment Fund",
@@ -3665,7 +4445,13 @@
   "cheque_n": 2,
   "cheque_of": 2,
   "focus": "Seed and venture capital for technology companies based in, or moving to, Wales",
-  "sectors": "Regional; Generalist"
+  "sectors": "Regional; Generalist",
+  "legal_names": "DBW INVESTMENTS (3) LIMITED",
+  "ch_numbers": "05210122",
+  "entity_type": "Private company",
+  "entity_note": "Held through DBW Investments (3) Limited, which holds several Welsh Government funds",
+  "lp_capital": null,
+  "lp_capital_note": "Not disclosed in announcements found"
  },
  {
   "id": "Development Bank of Wales|Technology Seed Fund II",
@@ -3693,7 +4479,13 @@
   "cheque_n": 1,
   "cheque_of": 1,
   "focus": "Seed and venture capital for technology companies based in, or moving to, Wales",
-  "sectors": "Regional; Generalist"
+  "sectors": "Regional; Generalist",
+  "legal_names": "DBW INVESTMENTS (3) LIMITED",
+  "ch_numbers": "05210122",
+  "entity_type": "Private company",
+  "entity_note": "Held through DBW Investments (3) Limited, which holds several Welsh Government funds",
+  "lp_capital": null,
+  "lp_capital_note": "Not disclosed in announcements found"
  },
  {
   "id": "Development Bank of Wales|DBW Investments (14)",
@@ -3721,7 +4513,13 @@
   "cheque_n": 8,
   "cheque_of": 8,
   "focus": "Seed and venture capital for technology companies based in, or moving to, Wales",
-  "sectors": "Regional; Generalist"
+  "sectors": "Regional; Generalist",
+  "legal_names": "DBW INVESTMENTS (14) LIMITED",
+  "ch_numbers": "10184892",
+  "entity_type": "Private company",
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": "Not disclosed in announcements found"
  },
  {
   "id": "Development Bank of Wales|All funds",
@@ -3749,7 +4547,13 @@
   "cheque_n": 42,
   "cheque_of": 45,
   "focus": "Seed and venture capital for technology companies based in, or moving to, Wales",
-  "sectors": "Regional; Generalist"
+  "sectors": "Regional; Generalist",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "Anthemis|Baloise Strategic Ventures",
@@ -3777,7 +4581,13 @@
   "cheque_n": 5,
   "cheque_of": 5,
   "focus": "Fintech, insurtech and embedded finance, early stage to growth",
-  "sectors": "Fintech"
+  "sectors": "Fintech",
+  "legal_names": "ANTHEMIS BALOISE STRATEGIC VENTURES LLP",
+  "ch_numbers": "OC415414",
+  "entity_type": "LLP",
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": "Not disclosed in announcements found"
  },
  {
   "id": "Anthemis|BBVA Venture Partnership",
@@ -3805,7 +4615,13 @@
   "cheque_n": 2,
   "cheque_of": 2,
   "focus": "Fintech, insurtech and embedded finance, early stage to growth",
-  "sectors": "Fintech"
+  "sectors": "Fintech",
+  "legal_names": "ANTHEMIS BBVA VENTURE PARTNERSHIP LLP",
+  "ch_numbers": "OC422955",
+  "entity_type": "LLP",
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": "Not disclosed in announcements found"
  },
  {
   "id": "Anthemis|Female Innovators Lab",
@@ -3833,7 +4649,13 @@
   "cheque_n": 0,
   "cheque_of": 1,
   "focus": "Fintech, insurtech and embedded finance, early stage to growth",
-  "sectors": "Fintech"
+  "sectors": "Fintech",
+  "legal_names": "FEMALE INNOVATORS LAB L.P.",
+  "ch_numbers": "LP021677",
+  "entity_type": "Private fund LP",
+  "entity_note": null,
+  "lp_capital": 39000000.0,
+  "lp_capital_note": "Announced: $50m (Apr 2023, CB Insights)"
  },
  {
   "id": "Anthemis|Venture Fund II",
@@ -3861,7 +4683,13 @@
   "cheque_n": 1,
   "cheque_of": 1,
   "focus": "Fintech, insurtech and embedded finance, early stage to growth",
-  "sectors": "Fintech"
+  "sectors": "Fintech",
+  "legal_names": "Anthemis Venture Fund II, S.C.Sp",
+  "ch_numbers": null,
+  "entity_type": "Not on Companies House",
+  "entity_note": "Luxembourg partnership: not on Companies House",
+  "lp_capital": null,
+  "lp_capital_note": "Announced jointly: Part of $700m raised across Anthemis strategies (2021); fund size not given"
  },
  {
   "id": "Anthemis|Exponential Ventures",
@@ -3889,7 +4717,13 @@
   "cheque_n": 2,
   "cheque_of": 3,
   "focus": "Fintech, insurtech and embedded finance, early stage to growth",
-  "sectors": "Fintech"
+  "sectors": "Fintech",
+  "legal_names": "ANTHEMIS EXPONENTIAL VENTURES LLP",
+  "ch_numbers": "OC404698",
+  "entity_type": "LLP",
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": "Not disclosed in announcements found"
  },
  {
   "id": "Anthemis|Other Anthemis vehicles",
@@ -3917,7 +4751,13 @@
   "cheque_n": 0,
   "cheque_of": 0,
   "focus": "Fintech, insurtech and embedded finance, early stage to growth",
-  "sectors": "Fintech"
+  "sectors": "Fintech",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": "Several balance-sheet and single-company vehicles",
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "Anthemis|All funds",
@@ -3945,7 +4785,13 @@
   "cheque_n": 10,
   "cheque_of": 12,
   "focus": "Fintech, insurtech and embedded finance, early stage to growth",
-  "sectors": "Fintech"
+  "sectors": "Fintech",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "Backed VC|Backed 1",
@@ -3973,7 +4819,13 @@
   "cheque_n": 7,
   "cheque_of": 10,
   "focus": "Pre-seed and seed in frontier technology: AI, biotech, blockchain infrastructure and advanced manufacturing, Europe and US",
-  "sectors": "Health & life sciences; Deep tech & science; AI & software"
+  "sectors": "Health & life sciences; Deep tech & science; AI & software",
+  "legal_names": "Backed 1 LP",
+  "ch_numbers": null,
+  "entity_type": "Not on Companies House",
+  "entity_note": "Not on Companies House (registered outside the UK)",
+  "lp_capital": 26000000,
+  "lp_capital_note": "Announced: \u20ac30m (2016)"
  },
  {
   "id": "Backed VC|Backed Encore 1",
@@ -4001,7 +4853,13 @@
   "cheque_n": 3,
   "cheque_of": 3,
   "focus": "Pre-seed and seed in frontier technology: AI, biotech, blockchain infrastructure and advanced manufacturing, Europe and US",
-  "sectors": "Health & life sciences; Deep tech & science; AI & software"
+  "sectors": "Health & life sciences; Deep tech & science; AI & software",
+  "legal_names": "Backed Encore 1 LP",
+  "ch_numbers": null,
+  "entity_type": "Not on Companies House",
+  "entity_note": "Not on Companies House (registered outside the UK)",
+  "lp_capital": 62700000.0,
+  "lp_capital_note": "Announced: \u20ac75m (\u00a362.7m), Feb 2022"
  },
  {
   "id": "Backed VC|Backed 2",
@@ -4029,7 +4887,13 @@
   "cheque_n": 6,
   "cheque_of": 8,
   "focus": "Pre-seed and seed in frontier technology: AI, biotech, blockchain infrastructure and advanced manufacturing, Europe and US",
-  "sectors": "Health & life sciences; Deep tech & science; AI & software"
+  "sectors": "Health & life sciences; Deep tech & science; AI & software",
+  "legal_names": "Backed 2 LP",
+  "ch_numbers": null,
+  "entity_type": "Not on Companies House",
+  "entity_note": "Not on Companies House (registered outside the UK)",
+  "lp_capital": 62700000.0,
+  "lp_capital_note": "Announced: \u20ac75m (\u00a362.7m), Feb 2022"
  },
  {
   "id": "Backed VC|Backed 3",
@@ -4057,7 +4921,13 @@
   "cheque_n": 1,
   "cheque_of": 1,
   "focus": "Pre-seed and seed in frontier technology: AI, biotech, blockchain infrastructure and advanced manufacturing, Europe and US",
-  "sectors": "Health & life sciences; Deep tech & science; AI & software"
+  "sectors": "Health & life sciences; Deep tech & science; AI & software",
+  "legal_names": "Backed 3 L.P.",
+  "ch_numbers": null,
+  "entity_type": "Not on Companies House",
+  "entity_note": "Not on Companies House (registered outside the UK)",
+  "lp_capital": 79000000,
+  "lp_capital_note": "Announced: $100m (2025)"
  },
  {
   "id": "Backed VC|All funds",
@@ -4085,7 +4955,13 @@
   "cheque_n": 15,
   "cheque_of": 19,
   "focus": "Pre-seed and seed in frontier technology: AI, biotech, blockchain infrastructure and advanced manufacturing, Europe and US",
-  "sectors": "Health & life sciences; Deep tech & science; AI & software"
+  "sectors": "Health & life sciences; Deep tech & science; AI & software",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "Stride.VC|Fund I",
@@ -4113,7 +4989,13 @@
   "cheque_n": 3,
   "cheque_of": 3,
   "focus": "Seed: software, fintech, consumer and AI, UK and France",
-  "sectors": "AI & software; Fintech; Consumer"
+  "sectors": "AI & software; Fintech; Consumer",
+  "legal_names": "Stride Capital Fund I SCSp",
+  "ch_numbers": null,
+  "entity_type": "Not on Companies House",
+  "entity_note": "Luxembourg partnership: not on Companies House",
+  "lp_capital": 50000000.0,
+  "lp_capital_note": "Announced: \u00a350m, Oct 2018"
  },
  {
   "id": "Stride.VC|Fund II",
@@ -4141,7 +5023,13 @@
   "cheque_n": 2,
   "cheque_of": 2,
   "focus": "Seed: software, fintech, consumer and AI, UK and France",
-  "sectors": "AI & software; Fintech; Consumer"
+  "sectors": "AI & software; Fintech; Consumer",
+  "legal_names": "STRIDE CAPITAL II LP",
+  "ch_numbers": "LP021649",
+  "entity_type": "Private fund LP",
+  "entity_note": null,
+  "lp_capital": 124000000,
+  "lp_capital_note": "Announced: \u00a3124m"
  },
  {
   "id": "Stride.VC|All funds",
@@ -4169,7 +5057,13 @@
   "cheque_n": 5,
   "cheque_of": 5,
   "focus": "Seed: software, fintech, consumer and AI, UK and France",
-  "sectors": "AI & software; Fintech; Consumer"
+  "sectors": "AI & software; Fintech; Consumer",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "Mercia|Northern VCTs",
@@ -4197,7 +5091,13 @@
   "cheque_n": 14,
   "cheque_of": 14,
   "focus": "Regional venture capital outside London and the South East: software and AI, health and life sciences, consumer, deep tech (plus debt and private equity, not covered here)",
-  "sectors": "Health & life sciences; Deep tech & science; AI & software; Regional; Generalist"
+  "sectors": "Health & life sciences; Deep tech & science; AI & software; Regional; Generalist",
+  "legal_names": "NORTHERN VENTURE TRUST PLC; NORTHERN 2 VCT PLC; NORTHERN 3 VCT PLC",
+  "ch_numbers": "03090163;03695071;04280530",
+  "entity_type": "Public company (plc)",
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": "From accounts: net assets \u00a3410.2m at 31 Mar 2026 across the three VCTs (Northern Venture Trust \u00a3138.2m, Northern 2 \u00a3137.8m, Northern 3 \u00a3134.2m). A VCT raises money most years, buys back shares and pays dividends, so this is its current size, not the money investors put in."
  },
  {
   "id": "Mercia|Mercia EIS funds",
@@ -4225,7 +5125,13 @@
   "cheque_n": 13,
   "cheque_of": 14,
   "focus": "Regional venture capital outside London and the South East: software and AI, health and life sciences, consumer, deep tech (plus debt and private equity, not covered here)",
-  "sectors": "Health & life sciences; Deep tech & science; AI & software; Regional; Generalist"
+  "sectors": "Health & life sciences; Deep tech & science; AI & software; Regional; Generalist",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": "No single fund entity: shares held by a nominee for many investors",
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "Mercia|Mercia direct (balance sheet)",
@@ -4253,7 +5159,13 @@
   "cheque_n": 7,
   "cheque_of": 8,
   "focus": "Regional venture capital outside London and the South East: software and AI, health and life sciences, consumer, deep tech (plus debt and private equity, not covered here)",
-  "sectors": "Health & life sciences; Deep tech & science; AI & software; Regional; Generalist"
+  "sectors": "Health & life sciences; Deep tech & science; AI & software; Regional; Generalist",
+  "legal_names": "MERCIA INVESTMENT PLAN LP; MERCIA INVESTMENTS LIMITED",
+  "ch_numbers": "LP016783;09108131",
+  "entity_type": "Limited partnership, Private company",
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": "Not disclosed in announcements found"
  },
  {
   "id": "Mercia|Mercia VCT",
@@ -4281,7 +5193,13 @@
   "cheque_n": 12,
   "cheque_of": 15,
   "focus": "Regional venture capital outside London and the South East: software and AI, health and life sciences, consumer, deep tech (plus debt and private equity, not covered here)",
-  "sectors": "Health & life sciences; Deep tech & science; AI & software; Regional; Generalist"
+  "sectors": "Health & life sciences; Deep tech & science; AI & software; Regional; Generalist",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": "Held through Mercia VCT Nominee Limited",
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "Mercia|Other Mercia vehicles",
@@ -4309,7 +5227,13 @@
   "cheque_n": 0,
   "cheque_of": 0,
   "focus": "Regional venture capital outside London and the South East: software and AI, health and life sciences, consumer, deep tech (plus debt and private equity, not covered here)",
-  "sectors": "Health & life sciences; Deep tech & science; AI & software; Regional; Generalist"
+  "sectors": "Health & life sciences; Deep tech & science; AI & software; Regional; Generalist",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": "Holdings registered to the manager or a nominee, not a named fund",
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "Mercia|All funds",
@@ -4337,7 +5261,13 @@
   "cheque_n": 21,
   "cheque_of": 24,
   "focus": "Regional venture capital outside London and the South East: software and AI, health and life sciences, consumer, deep tech (plus debt and private equity, not covered here)",
-  "sectors": "Health & life sciences; Deep tech & science; AI & software; Regional; Generalist"
+  "sectors": "Health & life sciences; Deep tech & science; AI & software; Regional; Generalist",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "Northern Gritstone|Northern Gritstone",
@@ -4365,7 +5295,13 @@
   "cheque_n": 20,
   "cheque_of": 26,
   "focus": "University spin-outs from Manchester, Leeds and Sheffield: life sciences, health tech and advanced technology",
-  "sectors": "Health & life sciences; Deep tech & science; Regional"
+  "sectors": "Health & life sciences; Deep tech & science; Regional",
+  "legal_names": "NORTHERN GRITSTONE LIMITED",
+  "ch_numbers": "12982592",
+  "entity_type": "Private company",
+  "entity_note": null,
+  "lp_capital": 383000000.0,
+  "lp_capital_note": "From accounts: committed capital \u00a3383m at 31 Mar 2026 (\u00a3283m ordinary shares, 50% paid up, plus \u00a3100m preference shares)"
  },
  {
   "id": "PXN Group|Par EIS funds and syndicate",
@@ -4393,7 +5329,13 @@
   "cheque_n": 20,
   "cheque_of": 21,
   "focus": "Seed to scale-up across Scotland, the North of England and Northern Ireland (Par Equity and Praetura Ventures)",
-  "sectors": "Regional; Generalist"
+  "sectors": "Regional; Generalist",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": "No single fund entity: shares held by a nominee for many investors",
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "PXN Group|Praetura EIS and BBI funds",
@@ -4421,7 +5363,13 @@
   "cheque_n": 4,
   "cheque_of": 5,
   "focus": "Seed to scale-up across Scotland, the North of England and Northern Ireland (Par Equity and Praetura Ventures)",
-  "sectors": "Regional; Generalist"
+  "sectors": "Regional; Generalist",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": "No single fund entity: shares held by a nominee for many investors",
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "PXN Group|Par Equity Ventures I (Scale-Up Fund)",
@@ -4449,7 +5397,13 @@
   "cheque_n": 2,
   "cheque_of": 2,
   "focus": "Seed to scale-up across Scotland, the North of England and Northern Ireland (Par Equity and Praetura Ventures)",
-  "sectors": "Regional; Generalist"
+  "sectors": "Regional; Generalist",
+  "legal_names": "PAR EQUITY VENTURES I LP",
+  "ch_numbers": "SL036361",
+  "entity_type": "Private fund LP, Scotland",
+  "entity_note": null,
+  "lp_capital": 75000000.0,
+  "lp_capital_note": "Announced: About \u00a375m (2023)"
  },
  {
   "id": "PXN Group|Praetura Growth VCT",
@@ -4477,7 +5431,13 @@
   "cheque_n": 5,
   "cheque_of": 5,
   "focus": "Seed to scale-up across Scotland, the North of England and Northern Ireland (Par Equity and Praetura Ventures)",
-  "sectors": "Regional; Generalist"
+  "sectors": "Regional; Generalist",
+  "legal_names": "PXN GROWTH VCT PLC",
+  "ch_numbers": "14525115",
+  "entity_type": "Public company (plc)",
+  "entity_note": "Now PXN Growth VCT plc",
+  "lp_capital": 7000000.0,
+  "lp_capital_note": "From accounts: raised over \u00a37m since launch; net assets \u00a37.33m at 31 Jan 2026"
  },
  {
   "id": "PXN Group|All funds",
@@ -4505,7 +5465,13 @@
   "cheque_n": 26,
   "cheque_of": 28,
   "focus": "Seed to scale-up across Scotland, the North of England and Northern Ireland (Par Equity and Praetura Ventures)",
-  "sectors": "Regional; Generalist"
+  "sectors": "Regional; Generalist",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "Albion Capital|Albion Growth Opportunities",
@@ -4533,7 +5499,13 @@
   "cheque_n": 1,
   "cheque_of": 1,
   "focus": "Series A B2B software, health and deep tech, through the Albion VCTs and institutional funds",
-  "sectors": "Health & life sciences; Deep tech & science; AI & software; Fintech"
+  "sectors": "Health & life sciences; Deep tech & science; AI & software; Fintech",
+  "legal_names": "ALBION GROWTH OPPORTUNITIES LP; ALBION GROWTH OPPORTUNITIES IIA LP",
+  "ch_numbers": "LP021834;LP023358",
+  "entity_type": "Private fund LP",
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": "Not disclosed at Companies House or in announcements found"
  },
  {
   "id": "Albion Capital|Albion Enterprise VCT",
@@ -4561,7 +5533,13 @@
   "cheque_n": 27,
   "cheque_of": 31,
   "focus": "Series A B2B software, health and deep tech, through the Albion VCTs and institutional funds",
-  "sectors": "Health & life sciences; Deep tech & science; AI & software; Fintech"
+  "sectors": "Health & life sciences; Deep tech & science; AI & software; Fintech",
+  "legal_names": "ALBION ENTERPRISE VCT PLC",
+  "ch_numbers": "05990732",
+  "entity_type": "Public company (plc)",
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": "Listed VCT: money comes from yearly share offers to the public, and its accounts do not show a total raised"
  },
  {
   "id": "Albion Capital|Albion Technology & General VCT",
@@ -4589,7 +5567,13 @@
   "cheque_n": 27,
   "cheque_of": 31,
   "focus": "Series A B2B software, health and deep tech, through the Albion VCTs and institutional funds",
-  "sectors": "Health & life sciences; Deep tech & science; AI & software; Fintech"
+  "sectors": "Health & life sciences; Deep tech & science; AI & software; Fintech",
+  "legal_names": "ALBION TECHNOLOGY & GENERAL VCT PLC; ALBION VENTURE CAPITAL TRUST PLC",
+  "ch_numbers": "04114310;03142609",
+  "entity_type": "Public company (plc)",
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": "From accounts: net assets \u00a3279.7m at 31 Dec 2025. A VCT raises money most years, buys back shares and pays dividends, so this is its current size, not the money investors put in."
  },
  {
   "id": "Albion Capital|Albion Development VCT",
@@ -4617,7 +5601,13 @@
   "cheque_n": 12,
   "cheque_of": 15,
   "focus": "Series A B2B software, health and deep tech, through the Albion VCTs and institutional funds",
-  "sectors": "Health & life sciences; Deep tech & science; AI & software; Fintech"
+  "sectors": "Health & life sciences; Deep tech & science; AI & software; Fintech",
+  "legal_names": "ALBION DEVELOPMENT VCT PLC",
+  "ch_numbers": "03654040",
+  "entity_type": "Public company (plc)",
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": "Listed VCT: money comes from yearly share offers to the public, and its accounts do not show a total raised"
  },
  {
   "id": "Albion Capital|Crown Place VCT",
@@ -4645,7 +5635,13 @@
   "cheque_n": 26,
   "cheque_of": 31,
   "focus": "Series A B2B software, health and deep tech, through the Albion VCTs and institutional funds",
-  "sectors": "Health & life sciences; Deep tech & science; AI & software; Fintech"
+  "sectors": "Health & life sciences; Deep tech & science; AI & software; Fintech",
+  "legal_names": "ALBION CROWN VCT PLC; ALBION KAY VCT PLC",
+  "ch_numbers": "03495287;03139019",
+  "entity_type": "Public company (plc)",
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": "From accounts: net assets \u00a3189.7m at 30 Jun 2026. A VCT raises money most years, buys back shares and pays dividends, so this is its current size, not the money investors put in."
  },
  {
   "id": "Albion Capital|All funds",
@@ -4673,7 +5669,13 @@
   "cheque_n": 28,
   "cheque_of": 31,
   "focus": "Series A B2B software, health and deep tech, through the Albion VCTs and institutional funds",
-  "sectors": "Health & life sciences; Deep tech & science; AI & software; Fintech"
+  "sectors": "Health & life sciences; Deep tech & science; AI & software; Fintech",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "IQ Capital|Fund III",
@@ -4701,7 +5703,13 @@
   "cheque_n": 12,
   "cheque_of": 13,
   "focus": "Deep tech from seed to Series A and growth, largely from Cambridge and UK universities",
-  "sectors": "Deep tech & science; AI & software"
+  "sectors": "Deep tech & science; AI & software",
+  "legal_names": "IQ CAPITAL FUND III LP; IQ CAPITAL FUND III C LP",
+  "ch_numbers": "LP019234;LP019251",
+  "entity_type": "Private fund LP",
+  "entity_note": null,
+  "lp_capital": 136000000.0,
+  "lp_capital_note": "Announced: \u00a3136m ($175m), final close Jul 2019"
  },
  {
   "id": "IQ Capital|Fund IV",
@@ -4729,7 +5737,13 @@
   "cheque_n": 12,
   "cheque_of": 13,
   "focus": "Deep tech from seed to Series A and growth, largely from Cambridge and UK universities",
-  "sectors": "Deep tech & science; AI & software"
+  "sectors": "Deep tech & science; AI & software",
+  "legal_names": "IQ CAPITAL FUND IV A LP; IQ CAPITAL FUND IV C LP; IQ Capital Fund IV SCSp, SICAV-RAIF",
+  "ch_numbers": "LP021416;LP021741",
+  "entity_type": "Private fund LP, plus an overseas vehicle",
+  "entity_note": null,
+  "lp_capital": 158000000,
+  "lp_capital_note": "Announced: $200m, final close June 2023 (f4.fund)"
  },
  {
   "id": "IQ Capital|Growth Funds",
@@ -4757,7 +5771,13 @@
   "cheque_n": 5,
   "cheque_of": 5,
   "focus": "Deep tech from seed to Series A and growth, largely from Cambridge and UK universities",
-  "sectors": "Deep tech & science; AI & software"
+  "sectors": "Deep tech & science; AI & software",
+  "legal_names": "IQ CAPITAL GROWTH FUND I LP",
+  "ch_numbers": "LP020277",
+  "entity_type": "Private fund LP",
+  "entity_note": null,
+  "lp_capital": 98000000.0,
+  "lp_capital_note": "Announced, not final: Growth Opportunities Fund $125m first close (Jul 2019)"
  },
  {
   "id": "IQ Capital|Side Car Fund",
@@ -4785,7 +5805,13 @@
   "cheque_n": 4,
   "cheque_of": 5,
   "focus": "Deep tech from seed to Series A and growth, largely from Cambridge and UK universities",
-  "sectors": "Deep tech & science; AI & software"
+  "sectors": "Deep tech & science; AI & software",
+  "legal_names": "IQ CAPITAL SIDE CAR FUND LP",
+  "ch_numbers": "LP017462",
+  "entity_type": "Limited partnership",
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": "Not disclosed in announcements found"
  },
  {
   "id": "IQ Capital|Fund II",
@@ -4813,7 +5839,13 @@
   "cheque_n": 4,
   "cheque_of": 5,
   "focus": "Deep tech from seed to Series A and growth, largely from Cambridge and UK universities",
-  "sectors": "Deep tech & science; AI & software"
+  "sectors": "Deep tech & science; AI & software",
+  "legal_names": "IQ CAPITAL FUND II LP",
+  "ch_numbers": "LP015863",
+  "entity_type": "Limited partnership",
+  "entity_note": null,
+  "lp_capital": 42000000.0,
+  "lp_capital_note": "Announced: \u00a342m, 2014"
  },
  {
   "id": "IQ Capital|EIS funds",
@@ -4841,7 +5873,13 @@
   "cheque_n": 2,
   "cheque_of": 3,
   "focus": "Deep tech from seed to Series A and growth, largely from Cambridge and UK universities",
-  "sectors": "Deep tech & science; AI & software"
+  "sectors": "Deep tech & science; AI & software",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": "No single fund entity: shares held by a nominee for many investors",
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "IQ Capital|Fund not named",
@@ -4869,7 +5907,13 @@
   "cheque_n": 29,
   "cheque_of": 31,
   "focus": "Deep tech from seed to Series A and growth, largely from Cambridge and UK universities",
-  "sectors": "Deep tech & science; AI & software"
+  "sectors": "Deep tech & science; AI & software",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": "Holdings registered to the manager or a nominee, not a named fund",
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "IQ Capital|All funds",
@@ -4897,7 +5941,13 @@
   "cheque_n": 32,
   "cheque_of": 33,
   "focus": "Deep tech from seed to Series A and growth, largely from Cambridge and UK universities",
-  "sectors": "Deep tech & science; AI & software"
+  "sectors": "Deep tech & science; AI & software",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "Cambridge Innovation Capital|CIC I (evergreen)",
@@ -4925,7 +5975,13 @@
   "cheque_n": 9,
   "cheque_of": 9,
   "focus": "Deep tech and life sciences companies from the Cambridge cluster",
-  "sectors": "Health & life sciences; Deep tech & science; Regional"
+  "sectors": "Health & life sciences; Deep tech & science; Regional",
+  "legal_names": "CAMBRIDGE INNOVATION CAPITAL I LIMITED",
+  "ch_numbers": "FC039623",
+  "entity_type": "Overseas company",
+  "entity_note": "Jersey company registered in the UK as an overseas company",
+  "lp_capital": null,
+  "lp_capital_note": "Announced, not final: Evergreen; launched 2013 with \u00a350m"
  },
  {
   "id": "Cambridge Innovation Capital|Jersey cell funds",
@@ -4953,7 +6009,13 @@
   "cheque_n": 7,
   "cheque_of": 7,
   "focus": "Deep tech and life sciences companies from the Cambridge cluster",
-  "sectors": "Health & life sciences; Deep tech & science; Regional"
+  "sectors": "Health & life sciences; Deep tech & science; Regional",
+  "legal_names": "Cambridge Innovation Capital (Jersey) Limited and its cells",
+  "ch_numbers": null,
+  "entity_type": "Not on Companies House",
+  "entity_note": "Jersey company: not on Companies House",
+  "lp_capital": null,
+  "lp_capital_note": "Not disclosed in announcements found"
  },
  {
   "id": "Cambridge Innovation Capital|CIC II (USD)",
@@ -4981,7 +6043,13 @@
   "cheque_n": 1,
   "cheque_of": 1,
   "focus": "Deep tech and life sciences companies from the Cambridge cluster",
-  "sectors": "Health & life sciences; Deep tech & science; Regional"
+  "sectors": "Health & life sciences; Deep tech & science; Regional",
+  "legal_names": "CAMBRIDGE INNOVATION CAPITAL II (USD) LP",
+  "ch_numbers": "LP021218",
+  "entity_type": "Private fund LP",
+  "entity_note": null,
+  "lp_capital": 225000000.0,
+  "lp_capital_note": "Announced jointly: \u00a3225m ($300m) Fund II, Apr 2022; this USD LP is one of its vehicles"
  },
  {
   "id": "Cambridge Innovation Capital|Fund not named",
@@ -5009,7 +6077,13 @@
   "cheque_n": 8,
   "cheque_of": 10,
   "focus": "Deep tech and life sciences companies from the Cambridge cluster",
-  "sectors": "Health & life sciences; Deep tech & science; Regional"
+  "sectors": "Health & life sciences; Deep tech & science; Regional",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": "Holdings registered to the manager or a nominee, not a named fund",
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "Cambridge Innovation Capital|All funds",
@@ -5037,7 +6111,13 @@
   "cheque_n": 21,
   "cheque_of": 23,
   "focus": "Deep tech and life sciences companies from the Cambridge cluster",
-  "sectors": "Health & life sciences; Deep tech & science; Regional"
+  "sectors": "Health & life sciences; Deep tech & science; Regional",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "Amadeus Capital|Amadeus IV Early Stage",
@@ -5065,7 +6145,13 @@
   "cheque_n": 7,
   "cheque_of": 8,
   "focus": "Deep tech, AI, quantum, health and space; Europe and emerging markets",
-  "sectors": "Health & life sciences; Deep tech & science; AI & software"
+  "sectors": "Health & life sciences; Deep tech & science; AI & software",
+  "legal_names": "AMADEUS IV EARLY STAGE FUND A LP; AMADEUS IV EARLY STAGE FUND B LP",
+  "ch_numbers": "LP015737;LP015832",
+  "entity_type": "Limited partnership",
+  "entity_note": null,
+  "lp_capital": 33200000.0,
+  "lp_capital_note": "Announced, not final: \u00a333.2m first close (Jan 2014) across Funds A and B; \u00a350m cap"
  },
  {
   "id": "Amadeus Capital|Amadeus V Technology Fund",
@@ -5093,7 +6179,13 @@
   "cheque_n": 9,
   "cheque_of": 9,
   "focus": "Deep tech, AI, quantum, health and space; Europe and emerging markets",
-  "sectors": "Health & life sciences; Deep tech & science; AI & software"
+  "sectors": "Health & life sciences; Deep tech & science; AI & software",
+  "legal_names": "AMADEUS V TECHNOLOGY FUND LP",
+  "ch_numbers": "LP019117",
+  "entity_type": "Limited partnership",
+  "entity_note": null,
+  "lp_capital": 110000000.0,
+  "lp_capital_note": "Announced: \u00a3110m ($153m), final close Apr 2021"
  },
  {
   "id": "Amadeus Capital|Amadeus VI Technology Fund",
@@ -5121,7 +6213,13 @@
   "cheque_n": 2,
   "cheque_of": 2,
   "focus": "Deep tech, AI, quantum, health and space; Europe and emerging markets",
-  "sectors": "Health & life sciences; Deep tech & science; AI & software"
+  "sectors": "Health & life sciences; Deep tech & science; AI & software",
+  "legal_names": "AMADEUS VI TECHNOLOGY FUND LP",
+  "ch_numbers": "LP023175",
+  "entity_type": "Private fund LP",
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": "Not disclosed at Companies House or in announcements found"
  },
  {
   "id": "Amadeus Capital|Amadeus RSEF",
@@ -5149,7 +6247,13 @@
   "cheque_n": 9,
   "cheque_of": 10,
   "focus": "Deep tech, AI, quantum, health and space; Europe and emerging markets",
-  "sectors": "Health & life sciences; Deep tech & science; AI & software"
+  "sectors": "Health & life sciences; Deep tech & science; AI & software",
+  "legal_names": "AMADEUS RSEF LP",
+  "ch_numbers": "LP015810",
+  "entity_type": "Limited partnership",
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": "Not disclosed in announcements found"
  },
  {
   "id": "Amadeus Capital|Early Stage EIS Fund",
@@ -5177,7 +6281,13 @@
   "cheque_n": 7,
   "cheque_of": 7,
   "focus": "Deep tech, AI, quantum, health and space; Europe and emerging markets",
-  "sectors": "Health & life sciences; Deep tech & science; AI & software"
+  "sectors": "Health & life sciences; Deep tech & science; AI & software",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": "No single fund entity: shares held by a nominee for many investors",
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "Amadeus Capital|Fund not named",
@@ -5205,7 +6315,13 @@
   "cheque_n": 7,
   "cheque_of": 8,
   "focus": "Deep tech, AI, quantum, health and space; Europe and emerging markets",
-  "sectors": "Health & life sciences; Deep tech & science; AI & software"
+  "sectors": "Health & life sciences; Deep tech & science; AI & software",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": "Holdings registered to the manager or a nominee, not a named fund",
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "Amadeus Capital|All funds",
@@ -5233,7 +6349,13 @@
   "cheque_n": 24,
   "cheque_of": 26,
   "focus": "Deep tech, AI, quantum, health and space; Europe and emerging markets",
-  "sectors": "Health & life sciences; Deep tech & science; AI & software"
+  "sectors": "Health & life sciences; Deep tech & science; AI & software",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "Advent Life Sciences|Fund I",
@@ -5261,7 +6383,13 @@
   "cheque_n": 3,
   "cheque_of": 3,
   "focus": "Drug discovery, therapeutics and medtech, seed to Series B, UK, Europe and US",
-  "sectors": "Health & life sciences"
+  "sectors": "Health & life sciences",
+  "legal_names": "ADVENT LIFE SCIENCES FUND I LP",
+  "ch_numbers": "LP013554",
+  "entity_type": "Limited partnership",
+  "entity_note": null,
+  "lp_capital": 75000000.0,
+  "lp_capital_note": "Announced: $120m (\u00a375m), final close 2010"
  },
  {
   "id": "Advent Life Sciences|Fund II",
@@ -5289,7 +6417,13 @@
   "cheque_n": 1,
   "cheque_of": 1,
   "focus": "Drug discovery, therapeutics and medtech, seed to Series B, UK, Europe and US",
-  "sectors": "Health & life sciences"
+  "sectors": "Health & life sciences",
+  "legal_names": "ADVENT LIFE SCIENCES FUND II LP",
+  "ch_numbers": "LP016108",
+  "entity_type": "Limited partnership",
+  "entity_note": null,
+  "lp_capital": 145500000.0,
+  "lp_capital_note": "Announced: \u00a3145.5m ($235m), final close Oct 2014"
  },
  {
   "id": "Advent Life Sciences|Fund III",
@@ -5317,7 +6451,13 @@
   "cheque_n": 3,
   "cheque_of": 3,
   "focus": "Drug discovery, therapeutics and medtech, seed to Series B, UK, Europe and US",
-  "sectors": "Health & life sciences"
+  "sectors": "Health & life sciences",
+  "legal_names": "ADVENT LIFE SCIENCES FUND III LP",
+  "ch_numbers": "LP019592",
+  "entity_type": "Private fund LP",
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": "Announced jointly: $215m across Fund III and the Advent-Harrington Impact Fund (Feb 2021); Fund III took the majority"
  },
  {
   "id": "Advent Life Sciences|Advent-Harrington Impact Fund",
@@ -5345,7 +6485,13 @@
   "cheque_n": 3,
   "cheque_of": 3,
   "focus": "Drug discovery, therapeutics and medtech, seed to Series B, UK, Europe and US",
-  "sectors": "Health & life sciences"
+  "sectors": "Health & life sciences",
+  "legal_names": "ADVENT-HARRINGTON IMPACT FUND LP",
+  "ch_numbers": "LP021104",
+  "entity_type": "Private fund LP",
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": "Announced jointly: $215m across Fund III and this fund (Feb 2021); split not disclosed"
  },
  {
   "id": "Advent Life Sciences|Co-invest II",
@@ -5373,7 +6519,13 @@
   "cheque_n": 1,
   "cheque_of": 1,
   "focus": "Drug discovery, therapeutics and medtech, seed to Series B, UK, Europe and US",
-  "sectors": "Health & life sciences"
+  "sectors": "Health & life sciences",
+  "legal_names": "ADVENT LIFE SCIENCES II CO-INVEST LP",
+  "ch_numbers": "LP020087",
+  "entity_type": "Private fund LP",
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": "Not disclosed at Companies House or in announcements found"
  },
  {
   "id": "Advent Life Sciences|Growth Fund",
@@ -5401,7 +6553,13 @@
   "cheque_n": 1,
   "cheque_of": 1,
   "focus": "Drug discovery, therapeutics and medtech, seed to Series B, UK, Europe and US",
-  "sectors": "Health & life sciences"
+  "sectors": "Health & life sciences",
+  "legal_names": "ADVENT LIFE SCIENCES GROWTH FUND LP",
+  "ch_numbers": "LP023249",
+  "entity_type": "Private fund LP",
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": "Not disclosed at Companies House or in announcements found"
  },
  {
   "id": "Advent Life Sciences|Fund not named",
@@ -5429,7 +6587,13 @@
   "cheque_n": 2,
   "cheque_of": 3,
   "focus": "Drug discovery, therapeutics and medtech, seed to Series B, UK, Europe and US",
-  "sectors": "Health & life sciences"
+  "sectors": "Health & life sciences",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": "Holdings registered to the manager or a nominee, not a named fund",
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "Advent Life Sciences|All funds",
@@ -5457,7 +6621,13 @@
   "cheque_n": 8,
   "cheque_of": 8,
   "focus": "Drug discovery, therapeutics and medtech, seed to Series B, UK, Europe and US",
-  "sectors": "Health & life sciences"
+  "sectors": "Health & life sciences",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "Notion Capital|Opportunities III",
@@ -5485,7 +6655,13 @@
   "cheque_n": 1,
   "cheque_of": 1,
   "focus": "B2B software, cloud and fintech, Series A and growth, Europe",
-  "sectors": "AI & software; Fintech"
+  "sectors": "AI & software; Fintech",
+  "legal_names": "Notion Capital Opportunities III SCSp",
+  "ch_numbers": null,
+  "entity_type": "Not on Companies House",
+  "entity_note": "Luxembourg partnership: not on Companies House",
+  "lp_capital": 98000000.0,
+  "lp_capital_note": "Announced: $130m (\u20ac114m), Sep 2025"
  },
  {
   "id": "Notion Capital|Opportunities II",
@@ -5513,7 +6689,13 @@
   "cheque_n": 2,
   "cheque_of": 2,
   "focus": "B2B software, cloud and fintech, Series A and growth, Europe",
-  "sectors": "AI & software; Fintech"
+  "sectors": "AI & software; Fintech",
+  "legal_names": "NOTION CAPITAL OPPORTUNITIES II LP",
+  "ch_numbers": "LP020959",
+  "entity_type": "Private fund LP",
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": "Not disclosed at Companies House or in announcements found"
  },
  {
   "id": "Notion Capital|Notion V",
@@ -5541,7 +6723,13 @@
   "cheque_n": 4,
   "cheque_of": 4,
   "focus": "B2B software, cloud and fintech, Series A and growth, Europe",
-  "sectors": "AI & software; Fintech"
+  "sectors": "AI & software; Fintech",
+  "legal_names": "Notion Capital V SCSp",
+  "ch_numbers": null,
+  "entity_type": "Not on Companies House",
+  "entity_note": "Luxembourg partnership: not on Companies House",
+  "lp_capital": 258000000.0,
+  "lp_capital_note": "Announced: \u20ac300m hard cap, Jul 2023"
  },
  {
   "id": "Notion Capital|Notion IV",
@@ -5569,7 +6757,13 @@
   "cheque_n": 1,
   "cheque_of": 1,
   "focus": "B2B software, cloud and fintech, Series A and growth, Europe",
-  "sectors": "AI & software; Fintech"
+  "sectors": "AI & software; Fintech",
+  "legal_names": "NOTION CAPITAL IV LP",
+  "ch_numbers": "LP020208",
+  "entity_type": "Private fund LP",
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": "Announced, not final: \u00a375m first close Oct 2019; expected to close above its \u00a3125m target"
  },
  {
   "id": "Notion Capital|Notion III",
@@ -5597,7 +6791,13 @@
   "cheque_n": 1,
   "cheque_of": 1,
   "focus": "B2B software, cloud and fintech, Series A and growth, Europe",
-  "sectors": "AI & software; Fintech"
+  "sectors": "AI & software; Fintech",
+  "legal_names": "NOTION CAPITAL III LP",
+  "ch_numbers": "LP016666",
+  "entity_type": "Limited partnership",
+  "entity_note": null,
+  "lp_capital": 107000000.0,
+  "lp_capital_note": "Announced: $140m (\u00a3107m), final close May 2017"
  },
  {
   "id": "Notion Capital|All funds",
@@ -5625,7 +6825,13 @@
   "cheque_n": 6,
   "cheque_of": 6,
   "focus": "B2B software, cloud and fintech, Series A and growth, Europe",
-  "sectors": "AI & software; Fintech"
+  "sectors": "AI & software; Fintech",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "DN Capital|GVC VI",
@@ -5653,7 +6859,13 @@
   "cheque_n": 1,
   "cheque_of": 1,
   "focus": "Seed to Series B software, fintech, marketplaces and consumer internet, Europe and US",
-  "sectors": "AI & software; Fintech; Consumer"
+  "sectors": "AI & software; Fintech; Consumer",
+  "legal_names": "DN Capital - Global Venture Capital VI SCSp",
+  "ch_numbers": null,
+  "entity_type": "Not on Companies House",
+  "entity_note": "Luxembourg partnership: not on Companies House",
+  "lp_capital": 245000000,
+  "lp_capital_note": "Announced: $327m, closed March 2026 (f4.fund)"
  },
  {
   "id": "DN Capital|GVC V Seed",
@@ -5681,7 +6893,13 @@
   "cheque_n": 1,
   "cheque_of": 1,
   "focus": "Seed to Series B software, fintech, marketplaces and consumer internet, Europe and US",
-  "sectors": "AI & software; Fintech; Consumer"
+  "sectors": "AI & software; Fintech; Consumer",
+  "legal_names": "DN CAPITAL - GVC V SEED LP",
+  "ch_numbers": "LP022293",
+  "entity_type": "Private fund LP",
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": "Not disclosed at Companies House or in announcements found"
  },
  {
   "id": "DN Capital|GVC V",
@@ -5709,7 +6927,13 @@
   "cheque_n": 1,
   "cheque_of": 1,
   "focus": "Seed to Series B software, fintech, marketplaces and consumer internet, Europe and US",
-  "sectors": "AI & software; Fintech; Consumer"
+  "sectors": "AI & software; Fintech; Consumer",
+  "legal_names": "DN Capital - Global Venture Capital V SCSp",
+  "ch_numbers": null,
+  "entity_type": "Not on Companies House",
+  "entity_note": "Luxembourg partnership: not on Companies House",
+  "lp_capital": 258000000.0,
+  "lp_capital_note": "Announced: \u20ac300m ($350m), Jul 2021"
  },
  {
   "id": "DN Capital|GVC III",
@@ -5737,7 +6961,13 @@
   "cheque_n": 1,
   "cheque_of": 1,
   "focus": "Seed to Series B software, fintech, marketplaces and consumer internet, Europe and US",
-  "sectors": "AI & software; Fintech; Consumer"
+  "sectors": "AI & software; Fintech; Consumer",
+  "legal_names": "DN CAPITAL - GLOBAL VENTURE CAPITAL III LP",
+  "ch_numbers": "LP015104",
+  "entity_type": "Limited partnership",
+  "entity_note": null,
+  "lp_capital": 117000000.0,
+  "lp_capital_note": "Announced: \u20ac144m (per Unquote)"
  },
  {
   "id": "DN Capital|Fund not named",
@@ -5765,7 +6995,13 @@
   "cheque_n": 1,
   "cheque_of": 1,
   "focus": "Seed to Series B software, fintech, marketplaces and consumer internet, Europe and US",
-  "sectors": "AI & software; Fintech; Consumer"
+  "sectors": "AI & software; Fintech; Consumer",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": "Holdings registered to the manager or a nominee, not a named fund",
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "DN Capital|All funds",
@@ -5793,7 +7029,13 @@
   "cheque_n": 4,
   "cheque_of": 4,
   "focus": "Seed to Series B software, fintech, marketplaces and consumer internet, Europe and US",
-  "sectors": "AI & software; Fintech; Consumer"
+  "sectors": "AI & software; Fintech; Consumer",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "Octopus Ventures|Future Generations VCT",
@@ -5821,7 +7063,13 @@
   "cheque_n": 7,
   "cheque_of": 7,
   "focus": "Pre-seed to Series B across B2B software, fintech, health and deep tech, through the Octopus Titan VCT and institutional funds",
-  "sectors": "Health & life sciences; Deep tech & science; AI & software; Fintech; Consumer"
+  "sectors": "Health & life sciences; Deep tech & science; AI & software; Fintech; Consumer",
+  "legal_names": "OCTOPUS FUTURE GENERATIONS VCT PLC",
+  "ch_numbers": "13750143",
+  "entity_type": "Public company (plc)",
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": "Listed VCT: money comes from yearly share offers to the public, and its accounts do not show a total raised"
  },
  {
   "id": "Octopus Ventures|Athena I",
@@ -5849,7 +7097,13 @@
   "cheque_n": 1,
   "cheque_of": 1,
   "focus": "Pre-seed to Series B across B2B software, fintech, health and deep tech, through the Octopus Titan VCT and institutional funds",
-  "sectors": "Health & life sciences; Deep tech & science; AI & software; Fintech; Consumer"
+  "sectors": "Health & life sciences; Deep tech & science; AI & software; Fintech; Consumer",
+  "legal_names": "OCTOPUS ATHENA I L.P.",
+  "ch_numbers": "LP021879",
+  "entity_type": "Private fund LP",
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": "Not disclosed at Companies House or in announcements found"
  },
  {
   "id": "Octopus Ventures|First Cheque I",
@@ -5877,7 +7131,13 @@
   "cheque_n": 3,
   "cheque_of": 4,
   "focus": "Pre-seed to Series B across B2B software, fintech, health and deep tech, through the Octopus Titan VCT and institutional funds",
-  "sectors": "Health & life sciences; Deep tech & science; AI & software; Fintech; Consumer"
+  "sectors": "Health & life sciences; Deep tech & science; AI & software; Fintech; Consumer",
+  "legal_names": "OCTOPUS FIRST CHEQUE I LP",
+  "ch_numbers": "LP022168",
+  "entity_type": "Private fund LP",
+  "entity_note": null,
+  "lp_capital": 10600000,
+  "lp_capital_note": "Announced: $13.4m (everythingstartups.com); register date Apr 2022"
  },
  {
   "id": "Octopus Ventures|Octopus Titan VCT",
@@ -5905,7 +7165,13 @@
   "cheque_n": 17,
   "cheque_of": 17,
   "focus": "Pre-seed to Series B across B2B software, fintech, health and deep tech, through the Octopus Titan VCT and institutional funds",
-  "sectors": "Health & life sciences; Deep tech & science; AI & software; Fintech; Consumer"
+  "sectors": "Health & life sciences; Deep tech & science; AI & software; Fintech; Consumer",
+  "legal_names": "OCTOPUS TITAN VCT PLC",
+  "ch_numbers": "06397765",
+  "entity_type": "Public company (plc)",
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": "From accounts: net assets \u00a3733m at 31 Dec 2025. A VCT raises money most years, buys back shares and pays dividends, so this is its current size, not the money investors put in."
  },
  {
   "id": "Octopus Ventures|Apollo VCT",
@@ -5933,7 +7199,13 @@
   "cheque_n": 2,
   "cheque_of": 2,
   "focus": "Pre-seed to Series B across B2B software, fintech, health and deep tech, through the Octopus Titan VCT and institutional funds",
-  "sectors": "Health & life sciences; Deep tech & science; AI & software; Fintech; Consumer"
+  "sectors": "Health & life sciences; Deep tech & science; AI & software; Fintech; Consumer",
+  "legal_names": "OCTOPUS APOLLO VCT PLC",
+  "ch_numbers": "05840377",
+  "entity_type": "Public company (plc)",
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": "From accounts: net assets \u00a3541.1m at 31 Jan 2026. A VCT raises money most years, buys back shares and pays dividends, so this is its current size, not the money investors put in."
  },
  {
   "id": "Octopus Ventures|Zenith Opportunities II",
@@ -5961,7 +7233,13 @@
   "cheque_n": 3,
   "cheque_of": 3,
   "focus": "Pre-seed to Series B across B2B software, fintech, health and deep tech, through the Octopus Titan VCT and institutional funds",
-  "sectors": "Health & life sciences; Deep tech & science; AI & software; Fintech; Consumer"
+  "sectors": "Health & life sciences; Deep tech & science; AI & software; Fintech; Consumer",
+  "legal_names": "OCTOPUS ZENITH OPPORTUNITIES II B, L.P.; OCTOPUS ZENITH OPPORTUNITIES II C, L.P.; OCTOPUS ZENITH OPPORTUNITIES II D, L.P.",
+  "ch_numbers": "LP016715;LP016716;LP016726",
+  "entity_type": "Limited partnership",
+  "entity_note": null,
+  "lp_capital": 90000000.0,
+  "lp_capital_note": "Announced: \u00a390m ($140m), 2015"
  },
  {
   "id": "Octopus Ventures|Zenith",
@@ -5989,7 +7267,13 @@
   "cheque_n": 2,
   "cheque_of": 2,
   "focus": "Pre-seed to Series B across B2B software, fintech, health and deep tech, through the Octopus Titan VCT and institutional funds",
-  "sectors": "Health & life sciences; Deep tech & science; AI & software; Fintech; Consumer"
+  "sectors": "Health & life sciences; Deep tech & science; AI & software; Fintech; Consumer",
+  "legal_names": "OCTOPUS ZENITH LP",
+  "ch_numbers": "LP014751",
+  "entity_type": "Limited partnership",
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": "Not disclosed in announcements found"
  },
  {
   "id": "Octopus Ventures|Fund not named",
@@ -6017,7 +7301,13 @@
   "cheque_n": 15,
   "cheque_of": 17,
   "focus": "Pre-seed to Series B across B2B software, fintech, health and deep tech, through the Octopus Titan VCT and institutional funds",
-  "sectors": "Health & life sciences; Deep tech & science; AI & software; Fintech; Consumer"
+  "sectors": "Health & life sciences; Deep tech & science; AI & software; Fintech; Consumer",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": "Holdings registered to the manager or a nominee, not a named fund",
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "Octopus Ventures|All funds",
@@ -6045,7 +7335,13 @@
   "cheque_n": 25,
   "cheque_of": 26,
   "focus": "Pre-seed to Series B across B2B software, fintech, health and deep tech, through the Octopus Titan VCT and institutional funds",
-  "sectors": "Health & life sciences; Deep tech & science; AI & software; Fintech; Consumer"
+  "sectors": "Health & life sciences; Deep tech & science; AI & software; Fintech; Consumer",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "Atomico|Growth VI",
@@ -6073,7 +7369,13 @@
   "cheque_n": 1,
   "cheque_of": 1,
   "focus": "Series A and growth rounds in European technology companies",
-  "sectors": "Deep tech & science; AI & software; Fintech; Consumer"
+  "sectors": "Deep tech & science; AI & software; Fintech; Consumer",
+  "legal_names": "Atomico Growth VI SCSp; Atomico Growth VI (Parallel) S.C.A., SICAV-RAIF",
+  "ch_numbers": null,
+  "entity_type": "Not on Companies House",
+  "entity_note": "Luxembourg partnership: not on Companies House",
+  "lp_capital": 590000000,
+  "lp_capital_note": "Announced: $754m, closed Sep 2024 (f4.fund)"
  },
  {
   "id": "Atomico|Venture VI",
@@ -6101,7 +7403,13 @@
   "cheque_n": 2,
   "cheque_of": 2,
   "focus": "Series A and growth rounds in European technology companies",
-  "sectors": "Deep tech & science; AI & software; Fintech; Consumer"
+  "sectors": "Deep tech & science; AI & software; Fintech; Consumer",
+  "legal_names": "Atomico Venture VI SCSp; Atomico Venture VI (Parallel) S.C.A., SICAV-RAIF",
+  "ch_numbers": null,
+  "entity_type": "Not on Companies House",
+  "entity_note": "Luxembourg partnership: not on Companies House",
+  "lp_capital": 380000000,
+  "lp_capital_note": "Announced: $485m, closed Sep 2024 (f4.fund)"
  },
  {
   "id": "Atomico|Angel programmes",
@@ -6129,7 +7437,13 @@
   "cheque_n": 2,
   "cheque_of": 2,
   "focus": "Series A and growth rounds in European technology companies",
-  "sectors": "Deep tech & science; AI & software; Fintech; Consumer"
+  "sectors": "Deep tech & science; AI & software; Fintech; Consumer",
+  "legal_names": "Atomico Angel Programme LLCs",
+  "ch_numbers": null,
+  "entity_type": "Not on Companies House",
+  "entity_note": "Not on Companies House (registered outside the UK)",
+  "lp_capital": null,
+  "lp_capital_note": "Not disclosed in announcements found"
  },
  {
   "id": "Atomico|Fund not named",
@@ -6157,7 +7471,13 @@
   "cheque_n": 1,
   "cheque_of": 1,
   "focus": "Series A and growth rounds in European technology companies",
-  "sectors": "Deep tech & science; AI & software; Fintech; Consumer"
+  "sectors": "Deep tech & science; AI & software; Fintech; Consumer",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": "Holdings registered to the manager or a nominee, not a named fund",
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "Atomico|All funds",
@@ -6185,7 +7505,47 @@
   "cheque_n": 6,
   "cheque_of": 6,
   "focus": "Series A and growth rounds in European technology companies",
-  "sectors": "Deep tech & science; AI & software; Fintech; Consumer"
+  "sectors": "Deep tech & science; AI & software; Fintech; Consumer",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": null
+ },
+ {
+  "id": "Balderton Capital|Liquidity I",
+  "gp": "Balderton Capital",
+  "fund": "Liquidity I (2018)",
+  "capital": 111000000,
+  "cost": 1167165,
+  "paid_in": 1458956,
+  "gross_low": 1.134,
+  "gross_base": 2.667,
+  "gross_high": 4.001,
+  "net_low": 0.885,
+  "net_base": 1.867,
+  "net_high": 2.721,
+  "dpi": 0.0,
+  "coverage": 0.013,
+  "grade": "C",
+  "holdings": 1,
+  "losses": 0,
+  "loss_ratio": 0.0,
+  "top1": 1.0,
+  "top3": 1.0,
+  "aggregate": false,
+  "median_cheque": 1167165,
+  "cheque_n": 1,
+  "cheque_of": 1,
+  "focus": "Series A and growth rounds in European technology companies",
+  "sectors": "Deep tech & science; AI & software; Fintech; Consumer",
+  "legal_names": "Balderton Capital SFI, S.L.P. (Balderton Liquidity I)",
+  "ch_numbers": null,
+  "entity_type": "Not on Companies House",
+  "entity_note": "Not on Companies House (registered outside the UK)",
+  "lp_capital": 111000000,
+  "lp_capital_note": "Announced: $145m, final close Oct 2018 (Unquote); secondary fund buying shares from early shareholders"
  },
  {
   "id": "Balderton Capital|Growth II",
@@ -6213,7 +7573,13 @@
   "cheque_n": 1,
   "cheque_of": 1,
   "focus": "Series A and growth rounds in European technology companies",
-  "sectors": "Deep tech & science; AI & software; Fintech; Consumer"
+  "sectors": "Deep tech & science; AI & software; Fintech; Consumer",
+  "legal_names": "Balderton Capital Growth II, S.L.P.; Balderton Capital Growth II A, S.L.P.",
+  "ch_numbers": null,
+  "entity_type": "Not on Companies House",
+  "entity_note": "Not on Companies House (registered outside the UK)",
+  "lp_capital": 541000000.0,
+  "lp_capital_note": "Announced: $685m, Aug 2024"
  },
  {
   "id": "Balderton Capital|Balderton IX",
@@ -6241,7 +7607,13 @@
   "cheque_n": 0,
   "cheque_of": 1,
   "focus": "Series A and growth rounds in European technology companies",
-  "sectors": "Deep tech & science; AI & software; Fintech; Consumer"
+  "sectors": "Deep tech & science; AI & software; Fintech; Consumer",
+  "legal_names": "Balderton Capital IX, S.L.P.; Balderton Capital IX A, S.L.P.",
+  "ch_numbers": null,
+  "entity_type": "Not on Companies House",
+  "entity_note": "Not on Companies House (registered outside the UK)",
+  "lp_capital": 486000000.0,
+  "lp_capital_note": "Announced: $615m, Aug 2024"
  },
  {
   "id": "Balderton Capital|Balderton V",
@@ -6269,49 +7641,27 @@
   "cheque_n": 1,
   "cheque_of": 1,
   "focus": "Series A and growth rounds in European technology companies",
-  "sectors": "Deep tech & science; AI & software; Fintech; Consumer"
- },
- {
-  "id": "Balderton Capital|Fund not named",
-  "gp": "Balderton Capital",
-  "fund": "Fund not named",
-  "capital": null,
-  "cost": 164478,
-  "paid_in": 205598,
-  "gross_low": 8.044,
-  "gross_base": 18.927,
-  "gross_high": 28.391,
-  "net_low": 5.308,
-  "net_base": 12.274,
-  "net_high": 18.33,
-  "dpi": 0.0,
-  "coverage": null,
-  "grade": "C",
-  "holdings": 1,
-  "losses": 0,
-  "loss_ratio": 0.0,
-  "top1": 1.0,
-  "top3": 1.0,
-  "aggregate": false,
-  "median_cheque": 164478,
-  "cheque_n": 1,
-  "cheque_of": 1,
-  "focus": "Series A and growth rounds in European technology companies",
-  "sectors": "Deep tech & science; AI & software; Fintech; Consumer"
+  "sectors": "Deep tech & science; AI & software; Fintech; Consumer",
+  "legal_names": "Balderton Capital V, L.P.",
+  "ch_numbers": null,
+  "entity_type": "Not on Companies House",
+  "entity_note": "Not on Companies House (registered outside the UK)",
+  "lp_capital": 185000000.0,
+  "lp_capital_note": "Announced: $305m, 2014"
  },
  {
   "id": "Balderton Capital|All funds",
   "gp": "Balderton Capital",
   "fund": "All funds",
   "capital": null,
-  "cost": 37096205,
-  "paid_in": 46370256,
-  "gross_low": 1.208,
-  "gross_base": 1.463,
-  "gross_high": 1.505,
-  "net_low": 0.917,
-  "net_base": 1.096,
-  "net_high": 1.123,
+  "cost": 38098892,
+  "paid_in": 47623615,
+  "gross_low": 1.176,
+  "gross_base": 1.424,
+  "gross_high": 1.465,
+  "net_low": 0.898,
+  "net_base": 1.072,
+  "net_high": 1.098,
   "dpi": 0.0,
   "coverage": null,
   "grade": "C",
@@ -6325,7 +7675,13 @@
   "cheque_n": 3,
   "cheque_of": 4,
   "focus": "Series A and growth rounds in European technology companies",
-  "sectors": "Deep tech & science; AI & software; Fintech; Consumer"
+  "sectors": "Deep tech & science; AI & software; Fintech; Consumer",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "Dawn Capital|Dawn V",
@@ -6353,7 +7709,13 @@
   "cheque_n": 1,
   "cheque_of": 1,
   "focus": "Series A and B enterprise software, fintech and security in Europe",
-  "sectors": "AI & software; Fintech"
+  "sectors": "AI & software; Fintech",
+  "legal_names": "Dawn Capital V SCSp",
+  "ch_numbers": null,
+  "entity_type": "Not on Companies House",
+  "entity_note": "Luxembourg partnership: not on Companies House",
+  "lp_capital": 495000000,
+  "lp_capital_note": "Announced: $620m, closed Sep 2023 (f4.fund)"
  },
  {
   "id": "Dawn Capital|Opportunities III",
@@ -6381,7 +7743,13 @@
   "cheque_n": 1,
   "cheque_of": 1,
   "focus": "Series A and B enterprise software, fintech and security in Europe",
-  "sectors": "AI & software; Fintech"
+  "sectors": "AI & software; Fintech",
+  "legal_names": "Dawn Capital Opportunities Fund III SCSp",
+  "ch_numbers": null,
+  "entity_type": "Not on Companies House",
+  "entity_note": "Luxembourg partnership: not on Companies House",
+  "lp_capital": null,
+  "lp_capital_note": "Announced: $70\u201380m (2023, CB Insights / f4.fund)"
  },
  {
   "id": "Dawn Capital|Opportunities II",
@@ -6409,7 +7777,13 @@
   "cheque_n": 1,
   "cheque_of": 1,
   "focus": "Series A and B enterprise software, fintech and security in Europe",
-  "sectors": "AI & software; Fintech"
+  "sectors": "AI & software; Fintech",
+  "legal_names": "Dawn Capital Opportunities Fund II SCSp",
+  "ch_numbers": null,
+  "entity_type": "Not on Companies House",
+  "entity_note": "Luxembourg partnership: not on Companies House",
+  "lp_capital": 88000000.0,
+  "lp_capital_note": "Announced: $120m (Jul 2021, CB Insights)"
  },
  {
   "id": "Dawn Capital|Opportunities I",
@@ -6437,7 +7811,13 @@
   "cheque_n": 1,
   "cheque_of": 1,
   "focus": "Series A and B enterprise software, fintech and security in Europe",
-  "sectors": "AI & software; Fintech"
+  "sectors": "AI & software; Fintech",
+  "legal_names": "DAWN CAPITAL OPPORTUNITIES FUND LP",
+  "ch_numbers": "LP019896",
+  "entity_type": "Private fund LP",
+  "entity_note": null,
+  "lp_capital": 98000000.0,
+  "lp_capital_note": "Announced: $125m, Jun 2019"
  },
  {
   "id": "Dawn Capital|Dawn IV",
@@ -6465,7 +7845,13 @@
   "cheque_n": 1,
   "cheque_of": 1,
   "focus": "Series A and B enterprise software, fintech and security in Europe",
-  "sectors": "AI & software; Fintech"
+  "sectors": "AI & software; Fintech",
+  "legal_names": "Dawn Capital IV SCSp",
+  "ch_numbers": null,
+  "entity_type": "Not on Companies House",
+  "entity_note": "Luxembourg partnership: not on Companies House",
+  "lp_capital": 296000000.0,
+  "lp_capital_note": "Announced: $400m (\u20ac333m) hard cap, Sep 2020"
  },
  {
   "id": "Dawn Capital|Dawn III",
@@ -6493,7 +7879,13 @@
   "cheque_n": 1,
   "cheque_of": 1,
   "focus": "Series A and B enterprise software, fintech and security in Europe",
-  "sectors": "AI & software; Fintech"
+  "sectors": "AI & software; Fintech",
+  "legal_names": "DAWN CAPITAL III LP; Dawn Capital III SCSp",
+  "ch_numbers": "LP019320",
+  "entity_type": "Private fund LP, plus an overseas vehicle",
+  "entity_note": null,
+  "lp_capital": 165000000.0,
+  "lp_capital_note": "Announced: \u00a3165m ($232m), Apr 2018"
  },
  {
   "id": "Dawn Capital|All funds",
@@ -6521,7 +7913,13 @@
   "cheque_n": 3,
   "cheque_of": 3,
   "focus": "Series A and B enterprise software, fintech and security in Europe",
-  "sectors": "AI & software; Fintech"
+  "sectors": "AI & software; Fintech",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "Felix Capital|Fund IV",
@@ -6549,7 +7947,13 @@
   "cheque_n": 1,
   "cheque_of": 1,
   "focus": "Consumer, fintech and B2B software from seed to growth, Europe and US",
-  "sectors": "AI & software; Fintech; Consumer"
+  "sectors": "AI & software; Fintech; Consumer",
+  "legal_names": "FELIX CAPITAL FUND IV LP",
+  "ch_numbers": "LP022197",
+  "entity_type": "Private fund LP",
+  "entity_note": null,
+  "lp_capital": 492000000,
+  "lp_capital_note": "Announced: $600m, June 2022 (f4.fund)"
  },
  {
   "id": "Felix Capital|Fund II",
@@ -6577,7 +7981,13 @@
   "cheque_n": 1,
   "cheque_of": 1,
   "focus": "Consumer, fintech and B2B software from seed to growth, Europe and US",
-  "sectors": "AI & software; Fintech; Consumer"
+  "sectors": "AI & software; Fintech; Consumer",
+  "legal_names": "FELIX CAPITAL FUND II LP",
+  "ch_numbers": "LP017866",
+  "entity_type": "Limited partnership",
+  "entity_note": null,
+  "lp_capital": 117000000.0,
+  "lp_capital_note": "Announced: $150m hard cap, Jul 2017"
  },
  {
   "id": "Felix Capital|All funds",
@@ -6605,7 +8015,13 @@
   "cheque_n": 2,
   "cheque_of": 2,
   "focus": "Consumer, fintech and B2B software from seed to growth, Europe and US",
-  "sectors": "AI & software; Fintech; Consumer"
+  "sectors": "AI & software; Fintech; Consumer",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": null
  },
  {
   "id": "Plural|Plural I",
@@ -6633,7 +8049,13 @@
   "cheque_n": 1,
   "cheque_of": 1,
   "focus": "Seed to Series B deep tech, climate, defence and AI in Europe, led by former founders",
-  "sectors": "Climate & energy; Deep tech & science; AI & software"
+  "sectors": "Climate & energy; Deep tech & science; AI & software",
+  "legal_names": "Plural Platform SCSp RAIF",
+  "ch_numbers": null,
+  "entity_type": "Not on Companies House",
+  "entity_note": "Luxembourg partnership: not on Companies House",
+  "lp_capital": 215000000,
+  "lp_capital_note": "Announced: \u20ac250m, 2022 (Euronews); includes the follow-on vehicle"
  },
  {
   "id": "Plural|Plural II",
@@ -6661,7 +8083,13 @@
   "cheque_n": 4,
   "cheque_of": 4,
   "focus": "Seed to Series B deep tech, climate, defence and AI in Europe, led by former founders",
-  "sectors": "Climate & energy; Deep tech & science; AI & software"
+  "sectors": "Climate & energy; Deep tech & science; AI & software",
+  "legal_names": "Plural II SCSp",
+  "ch_numbers": null,
+  "entity_type": "Not on Companies House",
+  "entity_note": "Luxembourg partnership: not on Companies House",
+  "lp_capital": 345000000,
+  "lp_capital_note": "Announced: \u20ac400m, Jan 2024 (tech.eu)"
  },
  {
   "id": "Plural|All funds",
@@ -6689,6 +8117,12 @@
   "cheque_n": 5,
   "cheque_of": 5,
   "focus": "Seed to Series B deep tech, climate, defence and AI in Europe, led by former founders",
-  "sectors": "Climate & energy; Deep tech & science; AI & software"
+  "sectors": "Climate & energy; Deep tech & science; AI & software",
+  "legal_names": null,
+  "ch_numbers": null,
+  "entity_type": null,
+  "entity_note": null,
+  "lp_capital": null,
+  "lp_capital_note": null
  }
 ]

@@ -144,7 +144,7 @@
   "entity": "Balderton Capital (UK) LLP",
   "structure": "Early-stage and growth funds; $1.3bn raised in 2024, Growth I $680m (2021); about $5bn under management",
   "as_of": "2026-12-01",
-  "holdings_note": "4 of 78 portfolio companies traced to a fund holding in Companies House filings. Attio, Cleo and Agave Games are excluded because their costs read from the filings were implausible, Lyst and Kobalt because their early prices are only in unreadable filings, and Wayve because its prices could not be read. Revolut, Darktrace and GoCardless were not traced, so these figures say little about Balderton as a whole.",
+  "holdings_note": "4 of 78 portfolio companies traced to a fund holding in Companies House filings. Attio, Cleo and Agave Games are excluded because their costs read from the filings were implausible, Lyst and Kobalt because their early prices are only in unreadable filings, and Wayve because its prices could not be read. Revolut, Darktrace and GoCardless were not traced, so these figures say little about Balderton as a whole. Matillion is held by Balderton Liquidity I (Balderton Capital SFI S.L.P.), the firm's secondary fund, which bought shares from early shareholders rather than in a funding round.",
   "gross_def": "Total value \u00f7 cost of holdings",
   "fca_frn": "401005",
   "fca_name": "Balderton Capital (UK) LLP",

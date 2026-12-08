@@ -67,6 +67,10 @@
 .vf .chips button { font: inherit; font-size: var(--cds-font-size-caption); padding: 3px 10px; border-radius: 999px; border: 1px solid var(--color-border-line); background: transparent; color: var(--color-fg); cursor: pointer; }
 .vf .chips button[aria-pressed="true"] { background: var(--chart-1, #2f6fb3); border-color: var(--chart-1, #2f6fb3); color: #fff; }
 .vf td.wrap { white-space: normal; min-width: 160px; }
+.vf .ents { margin-top: var(--cds-gap-md); }
+.vf .ents h3 { font-size: var(--cds-font-size-body); font-weight: var(--cds-font-weight-medium); margin: 0 0 var(--cds-gap-xs); }
+.vf .ents td.wide { white-space: normal; min-width: 220px; max-width: 420px; }
+.vf .ents td.nums a { display: block; }
 .vf .tag { display: inline-block; font-size: 11px; padding: 0 6px; border-radius: 999px; border: 1px solid var(--color-border-line); margin: 1px 2px 1px 0; }
 .vf .led { font-size: 11px; padding: 0 6px; border-radius: 999px; background: var(--color-ok); color: #fff; margin-left: 4px; }
 .vf .fca { display: flex; flex-direction: column; gap: var(--cds-gap-xs); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); max-width: 60em; }
@@ -110,6 +114,16 @@
     <div class="cards">
       <div class="card" id="card-cheque"><span class="lab">Median cheque per company</span><span class="big" data-draw="k_cheque">—</span><span class="note" data-draw="k_cheque_n">—</span></div>
       <div class="card wide" id="card-focus"><span class="lab">Focus sectors</span><span class="focus" data-draw="k_focus">—</span><span class="note">As stated by the manager or in its fund announcements</span></div>
+    </div>
+    <div class="panel ents" id="card-entities">
+      <h3>Fund vehicles and LP capital</h3>
+      <p class="sub" data-draw="ent_note">—</p>
+      <div class="tablewrap">
+        <table data-source="funds">
+          <thead><tr><th>Fund</th><th>Legal name</th><th>Companies House no.</th><th>Type</th><th class="num">LP capital</th><th>Where the figure comes from</th></tr></thead>
+          <tbody data-draw="tbl_entities"></tbody>
+        </table>
+      </div>
     </div>
   </section>
 
@@ -310,7 +324,7 @@ dash.draw('sel_gp', (el) => {
 });
 dash.draw('sel_fund', (el) => {
   const { ofGp, row } = V.sel();
-  el.replaceChildren(...ofGp.map((r) => new Option(r.fund, r.fund)));
+  el.replaceChildren(...[...ofGp].sort((a, b) => String(a.fund).localeCompare(String(b.fund), 'en', { sensitivity: 'base', numeric: true })).map((r) => new Option(r.fund, r.fund)));
   if (row) el.value = row.fund;
   el.onchange = () => dash.setParams({ fund: el.value });
 });
@@ -499,6 +513,39 @@ dash.draw('tbl_hold', (el) => {
 </script>
 <script>
 // Holdings table totals
+// Fund vehicles: legal entity, Companies House number and LP capital
+const entRows = () => {
+  const { row, ofGp, status } = V.sel();
+  if (status !== 'ok' || !row) return [];
+  const agg = row.aggregate === true || row.aggregate === 'true';
+  return agg ? ofGp.filter((r) => !(r.aggregate === true || r.aggregate === 'true')) : [row];
+};
+dash.draw('ent_note', (el) => {
+  const rows = entRows();
+  const n = rows.filter((r) => r.ch_numbers).length;
+  el.textContent = rows.length ? `${n} of ${rows.length} fund${rows.length > 1 ? 's' : ''} shown here can be matched to a Companies House entity. Most UK funds set up since 2017 are private fund LPs, which do not have to tell Companies House how much their LPs put in, so LP capital is mostly the size the manager announced, labelled as such. VCTs and other listed companies file accounts instead.` : '—';
+  el.classList.remove('dash-skeleton');
+});
+dash.draw('tbl_entities', (el) => {
+  const rows = entRows();
+  const td = (t, cls) => { const c = document.createElement('td'); c.textContent = t == null || t === '' ? '—' : t; if (cls) c.className = cls; return c; };
+  el.replaceChildren(...rows.map((r) => {
+    const tr = document.createElement('tr');
+    const nm = document.createElement('td'); nm.className = 'wide';
+    const names = r.legal_names ? String(r.legal_names).split('; ') : [];
+    if (names.length) names.forEach((t) => { const d = document.createElement('div'); d.textContent = t; nm.appendChild(d); }); else if (!r.entity_note) nm.textContent = '—';
+    if (r.entity_note) { const d = document.createElement('div'); d.className = 'desc'; d.style.color = 'var(--color-fg-muted)'; d.textContent = r.entity_note; nm.appendChild(d); }
+    const ch = document.createElement('td'); ch.className = 'nums';
+    const nums = r.ch_numbers ? String(r.ch_numbers).split(';') : [];
+    if (nums.length) nums.forEach((n) => { const a = document.createElement('a'); a.href = 'https://find-and-update.company-information.service.gov.uk/company/' + encodeURIComponent(n); a.target = '_blank'; a.rel = 'noopener'; a.textContent = n; ch.appendChild(a); });
+    else ch.textContent = '—';
+    const cap = td(r.lp_capital == null || r.lp_capital === '' ? '—' : V.gbp(r.lp_capital), 'num');
+    cap.setAttribute('data-source', 'funds'); cap.setAttribute('data-field', 'lp_capital'); cap.setAttribute('data-where', 'id=' + V.enc(r.id));
+    tr.append(td(r.fund), nm, ch, td(r.entity_type, 'wrap'), cap, td(r.lp_capital_note, 'wide'));
+    return tr;
+  }));
+});
+
 dash.draw('tbl_hold_foot', (el) => {
   const h = V.holdingsFor();
   if (h.status !== 'ok' || !h.rows.length) { el.replaceChildren(); return; }
