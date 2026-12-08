@@ -211,7 +211,8 @@
     <summary>Method, definitions and caveats</summary>
     <ul>
       <li><b>Where the numbers come from.</b> Holdings and share prices were read from Companies House filings: allotment returns (SH01) for the price paid, and confirmation statements (CS01) for who holds the shares. Fund sizes come from the managers' own announcements and crowdfunding pages. No manager-reported NAVs were available.</li>
-      <li><b>Cost.</b> "Derived (matched allotment)" means each increase in the fund's holding was matched to the allotment of exactly that many shares, and that allotment's own price is used. "Nominal" means the shares were issued at nominal value, so they have no cost and no multiple (used for Carbon13's venture-builder stakes). Where a filer typed the total nominal value instead of a price, the entry is ignored rather than read as a price. "Derived" means shares held × the price paid in the filing. "Estimated" means the fund's remaining capital spread evenly over holdings whose price could not be read. "Disclosed" means a published figure.</li>
+      <li><b>Cost.</b> Each share class a fund holds is priced at what was paid for that class in the allotment filings. "Derived (matched allotment)" means each increase in the holding matched the allotment of exactly that many shares, and that allotment's price is used. "Derived" means shares held × the class's issue price; where a class was issued at several prices, the average is used. "Derived (ownership)" means the fund's share of the company × the value of the round before the fund first appears on a shareholder list; it is used only when no class price is found or the class price looks misread, and it tends to overstate older holdings. "Estimated" means no price for the class was found, so the round before the fund first appears is used; shares bought second-hand are priced this way. "Nominal" means the shares were issued at nominal value, so they have no cost and no multiple (used for Carbon13's venture-builder stakes). "Disclosed" means a figure the manager published. A price seen on only one allotment and more than 15 times the company's usual price is treated as a misread and ignored.</li>
+      <li><b>Checked by hand.</b> The 100 largest holdings by cost (about half of all cost traced) were checked one by one against the filings in December 2026, and the latest round was compared with press reports where there was one. Their cost basis says whether the figure matches the filings, was corrected, is partly estimated or cannot be confirmed, with a short note in the holdings table. Nine holdings whose cost or exit could not be established were removed. Smaller holdings have not been checked by hand.</li>
       <li><b>Value.</b> Active holdings are marked at their latest priced round. Holdings with no priced round for over 36 months are marked down (Base 50%). Written-off companies are zero. Brands that could not be matched to a company are carried at a fraction of cost (Base 0.25x).</li>
       <li><b>Gross multiple</b> = (cash returned + estimated value) ÷ cost of holdings. <b>Net TVPI</b> = the same after fees and carry, divided by estimated paid-in capital. <b>DPI</b> = cash returned ÷ paid-in.</li>
       <li><b>First invested.</b> A plain month (e.g. "Sep 2024") comes from an allotment that matches the fund's shares exactly. "~" means it is estimated from the round the fund's share class was created in. "by" means the fund first appears on a shareholder statement of that date, so it invested on or before it. A year alone is the accelerator cohort year.</li>
@@ -469,7 +470,8 @@ dash.draw('ch_hold', (el) => {
     const l1 = document.createElement('div'); l1.textContent = `Cost ${V.gbp(d.cost)} (${d.cost_basis})`;
     const l2 = document.createElement('div'); l2.textContent = `Value (Base) ${V.gbp(d.value_base)} · ${V.fx(d.multiple)}`;
     const ld = document.createElement('div'); ld.textContent = d.description || '';
-    tip.replaceChildren(b, ...(d.description ? [ld] : []), l0, l1, l2); tip.hidden = false;
+    const ln = document.createElement('div'); ln.className = 'desc'; ln.textContent = d.note || '';
+    tip.replaceChildren(b, ...(d.description ? [ld] : []), l0, l1, l2, ...(d.note ? [ln] : [])); tip.hidden = false;
     const [px, py] = d3.pointer(e, el);
     tip.style.left = Math.max(0, Math.min(px + 12, el.clientWidth - tip.offsetWidth - 4)) + 'px'; tip.style.top = (py + 12) + 'px';
   }).on('pointerleave', () => { tip.hidden = true; });
@@ -487,7 +489,8 @@ dash.draw('tbl_hold', (el) => {
     const st = td(''); const pill = document.createElement('span'); pill.className = 'pill ' + V.statusClass(r.status); pill.textContent = r.status; st.appendChild(pill);
     const co = document.createElement('td'); co.className = 'co'; const cn = document.createElement('div'); cn.textContent = r.company; co.appendChild(cn);
     if (r.description) { const cd = document.createElement('div'); cd.className = 'desc'; cd.textContent = r.description; co.appendChild(cd); }
-    tr.append(co, td(r.fund), td(r.first_invested || 'n/a'), st, td(V.gbp(r.cost), 'num'), td(V.gbp(r.value_base), 'num'), td(V.fx(r.multiple), 'num'), td(r.cost_basis));
+    const cb = td(r.cost_basis); if (r.note) { const nd = document.createElement('div'); nd.className = 'desc'; nd.textContent = r.note; cb.appendChild(nd); }
+    tr.append(co, td(r.fund), td(r.first_invested || 'n/a'), st, td(V.gbp(r.cost), 'num'), td(V.gbp(r.value_base), 'num'), td(V.fx(r.multiple), 'num'), cb);
     return tr;
   }));
 });
