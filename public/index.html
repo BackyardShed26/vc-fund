@@ -41,6 +41,7 @@
 .vf th, .vf td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--color-border-line); white-space: nowrap; }
 .vf th { color: var(--color-fg-muted); font-weight: var(--cds-font-weight-medium); }
 .vf th.num, .vf td.num { text-align: right; }
+.vf tfoot td { font-weight: 600; border-top: 2px solid var(--cds-border-strong, currentColor); }
 .vf .card.wide { grid-column: 1 / -1; }
 .vf .card .focus { font-size: var(--cds-font-size-body); line-height: 1.4; }
 .vf td.co { white-space: normal; min-width: 220px; max-width: 360px; }
@@ -163,7 +164,7 @@
   <section class="panel dv" id="holdings-chart">
     <h2>Largest holdings: cost vs estimated value</h2>
     <p class="sub" data-draw="hold_note">—</p>
-    <div class="legend"><span><i class="lg-cost"></i>Cost</span><span><i class="lg-val"></i>Estimated value (Base)</span></div>
+    <div class="legend"><span><i class="lg-cost"></i>Total invested</span><span><i class="lg-val"></i>Estimated value (Base)</span></div>
     <div class="chart" data-draw="ch_hold" data-source="holdings"></div>
   </section>
 
@@ -176,12 +177,13 @@
           <th data-field="fund">Fund</th>
           <th data-field="first_invested">First invested</th>
           <th data-field="status">Status</th>
-          <th class="num" data-field="cost">Cost</th>
+          <th class="num" data-field="cost">Total invested</th>
           <th class="num" data-field="value_base">Value (Base)</th>
           <th class="num" data-field="multiple">Multiple</th>
-          <th data-field="cost_basis">Cost basis</th>
+          <th data-field="cost_basis">Cost basis comments</th>
         </tr></thead>
         <tbody data-draw="tbl_hold"></tbody>
+        <tfoot data-draw="tbl_hold_foot"></tfoot>
       </table>
     </div>
   </section>
@@ -493,6 +495,24 @@ dash.draw('tbl_hold', (el) => {
     tr.append(co, td(r.fund), td(r.first_invested || 'n/a'), st, td(V.gbp(r.cost), 'num'), td(V.gbp(r.value_base), 'num'), td(V.fx(r.multiple), 'num'), cb);
     return tr;
   }));
+});
+</script>
+<script>
+// Holdings table totals
+dash.draw('tbl_hold_foot', (el) => {
+  const h = V.holdingsFor();
+  if (h.status !== 'ok' || !h.rows.length) { el.replaceChildren(); return; }
+  const cost = d3.sum(h.rows, (r) => +r.cost || 0);
+  const value = d3.sum(h.rows, (r) => +r.value_base || 0);
+  const priced = h.rows.filter((r) => (+r.cost || 0) > 0 && r.multiple != null && r.multiple !== '');
+  const pc = d3.sum(priced, (r) => +r.cost);
+  const wm = pc ? d3.sum(priced, (r) => +r.value_base || 0) / pc : null;
+  const tr = document.createElement('tr');
+  const td = (t, cls) => { const c = document.createElement('td'); c.textContent = t; if (cls) c.className = cls; return c; };
+  const lab = td('Total (' + h.rows.length + ' holdings)'); lab.colSpan = 4;
+  const note = td(priced.length < h.rows.length ? 'Multiple weighted by total invested, over the ' + priced.length + ' holdings that have a multiple' : 'Multiple weighted by total invested');
+  tr.append(lab, td(V.gbp(cost), 'num'), td(V.gbp(value), 'num'), td(V.fx(wm), 'num'), note);
+  el.replaceChildren(tr);
 });
 </script>
 <script>
