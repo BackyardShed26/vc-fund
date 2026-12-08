@@ -493,7 +493,7 @@
   "gp": "Cambridge Innovation Capital",
   "company": "Salience Labs",
   "date": "2026-10-14",
-  "kind": "Participated",
+  "kind": "Follow-on",
   "round": "Series B",
   "round_size": "$125m",
   "led": false,
@@ -2027,6 +2027,20 @@
   "amount": 249990,
   "source": "Companies House",
   "url": "https://find-and-update.company-information.service.gov.uk/company/12545380/filing-history",
+  "description": ""
+ },
+ {
+  "gp": "Cambridge Innovation Capital",
+  "company": "Trimtech Therapeutics",
+  "date": "2026-06-17",
+  "kind": "Follow-on",
+  "round": null,
+  "round_size": null,
+  "led": null,
+  "fund": "Fund not named",
+  "amount": 2012500,
+  "source": "Companies House",
+  "url": "https://find-and-update.company-information.service.gov.uk/company/15299951/filing-history",
   "description": ""
  },
  {
