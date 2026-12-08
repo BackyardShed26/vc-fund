@@ -130,7 +130,7 @@
   "entity": "Backed LLP",
   "structure": "Backed 1 \u20ac30m (2016); Backed 2 and Encode Fund (\u20ac150m across funds, 2022); Backed 3 $100m (2025)",
   "as_of": "2026-12-01",
-  "holdings_note": "22 of 56 portfolio companies traced to a fund holding in Companies House filings. The Thought Machine single-company vehicle is excluded to avoid counting the same shares twice, and Harbr because its cost could not be read reliably.",
+  "holdings_note": "34 of 58 portfolio companies traced to a fund holding in Companies House filings. The Thought Machine single-company vehicle is excluded to avoid counting the same shares twice, and Harbr because its cost could not be read reliably.",
   "gross_def": "Total value \u00f7 cost of holdings",
   "fca_frn": "929344",
   "fca_name": "Backed LLP",
